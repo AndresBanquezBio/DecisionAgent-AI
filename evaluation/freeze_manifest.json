@@ -1,0 +1,27 @@
+{
+  "status": "snapshot_pre_experiment_confirm_local_before_run",
+  "sha256": {
+    "src/decision_agent/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/decision_agent/agent.py": "66debe54c353a0f2ab5f8730a148068aa7ef5d8aa58c5e57557dd9337749a82c",
+    "src/decision_agent/analytics.py": "eeb0456904ca0571755905b1481aa7d6c4c5998f354f8772fbbf1d4a85d89095",
+    "src/decision_agent/budget.py": "dfe7f67789630912cb5217d7021bba1492660b2e208f043dcbb7f6a9b1cad6d7",
+    "src/decision_agent/catalog.py": "6de44f25022d182ae1b8c5bb35cb3b2e242f88150af8599478abc6830a6fb4c5",
+    "src/decision_agent/config.py": "9ef11e9e85dd8b7ec4a3d9ce23776138304482794ab65beea27c89a1e6f13589",
+    "src/decision_agent/context.py": "6b9e96353c4164485f8a5a2c5ca62c779ce3af87cc3dfa939d6e3e1ba4c1eabd",
+    "src/decision_agent/metrics.py": "0b1ff525337c6c448bf6c457f903716acc4926eefb4c220f1e28d35eea3a176e",
+    "src/decision_agent/recovery.py": "76248c2b95d4aa8f7ea5c7ddd3440ba84b76bb4386c22a189b8664b2c501fe17",
+    "src/decision_agent/schemas.py": "003176d24623745fc5ada77831593443a07c279cb51ec4f373c3c30e0fe548b4",
+    "src/decision_agent/semantics.py": "a7209a92da43912417ec6de4c88a1352fdd5474b51143652a65075005a99e996",
+    "src/decision_agent/smoke_openai.py": "6a78a045b97c98b2b21c7b077a93a3809ff96b9c9f252c1a473bc6cc5b2f46a3",
+    "src/decision_agent/tools.py": "75f3f7147d90c215c1aa7a4c31255cb470eb36d55ae690c2c80526b563ae0205",
+    "src/decision_agent/verifier.py": "0624350b6a72255ffe03dfd190ebb14084c0e48c65f5e1e8d8526decd7e4b8b8",
+    "data/generate_synthetic.py": "20855d7a968141514fe83ee1764f9b2fdaa1f51d393efcaf063fbbd8809d51dd",
+    "requirements.txt": "49f7d152b51e34ef61443ad811c8b9cd9a4bb25f4343199a2f1a1242b723f384",
+    "evaluation/cases.json": "bcbb4f853fa5d451fb599388da308183dac13b483aafab8952e8dfbf4b1b6395",
+    "evaluation/references.json": "3dcef7a579aebe6d290421ad6fd2d17531271d120a05634090e231a33b0021fd",
+    "evaluation/run_plan.json": "84c4316d0a5ed8ebaa3e366173311724fe4e2511722c7518f1f93a1c6b1e2d75",
+    "evaluation/prepare_cases.py": "43dedf5180000deac1e2bda9fca9ff3a9fdbe5fd3838603654764924970e1228",
+    "evaluation/PROTOCOL.md": "7c692b1d48e54fb67e3f4f6d1dbdbdf0d6ed0a25ed2a8c6834bb738b3bfd40ba",
+    "evaluation/baseline.py": "d29f9793ea6ee3a12b6d3d21989f35758ba25bd14688c4a862676075c48fec03"
+  }
+}

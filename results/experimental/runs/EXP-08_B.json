@@ -1,0 +1,765 @@
+{
+  "case_id": "EXP-08",
+  "condition": "B",
+  "attempt_id": "247ac51f352b436caf83247d9afc7a7f",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:35:42.737296+00:00",
+  "finished_at": "2026-11-29T02:35:48.217601+00:00",
+  "ledger_end": {
+    "last_id": 126,
+    "ledger_hash": "c9fcdecfad23e677dcc23dd3febbec94541c9d76d9f5ac0638fbd7754a365bd8",
+    "total_nano": 1144033675,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "stakeholder": "administration",
+    "profile_version": "v1",
+    "period_hint": {
+      "start": "2026-04-01",
+      "end": "2027-01-01"
+    },
+    "run_id": "219af61c5d4e4b1c9c515ba0b6572579",
+    "status": "claims_verified",
+    "answer": "Para ORG_C, el tiempo promedio de aprobación fue mayor en octubre–diciembre que en abril–junio de 2026.\n\nHallazgo: El promedio pasó de 5.581018518518518 días en abril–junio a 7.114583333333333 días en octubre–diciembre.\n- approval_time_days: 5.581018518518518 days [ev_4c55f01bf6dc4599/comparison:baseline]\n- approval_time_days: 18 count [ev_4c55f01bf6dc4599/comparison:baseline/sample_size]\n- approval_time_days: 7.114583333333333 days [ev_4c55f01bf6dc4599/comparison:current]\n- approval_time_days: 32 count [ev_4c55f01bf6dc4599/comparison:current/sample_size]\n- approval_time_days__absolute_change: 1.5335648148148149 days [ev_4c55f01bf6dc4599/change:absolute]\n- approval_time_days__relative_change: 0.2747822480298632 ratio [ev_4c55f01bf6dc4599/change:relative]\nInterpretación: El segundo periodo aumentó 1.5335648148148149 días, equivalente a un cambio relativo de 0.2747822480298632 (aproximadamente 27.5%).\nAcción sugerida: Revisar el proceso de aprobación de ORG_C en ambos periodos y, si se requiere explicar el cambio, contrastar con datos detallados de etapas. (prioridad low)\nLimitación: Comparación descriptiva; no establece significancia estadística ni causalidad.\nLimitación: Datos sintéticos, no calibrados al cliente.\nLimitación: Las medias se recalculan a partir de eventos; los tamaños de muestra difieren entre periodos.\nLimitación: La evidencia no identifica causas del cambio.\nLimitación: Datos sintéticos, no calibrados al cliente.",
+    "model": "gpt-6-luna",
+    "smolagents_version": "1.26.0",
+    "error_type": null,
+    "verified": true,
+    "tool_trace": [
+      {
+        "tool": "analyze_trends",
+        "arguments": {
+          "metric": "approval_time_days",
+          "period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          },
+          "granularity": "month",
+          "filters": {
+            "organization": "ORG_C"
+          },
+          "comparison_period": {
+            "start": "2026-04-01",
+            "end": "2026-07-01"
+          }
+        },
+        "status": "ok",
+        "evidence_id": "ev_4c55f01bf6dc4599"
+      },
+      {
+        "tool": "final_answer"
+      }
+    ],
+    "evidence": {
+      "ev_c3fb2a58b8144906": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_c3fb2a58b8144906",
+          "run_id": "219af61c5d4e4b1c9c515ba0b6572579",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "approval_time_days"
+          ],
+          "period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          },
+          "group_by": [
+            "month"
+          ],
+          "filters": {
+            "organization": "ORG_C"
+          },
+          "rows": [
+            {
+              "row_key": "approval_time_days|month=2026-10",
+              "metric": "approval_time_days",
+              "month": "2026-10",
+              "value": 9.833333333333334,
+              "unit": "days",
+              "sample_size": 6,
+              "period": {
+                "start": "2026-10-01",
+                "end": "2026-11-01"
+              }
+            },
+            {
+              "row_key": "approval_time_days|month=2026-11",
+              "metric": "approval_time_days",
+              "month": "2026-11",
+              "value": 8.0875,
+              "unit": "days",
+              "sample_size": 10,
+              "period": {
+                "start": "2026-11-01",
+                "end": "2026-12-01"
+              }
+            },
+            {
+              "row_key": "approval_time_days|month=2026-12",
+              "metric": "approval_time_days",
+              "month": "2026-12",
+              "value": 5.486979166666667,
+              "unit": "days",
+              "sample_size": 16,
+              "period": {
+                "start": "2026-12-01",
+                "end": "2027-01-01"
+              }
+            }
+          ],
+          "total_rows": 3,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      },
+      "ev_8ff81c1fece540a2": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_8ff81c1fece540a2",
+          "run_id": "219af61c5d4e4b1c9c515ba0b6572579",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "approval_time_days"
+          ],
+          "period": {
+            "start": "2026-04-01",
+            "end": "2026-07-01"
+          },
+          "group_by": [],
+          "filters": {
+            "organization": "ORG_C"
+          },
+          "rows": [
+            {
+              "row_key": "approval_time_days",
+              "metric": "approval_time_days",
+              "value": 5.581018518518518,
+              "unit": "days",
+              "sample_size": 18,
+              "period": {
+                "start": "2026-04-01",
+                "end": "2026-07-01"
+              }
+            }
+          ],
+          "total_rows": 1,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      },
+      "ev_81d1d7fb5c084afc": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_81d1d7fb5c084afc",
+          "run_id": "219af61c5d4e4b1c9c515ba0b6572579",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "approval_time_days"
+          ],
+          "period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          },
+          "group_by": [],
+          "filters": {
+            "organization": "ORG_C"
+          },
+          "rows": [
+            {
+              "row_key": "approval_time_days",
+              "metric": "approval_time_days",
+              "value": 7.114583333333333,
+              "unit": "days",
+              "sample_size": 32,
+              "period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            }
+          ],
+          "total_rows": 1,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      },
+      "ev_4c55f01bf6dc4599": {
+        "result": {
+          "status": "ok",
+          "tool": "analyze_trends",
+          "evidence_id": "ev_4c55f01bf6dc4599",
+          "run_id": "219af61c5d4e4b1c9c515ba0b6572579",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "approval_time_days"
+          ],
+          "period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          },
+          "filters": {
+            "organization": "ORG_C"
+          },
+          "parent_evidence_ids": [
+            "ev_c3fb2a58b8144906",
+            "ev_8ff81c1fece540a2",
+            "ev_81d1d7fb5c084afc"
+          ],
+          "rows": [
+            {
+              "row_key": "approval_time_days|month=2026-10",
+              "metric": "approval_time_days",
+              "month": "2026-10",
+              "value": 9.833333333333334,
+              "unit": "days",
+              "sample_size": 6,
+              "period": {
+                "start": "2026-10-01",
+                "end": "2026-11-01"
+              },
+              "bucket": "2026-10"
+            },
+            {
+              "row_key": "approval_time_days|month=2026-11",
+              "metric": "approval_time_days",
+              "month": "2026-11",
+              "value": 8.0875,
+              "unit": "days",
+              "sample_size": 10,
+              "period": {
+                "start": "2026-11-01",
+                "end": "2026-12-01"
+              },
+              "bucket": "2026-11"
+            },
+            {
+              "row_key": "approval_time_days|month=2026-12",
+              "metric": "approval_time_days",
+              "month": "2026-12",
+              "value": 5.486979166666667,
+              "unit": "days",
+              "sample_size": 16,
+              "period": {
+                "start": "2026-12-01",
+                "end": "2027-01-01"
+              },
+              "bucket": "2026-12"
+            }
+          ],
+          "total_rows": 3,
+          "truncated": false,
+          "granularity": "month",
+          "comparison_mode": "explicit_periods",
+          "comparison_period": {
+            "start": "2026-04-01",
+            "end": "2026-07-01"
+          },
+          "comparison": {
+            "baseline": {
+              "row_key": "comparison:baseline",
+              "metric": "approval_time_days",
+              "value": 5.581018518518518,
+              "unit": "days",
+              "sample_size": 18,
+              "period": {
+                "start": "2026-04-01",
+                "end": "2026-07-01"
+              }
+            },
+            "current": {
+              "row_key": "comparison:current",
+              "metric": "approval_time_days",
+              "value": 7.114583333333333,
+              "unit": "days",
+              "sample_size": 32,
+              "period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            },
+            "absolute_change": 1.5335648148148149,
+            "relative_change": 0.2747822480298632,
+            "direction": "increase"
+          },
+          "derived_rows": [
+            {
+              "row_key": "change:absolute",
+              "metric": "approval_time_days__absolute_change",
+              "value": 1.5335648148148149,
+              "unit": "days"
+            },
+            {
+              "row_key": "change:relative",
+              "metric": "approval_time_days__relative_change",
+              "value": 0.2747822480298632,
+              "unit": "ratio"
+            }
+          ],
+          "sample_size": 3,
+          "warnings": [
+            "Synthetic data; not calibrated to client.",
+            "Check sample sizes; averages and rates are recomputed from underlying events, not averaged across buckets.",
+            "Comparison intervals have different durations; flow totals are not normalized.",
+            "Endpoint change is descriptive, not a significance test, regression or causal explanation."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      }
+    },
+    "usage": {
+      "model_calls": 2,
+      "input_tokens": 9688,
+      "output_tokens": 721,
+      "estimated_cost_usd": 0.0015715,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.144033675,
+      "stop_reason": null
+    },
+    "decision_brief": {
+      "status": "complete",
+      "summary": "Para ORG_C, el tiempo promedio de aprobación fue mayor en octubre–diciembre que en abril–junio de 2026.",
+      "insights": [
+        {
+          "finding": "El promedio pasó de 5.581018518518518 días en abril–junio a 7.114583333333333 días en octubre–diciembre.",
+          "claims": [
+            {
+              "kind": "direct",
+              "metric": "approval_time_days",
+              "value": 5.581018518518518,
+              "unit": "days",
+              "ref": {
+                "evidence_id": "ev_4c55f01bf6dc4599",
+                "row_key": "comparison:baseline",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-04-01",
+                "end": "2026-07-01"
+              }
+            },
+            {
+              "kind": "direct",
+              "metric": "approval_time_days",
+              "value": 18,
+              "unit": "count",
+              "ref": {
+                "evidence_id": "ev_4c55f01bf6dc4599",
+                "row_key": "comparison:baseline",
+                "field": "sample_size"
+              },
+              "period": null
+            },
+            {
+              "kind": "direct",
+              "metric": "approval_time_days",
+              "value": 7.114583333333333,
+              "unit": "days",
+              "ref": {
+                "evidence_id": "ev_4c55f01bf6dc4599",
+                "row_key": "comparison:current",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "kind": "direct",
+              "metric": "approval_time_days",
+              "value": 32,
+              "unit": "count",
+              "ref": {
+                "evidence_id": "ev_4c55f01bf6dc4599",
+                "row_key": "comparison:current",
+                "field": "sample_size"
+              },
+              "period": null
+            },
+            {
+              "kind": "direct",
+              "metric": "approval_time_days__absolute_change",
+              "value": 1.5335648148148149,
+              "unit": "days",
+              "ref": {
+                "evidence_id": "ev_4c55f01bf6dc4599",
+                "row_key": "change:absolute",
+                "field": "value"
+              },
+              "period": null
+            },
+            {
+              "kind": "direct",
+              "metric": "approval_time_days__relative_change",
+              "value": 0.2747822480298632,
+              "unit": "ratio",
+              "ref": {
+                "evidence_id": "ev_4c55f01bf6dc4599",
+                "row_key": "change:relative",
+                "field": "value"
+              },
+              "period": null
+            }
+          ],
+          "observations": [],
+          "interpretation": "El segundo periodo aumentó 1.5335648148148149 días, equivalente a un cambio relativo de 0.2747822480298632 (aproximadamente 27.5%).",
+          "recommendation": {
+            "action": "Revisar el proceso de aprobación de ORG_C en ambos periodos y, si se requiere explicar el cambio, contrastar con datos detallados de etapas.",
+            "priority": "low"
+          },
+          "limitations": [
+            "Comparación descriptiva; no establece significancia estadística ni causalidad.",
+            "Datos sintéticos, no calibrados al cliente."
+          ]
+        }
+      ],
+      "limitations": [
+        "Las medias se recalculan a partir de eventos; los tamaños de muestra difieren entre periodos.",
+        "La evidencia no identifica causas del cambio.",
+        "Datos sintéticos, no calibrados al cliente."
+      ],
+      "follow_up_questions": [],
+      "run_id": "219af61c5d4e4b1c9c515ba0b6572579",
+      "stakeholder": "administration",
+      "schema_version": "v1",
+      "verification_status": "unverified"
+    },
+    "format_valid": true,
+    "schema_errors": [],
+    "verification_status": "claims_verified",
+    "verification_report": {
+      "verifier_version": "v1",
+      "status": "claims_verified",
+      "checks": [
+        {
+          "path": "insights.0.claims.0",
+          "code": "ok",
+          "passed": true,
+          "expected": 5.581018518518518,
+          "unit": "days",
+          "resolved_period": {
+            "start": "2026-04-01",
+            "end": "2026-07-01"
+          }
+        },
+        {
+          "path": "insights.0.claims.1",
+          "code": "ok",
+          "passed": true,
+          "expected": 18,
+          "unit": "count",
+          "resolved_period": {
+            "start": "2026-04-01",
+            "end": "2026-07-01"
+          }
+        },
+        {
+          "path": "insights.0.claims.2",
+          "code": "ok",
+          "passed": true,
+          "expected": 7.114583333333333,
+          "unit": "days",
+          "resolved_period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          }
+        },
+        {
+          "path": "insights.0.claims.3",
+          "code": "ok",
+          "passed": true,
+          "expected": 32,
+          "unit": "count",
+          "resolved_period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          }
+        },
+        {
+          "path": "insights.0.claims.4",
+          "code": "ok",
+          "passed": true,
+          "expected": 1.5335648148148149,
+          "unit": "days",
+          "resolved_period": {
+            "start": "2026-04-01",
+            "end": "2027-01-01"
+          }
+        },
+        {
+          "path": "insights.0.claims.5",
+          "code": "ok",
+          "passed": true,
+          "expected": 0.2747822480298632,
+          "unit": "ratio",
+          "resolved_period": {
+            "start": "2026-04-01",
+            "end": "2027-01-01"
+          }
+        },
+        {
+          "path": "task_requirements",
+          "code": "ok",
+          "passed": true,
+          "rules_applied": [],
+          "coverage": "limited_lexical_rules"
+        }
+      ],
+      "checks_passed": 7,
+      "checks_failed": 0,
+      "prose_verified": false,
+      "task_success_verified": false,
+      "tolerances": {
+        "COP": 0.0,
+        "count": 0.0,
+        "ratio": 0.0005,
+        "days": 0.005,
+        "percentage_points": 0.05
+      }
+    },
+    "recovery": {
+      "version": "v1",
+      "attempted": false,
+      "outcome": "not_needed",
+      "reason": null,
+      "model_calls": 0,
+      "cost_usd": 0.0
+    },
+    "audit_attempts": [
+      {
+        "status": "unverified",
+        "format_valid": true,
+        "schema_errors": [],
+        "raw_candidate": "{\"status\":\"complete\",\"summary\":\"Para ORG_C, el tiempo promedio de aprobación fue mayor en octubre–diciembre que en abril–junio de 2026.\",\"insights\":[{\"finding\":\"El promedio pasó de 5.581018518518518 días en abril–junio a 7.114583333333333 días en octubre–diciembre.\",\"interpretation\":\"El segundo periodo aumentó 1.5335648148148149 días, equivalente a un cambio relativo de 0.2747822480298632 (aproximadamente 27.5%).\",\"claims\":[{\"kind\":\"direct\",\"metric\":\"approval_time_days\",\"value\":5.581018518518518,\"unit\":\"days\",\"ref\":{\"evidence_id\":\"ev_4c55f01bf6dc4599\",\"row_key\":\"comparison:baseline\"},\"period\":{\"start\":\"2026-04-01\",\"end\":\"2026-07-01\"}},{\"kind\":\"direct\",\"metric\":\"approval_time_days\",\"value\":18,\"unit\":\"count\",\"ref\":{\"evidence_id\":\"ev_4c55f01bf6dc4599\",\"row_key\":\"comparison:baseline\",\"field\":\"sample_size\"}},{\"kind\":\"direct\",\"metric\":\"approval_time_days\",\"value\":7.114583333333333,\"unit\":\"days\",\"ref\":{\"evidence_id\":\"ev_4c55f01bf6dc4599\",\"row_key\":\"comparison:current\"},\"period\":{\"start\":\"2026-10-01\",\"end\":\"2027-01-01\"}},{\"kind\":\"direct\",\"metric\":\"approval_time_days\",\"value\":32,\"unit\":\"count\",\"ref\":{\"evidence_id\":\"ev_4c55f01bf6dc4599\",\"row_key\":\"comparison:current\",\"field\":\"sample_size\"}},{\"kind\":\"direct\",\"metric\":\"approval_time_days__absolute_change\",\"value\":1.5335648148148149,\"unit\":\"days\",\"ref\":{\"evidence_id\":\"ev_4c55f01bf6dc4599\",\"row_key\":\"change:absolute\"}},{\"kind\":\"direct\",\"metric\":\"approval_time_days__relative_change\",\"value\":0.2747822480298632,\"unit\":\"ratio\",\"ref\":{\"evidence_id\":\"ev_4c55f01bf6dc4599\",\"row_key\":\"change:relative\"}}],\"recommendation\":{\"action\":\"Revisar el proceso de aprobación de ORG_C en ambos periodos y, si se requiere explicar el cambio, contrastar con datos detallados de etapas.\",\"priority\":\"low\"},\"limitations\":[\"Comparación descriptiva; no establece significancia estadística ni causalidad.\",\"Datos sintéticos, no calibrados al cliente.\"]}],\"limitations\":[\"Las medias se recalculan a partir de eventos; los tamaños de muestra difieren entre periodos.\",\"La evidencia no identifica causas del cambio.\",\"Datos sintéticos, no calibrados al cliente.\"],\"follow_up_questions\":[]}",
+        "decision_brief": {
+          "status": "complete",
+          "summary": "Para ORG_C, el tiempo promedio de aprobación fue mayor en octubre–diciembre que en abril–junio de 2026.",
+          "insights": [
+            {
+              "finding": "El promedio pasó de 5.581018518518518 días en abril–junio a 7.114583333333333 días en octubre–diciembre.",
+              "claims": [
+                {
+                  "kind": "direct",
+                  "metric": "approval_time_days",
+                  "value": 5.581018518518518,
+                  "unit": "days",
+                  "ref": {
+                    "evidence_id": "ev_4c55f01bf6dc4599",
+                    "row_key": "comparison:baseline",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-04-01",
+                    "end": "2026-07-01"
+                  }
+                },
+                {
+                  "kind": "direct",
+                  "metric": "approval_time_days",
+                  "value": 18,
+                  "unit": "count",
+                  "ref": {
+                    "evidence_id": "ev_4c55f01bf6dc4599",
+                    "row_key": "comparison:baseline",
+                    "field": "sample_size"
+                  },
+                  "period": null
+                },
+                {
+                  "kind": "direct",
+                  "metric": "approval_time_days",
+                  "value": 7.114583333333333,
+                  "unit": "days",
+                  "ref": {
+                    "evidence_id": "ev_4c55f01bf6dc4599",
+                    "row_key": "comparison:current",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-10-01",
+                    "end": "2027-01-01"
+                  }
+                },
+                {
+                  "kind": "direct",
+                  "metric": "approval_time_days",
+                  "value": 32,
+                  "unit": "count",
+                  "ref": {
+                    "evidence_id": "ev_4c55f01bf6dc4599",
+                    "row_key": "comparison:current",
+                    "field": "sample_size"
+                  },
+                  "period": null
+                },
+                {
+                  "kind": "direct",
+                  "metric": "approval_time_days__absolute_change",
+                  "value": 1.5335648148148149,
+                  "unit": "days",
+                  "ref": {
+                    "evidence_id": "ev_4c55f01bf6dc4599",
+                    "row_key": "change:absolute",
+                    "field": "value"
+                  },
+                  "period": null
+                },
+                {
+                  "kind": "direct",
+                  "metric": "approval_time_days__relative_change",
+                  "value": 0.2747822480298632,
+                  "unit": "ratio",
+                  "ref": {
+                    "evidence_id": "ev_4c55f01bf6dc4599",
+                    "row_key": "change:relative",
+                    "field": "value"
+                  },
+                  "period": null
+                }
+              ],
+              "observations": [],
+              "interpretation": "El segundo periodo aumentó 1.5335648148148149 días, equivalente a un cambio relativo de 0.2747822480298632 (aproximadamente 27.5%).",
+              "recommendation": {
+                "action": "Revisar el proceso de aprobación de ORG_C en ambos periodos y, si se requiere explicar el cambio, contrastar con datos detallados de etapas.",
+                "priority": "low"
+              },
+              "limitations": [
+                "Comparación descriptiva; no establece significancia estadística ni causalidad.",
+                "Datos sintéticos, no calibrados al cliente."
+              ]
+            }
+          ],
+          "limitations": [
+            "Las medias se recalculan a partir de eventos; los tamaños de muestra difieren entre periodos.",
+            "La evidencia no identifica causas del cambio.",
+            "Datos sintéticos, no calibrados al cliente."
+          ],
+          "follow_up_questions": [],
+          "run_id": "219af61c5d4e4b1c9c515ba0b6572579",
+          "stakeholder": "administration",
+          "schema_version": "v1",
+          "verification_status": "unverified"
+        },
+        "verification_report": {
+          "verifier_version": "v1",
+          "status": "claims_verified",
+          "checks": [
+            {
+              "path": "insights.0.claims.0",
+              "code": "ok",
+              "passed": true,
+              "expected": 5.581018518518518,
+              "unit": "days",
+              "resolved_period": {
+                "start": "2026-04-01",
+                "end": "2026-07-01"
+              }
+            },
+            {
+              "path": "insights.0.claims.1",
+              "code": "ok",
+              "passed": true,
+              "expected": 18,
+              "unit": "count",
+              "resolved_period": {
+                "start": "2026-04-01",
+                "end": "2026-07-01"
+              }
+            },
+            {
+              "path": "insights.0.claims.2",
+              "code": "ok",
+              "passed": true,
+              "expected": 7.114583333333333,
+              "unit": "days",
+              "resolved_period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "path": "insights.0.claims.3",
+              "code": "ok",
+              "passed": true,
+              "expected": 32,
+              "unit": "count",
+              "resolved_period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "path": "insights.0.claims.4",
+              "code": "ok",
+              "passed": true,
+              "expected": 1.5335648148148149,
+              "unit": "days",
+              "resolved_period": {
+                "start": "2026-04-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "path": "insights.0.claims.5",
+              "code": "ok",
+              "passed": true,
+              "expected": 0.2747822480298632,
+              "unit": "ratio",
+              "resolved_period": {
+                "start": "2026-04-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "path": "task_requirements",
+              "code": "ok",
+              "passed": true,
+              "rules_applied": [],
+              "coverage": "limited_lexical_rules"
+            }
+          ],
+          "checks_passed": 7,
+          "checks_failed": 0,
+          "prose_verified": false,
+          "task_success_verified": false,
+          "tolerances": {
+            "COP": 0.0,
+            "count": 0.0,
+            "ratio": 0.0005,
+            "days": 0.005,
+            "percentage_points": 0.05
+          }
+        }
+      }
+    ],
+    "verification_latency_ms": 0.705,
+    "finalization_latency_ms": 2.625,
+    "verification_scope": "structured_claims_and_limited_task_rules",
+    "latency_seconds": 5.467
+  }
+}

@@ -1,0 +1,588 @@
+{
+  "case_id": "EXP-05",
+  "condition": "B",
+  "attempt_id": "ef8187efa69d49f993d89f2de7f98806",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:33:32.345908+00:00",
+  "finished_at": "2026-11-29T02:33:38.829979+00:00",
+  "ledger_end": {
+    "last_id": 79,
+    "ledger_hash": "12a45f08beb2b3881623edbf6a27850b9cf2ea6b23fe7377cd20627e245712a0",
+    "total_nano": 1101905800,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "stakeholder": "direction",
+    "profile_version": "v1",
+    "period_hint": {
+      "start": "2026-10-01",
+      "end": "2027-01-01"
+    },
+    "run_id": "55a2c2cc1f6d4f71b41a8f24ba04f5fb",
+    "status": "claims_verified",
+    "answer": "En octubre–diciembre de 2026, ORG_B recibió 78.897.000 COP y ORG_D 130.751.000 COP; en conjunto, 209.648.000 COP.\n\nHallazgo: Desembolsos por organización y total combinado\n- disbursed_amount: 78897000 COP [ev_5222c8a7d7d547ad/disbursed_amount|organization=ORG_B]\n- disbursed_amount: 130751000 COP [ev_5222c8a7d7d547ad/disbursed_amount|organization=ORG_D]\n- desembolsos conjuntos ORG_B y ORG_D: 209648000 COP [ev_5222c8a7d7d547ad/disbursed_amount|organization=ORG_B; ev_5222c8a7d7d547ad/disbursed_amount|organization=ORG_D]\nInterpretación: ORG_D recibió más que ORG_B en el periodo; el total conjunto se calcula sumando ambos desembolsos reportados.\nLimitación: Datos sintéticos, no calibrados al cliente.\nLimitación: Periodo interpretado como 2026-10-01 inclusive hasta 2027-01-01 exclusivo.\nLimitación: Datos sintéticos, no calibrados al cliente.",
+    "model": "gpt-6-luna",
+    "smolagents_version": "1.26.0",
+    "error_type": null,
+    "verified": true,
+    "tool_trace": [
+      {
+        "tool": "query_metrics",
+        "arguments": {
+          "metrics": [
+            "disbursed_amount"
+          ],
+          "period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          },
+          "group_by": [
+            "organization"
+          ],
+          "filters": {
+            "organization": [
+              "ORG_B",
+              "ORG_D"
+            ]
+          },
+          "limit": 20
+        },
+        "status": "ok",
+        "evidence_id": "ev_4a4a5606fba14d6c"
+      },
+      {
+        "tool": "query_metrics",
+        "arguments": {
+          "metrics": [
+            "disbursed_amount"
+          ],
+          "period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          },
+          "group_by": [
+            "organization"
+          ],
+          "filters": {
+            "organization": [
+              "ORG_B",
+              "ORG_D"
+            ]
+          },
+          "limit": 20
+        },
+        "status": "ok",
+        "evidence_id": "ev_9b4f8a4bab094613"
+      },
+      {
+        "tool": "query_metrics",
+        "arguments": {
+          "metrics": [
+            "disbursed_amount"
+          ],
+          "period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          },
+          "group_by": [
+            "organization"
+          ],
+          "filters": {
+            "organization": [
+              "ORG_B",
+              "ORG_D"
+            ]
+          },
+          "limit": 20
+        },
+        "status": "ok",
+        "evidence_id": "ev_5222c8a7d7d547ad"
+      },
+      {
+        "tool": "final_answer"
+      }
+    ],
+    "evidence": {
+      "ev_4a4a5606fba14d6c": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_4a4a5606fba14d6c",
+          "run_id": "55a2c2cc1f6d4f71b41a8f24ba04f5fb",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "disbursed_amount"
+          ],
+          "period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          },
+          "group_by": [
+            "organization"
+          ],
+          "filters": {
+            "organization": [
+              "ORG_B",
+              "ORG_D"
+            ]
+          },
+          "rows": [
+            {
+              "row_key": "disbursed_amount|organization=ORG_B",
+              "metric": "disbursed_amount",
+              "organization": "ORG_B",
+              "value": 78897000,
+              "unit": "COP",
+              "sample_size": 14,
+              "period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|organization=ORG_D",
+              "metric": "disbursed_amount",
+              "organization": "ORG_D",
+              "value": 130751000,
+              "unit": "COP",
+              "sample_size": 27,
+              "period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            }
+          ],
+          "total_rows": 2,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      },
+      "ev_9b4f8a4bab094613": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_9b4f8a4bab094613",
+          "run_id": "55a2c2cc1f6d4f71b41a8f24ba04f5fb",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "disbursed_amount"
+          ],
+          "period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          },
+          "group_by": [
+            "organization"
+          ],
+          "filters": {
+            "organization": [
+              "ORG_B",
+              "ORG_D"
+            ]
+          },
+          "rows": [
+            {
+              "row_key": "disbursed_amount|organization=ORG_B",
+              "metric": "disbursed_amount",
+              "organization": "ORG_B",
+              "value": 78897000,
+              "unit": "COP",
+              "sample_size": 14,
+              "period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|organization=ORG_D",
+              "metric": "disbursed_amount",
+              "organization": "ORG_D",
+              "value": 130751000,
+              "unit": "COP",
+              "sample_size": 27,
+              "period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            }
+          ],
+          "total_rows": 2,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      },
+      "ev_5222c8a7d7d547ad": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_5222c8a7d7d547ad",
+          "run_id": "55a2c2cc1f6d4f71b41a8f24ba04f5fb",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "disbursed_amount"
+          ],
+          "period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          },
+          "group_by": [
+            "organization"
+          ],
+          "filters": {
+            "organization": [
+              "ORG_B",
+              "ORG_D"
+            ]
+          },
+          "rows": [
+            {
+              "row_key": "disbursed_amount|organization=ORG_B",
+              "metric": "disbursed_amount",
+              "organization": "ORG_B",
+              "value": 78897000,
+              "unit": "COP",
+              "sample_size": 14,
+              "period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|organization=ORG_D",
+              "metric": "disbursed_amount",
+              "organization": "ORG_D",
+              "value": 130751000,
+              "unit": "COP",
+              "sample_size": 27,
+              "period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            }
+          ],
+          "total_rows": 2,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      }
+    },
+    "usage": {
+      "model_calls": 4,
+      "input_tokens": 19947,
+      "output_tokens": 636,
+      "estimated_cost_usd": 0.002811375,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.1019058,
+      "stop_reason": null
+    },
+    "decision_brief": {
+      "status": "complete",
+      "summary": "En octubre–diciembre de 2026, ORG_B recibió 78.897.000 COP y ORG_D 130.751.000 COP; en conjunto, 209.648.000 COP.",
+      "insights": [
+        {
+          "finding": "Desembolsos por organización y total combinado",
+          "claims": [
+            {
+              "kind": "direct",
+              "metric": "disbursed_amount",
+              "value": 78897000,
+              "unit": "COP",
+              "ref": {
+                "evidence_id": "ev_5222c8a7d7d547ad",
+                "row_key": "disbursed_amount|organization=ORG_B",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "kind": "direct",
+              "metric": "disbursed_amount",
+              "value": 130751000,
+              "unit": "COP",
+              "ref": {
+                "evidence_id": "ev_5222c8a7d7d547ad",
+                "row_key": "disbursed_amount|organization=ORG_D",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "kind": "derived",
+              "metric": "desembolsos conjuntos ORG_B y ORG_D",
+              "value": 209648000,
+              "unit": "COP",
+              "operation": "sum",
+              "operands": [
+                {
+                  "evidence_id": "ev_5222c8a7d7d547ad",
+                  "row_key": "disbursed_amount|organization=ORG_B",
+                  "field": "value"
+                },
+                {
+                  "evidence_id": "ev_5222c8a7d7d547ad",
+                  "row_key": "disbursed_amount|organization=ORG_D",
+                  "field": "value"
+                }
+              ],
+              "period": null
+            }
+          ],
+          "observations": [],
+          "interpretation": "ORG_D recibió más que ORG_B en el periodo; el total conjunto se calcula sumando ambos desembolsos reportados.",
+          "recommendation": null,
+          "limitations": [
+            "Datos sintéticos, no calibrados al cliente."
+          ]
+        }
+      ],
+      "limitations": [
+        "Periodo interpretado como 2026-10-01 inclusive hasta 2027-01-01 exclusivo.",
+        "Datos sintéticos, no calibrados al cliente."
+      ],
+      "follow_up_questions": [],
+      "run_id": "55a2c2cc1f6d4f71b41a8f24ba04f5fb",
+      "stakeholder": "direction",
+      "schema_version": "v1",
+      "verification_status": "unverified"
+    },
+    "format_valid": true,
+    "schema_errors": [],
+    "verification_status": "claims_verified",
+    "verification_report": {
+      "verifier_version": "v1",
+      "status": "claims_verified",
+      "checks": [
+        {
+          "path": "insights.0.claims.0",
+          "code": "ok",
+          "passed": true,
+          "expected": 78897000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          }
+        },
+        {
+          "path": "insights.0.claims.1",
+          "code": "ok",
+          "passed": true,
+          "expected": 130751000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          }
+        },
+        {
+          "path": "insights.0.claims.2",
+          "code": "ok",
+          "passed": true,
+          "expected": 209648000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          },
+          "operation": "sum"
+        },
+        {
+          "path": "task_requirements",
+          "code": "ok",
+          "passed": true,
+          "rules_applied": [],
+          "coverage": "limited_lexical_rules"
+        }
+      ],
+      "checks_passed": 4,
+      "checks_failed": 0,
+      "prose_verified": false,
+      "task_success_verified": false,
+      "tolerances": {
+        "COP": 0.0,
+        "count": 0.0,
+        "ratio": 0.0005,
+        "days": 0.005,
+        "percentage_points": 0.05
+      }
+    },
+    "recovery": {
+      "version": "v1",
+      "attempted": false,
+      "outcome": "not_needed",
+      "reason": null,
+      "model_calls": 0,
+      "cost_usd": 0.0
+    },
+    "audit_attempts": [
+      {
+        "status": "unverified",
+        "format_valid": true,
+        "schema_errors": [],
+        "raw_candidate": "{\"status\":\"complete\",\"summary\":\"En octubre–diciembre de 2026, ORG_B recibió 78.897.000 COP y ORG_D 130.751.000 COP; en conjunto, 209.648.000 COP.\",\"insights\":[{\"finding\":\"Desembolsos por organización y total combinado\",\"interpretation\":\"ORG_D recibió más que ORG_B en el periodo; el total conjunto se calcula sumando ambos desembolsos reportados.\",\"claims\":[{\"kind\":\"direct\",\"metric\":\"disbursed_amount\",\"value\":78897000,\"unit\":\"COP\",\"period\":{\"start\":\"2026-10-01\",\"end\":\"2027-01-01\"},\"ref\":{\"evidence_id\":\"ev_5222c8a7d7d547ad\",\"row_key\":\"disbursed_amount|organization=ORG_B\"}},{\"kind\":\"direct\",\"metric\":\"disbursed_amount\",\"value\":130751000,\"unit\":\"COP\",\"period\":{\"start\":\"2026-10-01\",\"end\":\"2027-01-01\"},\"ref\":{\"evidence_id\":\"ev_5222c8a7d7d547ad\",\"row_key\":\"disbursed_amount|organization=ORG_D\"}},{\"kind\":\"derived\",\"metric\":\"desembolsos conjuntos ORG_B y ORG_D\",\"value\":209648000,\"unit\":\"COP\",\"operation\":\"sum\",\"operands\":[{\"evidence_id\":\"ev_5222c8a7d7d547ad\",\"row_key\":\"disbursed_amount|organization=ORG_B\"},{\"evidence_id\":\"ev_5222c8a7d7d547ad\",\"row_key\":\"disbursed_amount|organization=ORG_D\"}]}],\"recommendation\":null,\"limitations\":[\"Datos sintéticos, no calibrados al cliente.\"]}],\"limitations\":[\"Periodo interpretado como 2026-10-01 inclusive hasta 2027-01-01 exclusivo.\",\"Datos sintéticos, no calibrados al cliente.\"]}",
+        "decision_brief": {
+          "status": "complete",
+          "summary": "En octubre–diciembre de 2026, ORG_B recibió 78.897.000 COP y ORG_D 130.751.000 COP; en conjunto, 209.648.000 COP.",
+          "insights": [
+            {
+              "finding": "Desembolsos por organización y total combinado",
+              "claims": [
+                {
+                  "kind": "direct",
+                  "metric": "disbursed_amount",
+                  "value": 78897000,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_5222c8a7d7d547ad",
+                    "row_key": "disbursed_amount|organization=ORG_B",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-10-01",
+                    "end": "2027-01-01"
+                  }
+                },
+                {
+                  "kind": "direct",
+                  "metric": "disbursed_amount",
+                  "value": 130751000,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_5222c8a7d7d547ad",
+                    "row_key": "disbursed_amount|organization=ORG_D",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-10-01",
+                    "end": "2027-01-01"
+                  }
+                },
+                {
+                  "kind": "derived",
+                  "metric": "desembolsos conjuntos ORG_B y ORG_D",
+                  "value": 209648000,
+                  "unit": "COP",
+                  "operation": "sum",
+                  "operands": [
+                    {
+                      "evidence_id": "ev_5222c8a7d7d547ad",
+                      "row_key": "disbursed_amount|organization=ORG_B",
+                      "field": "value"
+                    },
+                    {
+                      "evidence_id": "ev_5222c8a7d7d547ad",
+                      "row_key": "disbursed_amount|organization=ORG_D",
+                      "field": "value"
+                    }
+                  ],
+                  "period": null
+                }
+              ],
+              "observations": [],
+              "interpretation": "ORG_D recibió más que ORG_B en el periodo; el total conjunto se calcula sumando ambos desembolsos reportados.",
+              "recommendation": null,
+              "limitations": [
+                "Datos sintéticos, no calibrados al cliente."
+              ]
+            }
+          ],
+          "limitations": [
+            "Periodo interpretado como 2026-10-01 inclusive hasta 2027-01-01 exclusivo.",
+            "Datos sintéticos, no calibrados al cliente."
+          ],
+          "follow_up_questions": [],
+          "run_id": "55a2c2cc1f6d4f71b41a8f24ba04f5fb",
+          "stakeholder": "direction",
+          "schema_version": "v1",
+          "verification_status": "unverified"
+        },
+        "verification_report": {
+          "verifier_version": "v1",
+          "status": "claims_verified",
+          "checks": [
+            {
+              "path": "insights.0.claims.0",
+              "code": "ok",
+              "passed": true,
+              "expected": 78897000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "path": "insights.0.claims.1",
+              "code": "ok",
+              "passed": true,
+              "expected": 130751000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "path": "insights.0.claims.2",
+              "code": "ok",
+              "passed": true,
+              "expected": 209648000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              },
+              "operation": "sum"
+            },
+            {
+              "path": "task_requirements",
+              "code": "ok",
+              "passed": true,
+              "rules_applied": [],
+              "coverage": "limited_lexical_rules"
+            }
+          ],
+          "checks_passed": 4,
+          "checks_failed": 0,
+          "prose_verified": false,
+          "task_success_verified": false,
+          "tolerances": {
+            "COP": 0.0,
+            "count": 0.0,
+            "ratio": 0.0005,
+            "days": 0.005,
+            "percentage_points": 0.05
+          }
+        }
+      }
+    ],
+    "verification_latency_ms": 0.4045,
+    "finalization_latency_ms": 1.8772,
+    "verification_scope": "structured_claims_and_limited_task_rules",
+    "latency_seconds": 6.471
+  }
+}

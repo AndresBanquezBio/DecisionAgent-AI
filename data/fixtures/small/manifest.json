@@ -1,0 +1,25 @@
+{
+  "dataset_version": "synthetic-v1-seed42-n12",
+  "seed": 42,
+  "period": {
+    "start": "2026-01-01 00:00:00",
+    "end_exclusive": "2027-01-01 00:00:00"
+  },
+  "currency": "COP",
+  "synthetic": true,
+  "counts": {
+    "organizations": 4,
+    "funding_sources": 3,
+    "requests": 12,
+    "inflows": 36,
+    "disbursements": 8
+  },
+  "sha256_sqlite": "a5df69c9273680c17b14e944f5785e8d1092c22f4dcf7a7f707cadb708e0d016",
+  "assumptions": [
+    "One source per request; single approval stage; final state at year end",
+    "English status codes: draft, pending, approved, rejected",
+    "Simulated amounts and rates; not calibrated to client",
+    "Opening balances and inflows scaled by request count; insufficient cash delays disbursements",
+    "No detailed versions, taxes, real identities, banking details or post-approval corrections"
+  ]
+}

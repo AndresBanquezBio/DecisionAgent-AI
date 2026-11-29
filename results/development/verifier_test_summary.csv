@@ -1,0 +1,6 @@
+﻿case,expected,observed,test_passed,checks_passed,checks_failed,errors,latency_ms
+Respuesta original de Luna,claims_verified,claims_verified,True,2,0,[],0.7631
+Error numérico: ratio 0.584,failed,failed,True,0,1,['numeric_mismatch'],0.8436
+Omisión de participación,failed,failed,True,0,1,['invalid_brief_or_registry'],7.6404
+Referencia inexistente,failed,failed,True,0,1,['evidence_not_found'],0.196
+Permisos incompatibles,failed,failed,True,0,1,['scope_mismatch'],0.2218

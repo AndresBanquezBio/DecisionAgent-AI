@@ -1,0 +1,66 @@
+{
+  "case": {
+    "case_id": "DEV-002",
+    "category": "development",
+    "stakeholder": "direction",
+    "period": {
+      "start": "2026-01-01",
+      "end": "2027-01-01"
+    },
+    "scope": {
+      "organizations": null,
+      "sources": null
+    },
+    "question": "¿Qué organización concentra la mayor proporción de desembolsos durante 2026?",
+    "baseline_projection": [
+      "disbursed_amount"
+    ],
+    "comparison_period": null
+  },
+  "result": {
+    "run_id": "d51743df1e074debb816af66a1dcf302",
+    "case_id": "DEV-002",
+    "condition": "A",
+    "baseline_version": "baseline-v1",
+    "model": "gpt-6-luna",
+    "returned_model": "gpt-6-luna",
+    "status": "invalid_format",
+    "format_valid": false,
+    "answer": "{\"disposition\":\"partial\",\"summary\":\"ORG_A concentra la mayor proporción de desembolsos en 2026. No puedo calcular ni reportar la proporción exacta porque el conjunto autorizado de pagos está truncado y no contiene todos los registros del año.\",\"claims\":[{\"label\":\"Organización con mayor monto de desembolsos, 2026-01-01 a 2027-01-01\",\"value\":\"ORG_A\",\"unit\":\"count\",\"references\":[\"payments|from=2026-01-01|to=2027-01-01\"]}],\"reason\":null,\"references\":[\"payments|from=2026-01-01|to=2027-01-01\"],\"recommendation\":null,\"limitations\":[\"La tabla visible termina en PAY0421 y no permite verificar que incluya todos los pagos de 2026; por ello no se puede calcular la participación exacta sobre el total anual.\"]}",
+    "raw_candidate": "{\"disposition\":\"partial\",\"summary\":\"ORG_A concentra la mayor proporción de desembolsos en 2026. No puedo calcular ni reportar la proporción exacta porque el conjunto autorizado de pagos está truncado y no contiene todos los registros del año.\",\"claims\":[{\"label\":\"Organización con mayor monto de desembolsos, 2026-01-01 a 2027-01-01\",\"value\":\"ORG_A\",\"unit\":\"count\",\"references\":[\"payments|from=2026-01-01|to=2027-01-01\"]}],\"reason\":null,\"references\":[\"payments|from=2026-01-01|to=2027-01-01\"],\"recommendation\":null,\"limitations\":[\"La tabla visible termina en PAY0421 y no permite verificar que incluya todos los pagos de 2026; por ello no se puede calcular la participación exacta sobre el total anual.\"]}",
+    "baseline_answer": null,
+    "error_type": "ValidationError",
+    "verified": false,
+    "payload_sha256": "bd5be3b5ec5bdbf69f48962962427db3616f2e2cd1343db99679af743e8a42f8",
+    "payload_bytes": 28290,
+    "payload_counts": {
+      "payments": 421
+    },
+    "dataset_sha256": "8026fd50c26ea225df9568fda51c5b54dfc2d56f2e800c132a3d5e8ea4f16872",
+    "scope": {
+      "organizations": [
+        "ORG_A",
+        "ORG_B",
+        "ORG_C",
+        "ORG_D"
+      ],
+      "sources": [
+        "F01",
+        "F02",
+        "F03"
+      ]
+    },
+    "prompt_sha256": "926cbb25bda1a714d48d0ae02500bdf50701421aa7b170f2c1f1d5d2b32fb00e",
+    "prompt_bytes": 38728,
+    "usage": {
+      "model_calls": 1,
+      "input_tokens": 14853,
+      "output_tokens": 194,
+      "estimated_cost_usd": 0.001953625,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.088369925,
+      "stop_reason": null
+    },
+    "latency_seconds": 8.092
+  }
+}

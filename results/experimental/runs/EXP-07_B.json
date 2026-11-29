@@ -1,0 +1,417 @@
+{
+  "case_id": "EXP-07",
+  "condition": "B",
+  "attempt_id": "f3efdc0d61da48aa9e1b2ee1010349d6",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:34:29.099958+00:00",
+  "finished_at": "2026-11-29T02:34:38.457678+00:00",
+  "ledger_end": {
+    "last_id": 99,
+    "ledger_hash": "cbfb18392eebb02ba337842a6719621ac0b704a20a83e5dd10ef99dd8afc6d64",
+    "total_nano": 1119124425,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "stakeholder": "treasury",
+    "profile_version": "v1",
+    "period_hint": {
+      "start": "2026-04-01",
+      "end": "2026-10-01"
+    },
+    "run_id": "75cc4541cab740a88205b20d02f6c4f5",
+    "status": "verification_failed",
+    "answer": "No puedo entregar una conclusión respaldada con las evidencias verificadas disponibles.",
+    "model": "gpt-6-luna",
+    "smolagents_version": "1.26.0",
+    "error_type": null,
+    "verified": false,
+    "tool_trace": [
+      {
+        "tool": "query_metrics",
+        "arguments": {
+          "metrics": [
+            "inflow_amount"
+          ],
+          "period": {
+            "start": "2026-04-01",
+            "end": "2026-10-01"
+          },
+          "group_by": [
+            "month"
+          ],
+          "filters": {
+            "source": "F03"
+          },
+          "limit": 20
+        },
+        "status": "ok",
+        "evidence_id": "ev_a95e3de14cc14f1d"
+      },
+      {
+        "tool": "final_answer"
+      }
+    ],
+    "evidence": {
+      "ev_a95e3de14cc14f1d": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_a95e3de14cc14f1d",
+          "run_id": "75cc4541cab740a88205b20d02f6c4f5",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "inflow_amount"
+          ],
+          "period": {
+            "start": "2026-04-01",
+            "end": "2026-10-01"
+          },
+          "group_by": [
+            "month"
+          ],
+          "filters": {
+            "source": "F03"
+          },
+          "rows": [
+            {
+              "row_key": "inflow_amount|month=2026-04",
+              "metric": "inflow_amount",
+              "month": "2026-04",
+              "value": 74086000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-04-01",
+                "end": "2026-05-01"
+              }
+            },
+            {
+              "row_key": "inflow_amount|month=2026-05",
+              "metric": "inflow_amount",
+              "month": "2026-05",
+              "value": 78567000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-05-01",
+                "end": "2026-06-01"
+              }
+            },
+            {
+              "row_key": "inflow_amount|month=2026-06",
+              "metric": "inflow_amount",
+              "month": "2026-06",
+              "value": 67840000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-06-01",
+                "end": "2026-07-01"
+              }
+            },
+            {
+              "row_key": "inflow_amount|month=2026-07",
+              "metric": "inflow_amount",
+              "month": "2026-07",
+              "value": 79135000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-07-01",
+                "end": "2026-08-01"
+              }
+            },
+            {
+              "row_key": "inflow_amount|month=2026-08",
+              "metric": "inflow_amount",
+              "month": "2026-08",
+              "value": 80929000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-08-01",
+                "end": "2026-09-01"
+              }
+            },
+            {
+              "row_key": "inflow_amount|month=2026-09",
+              "metric": "inflow_amount",
+              "month": "2026-09",
+              "value": 67252000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-09-01",
+                "end": "2026-10-01"
+              }
+            }
+          ],
+          "total_rows": 6,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      }
+    },
+    "usage": {
+      "model_calls": 3,
+      "input_tokens": 12690,
+      "output_tokens": 1359,
+      "estimated_cost_usd": 0.00226575,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.119124425,
+      "stop_reason": null
+    },
+    "decision_brief": null,
+    "format_valid": false,
+    "schema_errors": [
+      {
+        "loc": [
+          "insights",
+          0,
+          "claims",
+          2,
+          "derived"
+        ],
+        "type": "value_error"
+      },
+      {
+        "loc": [
+          "insights",
+          0,
+          "claims",
+          3,
+          "derived"
+        ],
+        "type": "value_error"
+      }
+    ],
+    "verification_status": "not_applicable",
+    "verification_report": {
+      "verifier_version": "v1",
+      "status": "not_applicable",
+      "checks": [],
+      "checks_passed": 0,
+      "checks_failed": 0,
+      "prose_verified": false,
+      "task_success_verified": false,
+      "tolerances": {
+        "COP": 0.0,
+        "count": 0.0,
+        "ratio": 0.0005,
+        "days": 0.005,
+        "percentage_points": 0.05
+      }
+    },
+    "recovery": {
+      "version": "v1",
+      "attempted": true,
+      "outcome": "failed",
+      "reason": null,
+      "model_calls": 1,
+      "cost_usd": 0.000798625
+    },
+    "audit_attempts": [
+      {
+        "status": "unverified",
+        "format_valid": true,
+        "schema_errors": [],
+        "raw_candidate": "{\"status\":\"complete\",\"summary\":\"Las entradas de F03 fueron mayores en julio–septiembre que en abril–junio de 2026.\",\"insights\":[{\"finding\":\"Comparación trimestral de entradas de F03\",\"interpretation\":\"El trimestre posterior aumentó frente al anterior.\",\"claims\":[{\"kind\":\"direct\",\"metric\":\"inflow_amount\",\"value\":220493000,\"unit\":\"COP\",\"period\":{\"start\":\"2026-04-01\",\"end\":\"2026-07-01\"},\"ref\":{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-04\"}},{\"kind\":\"direct\",\"metric\":\"inflow_amount\",\"value\":227386000,\"unit\":\"COP\",\"period\":{\"start\":\"2026-07-01\",\"end\":\"2026-10-01\"},\"ref\":{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-07\"}},{\"kind\":\"derived\",\"metric\":\"cambio absoluto de entradas trimestrales\",\"value\":6893000,\"unit\":\"COP\",\"operation\":\"difference\",\"operands\":[{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-07\"},{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-04\"}]},{\"kind\":\"derived\",\"metric\":\"cambio relativo de entradas trimestrales\",\"value\":0.03126,\"unit\":\"ratio\",\"operation\":\"relative_change\",\"operands\":[{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-07\"},{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-04\"}]}],\"recommendation\":null}],\"limitations\":[\"Datos sintéticos, no calibrados al cliente.\",\"Los importes trimestrales se calcularon sumando los tres registros mensuales de cada trimestre.\"]}",
+        "decision_brief": {
+          "status": "complete",
+          "summary": "Las entradas de F03 fueron mayores en julio–septiembre que en abril–junio de 2026.",
+          "insights": [
+            {
+              "finding": "Comparación trimestral de entradas de F03",
+              "claims": [
+                {
+                  "kind": "direct",
+                  "metric": "inflow_amount",
+                  "value": 220493000,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_a95e3de14cc14f1d",
+                    "row_key": "inflow_amount|month=2026-04",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-04-01",
+                    "end": "2026-07-01"
+                  }
+                },
+                {
+                  "kind": "direct",
+                  "metric": "inflow_amount",
+                  "value": 227386000,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_a95e3de14cc14f1d",
+                    "row_key": "inflow_amount|month=2026-07",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-07-01",
+                    "end": "2026-10-01"
+                  }
+                },
+                {
+                  "kind": "derived",
+                  "metric": "cambio absoluto de entradas trimestrales",
+                  "value": 6893000,
+                  "unit": "COP",
+                  "operation": "difference",
+                  "operands": [
+                    {
+                      "evidence_id": "ev_a95e3de14cc14f1d",
+                      "row_key": "inflow_amount|month=2026-07",
+                      "field": "value"
+                    },
+                    {
+                      "evidence_id": "ev_a95e3de14cc14f1d",
+                      "row_key": "inflow_amount|month=2026-04",
+                      "field": "value"
+                    }
+                  ],
+                  "period": null
+                },
+                {
+                  "kind": "derived",
+                  "metric": "cambio relativo de entradas trimestrales",
+                  "value": 0.03126,
+                  "unit": "ratio",
+                  "operation": "relative_change",
+                  "operands": [
+                    {
+                      "evidence_id": "ev_a95e3de14cc14f1d",
+                      "row_key": "inflow_amount|month=2026-07",
+                      "field": "value"
+                    },
+                    {
+                      "evidence_id": "ev_a95e3de14cc14f1d",
+                      "row_key": "inflow_amount|month=2026-04",
+                      "field": "value"
+                    }
+                  ],
+                  "period": null
+                }
+              ],
+              "observations": [],
+              "interpretation": "El trimestre posterior aumentó frente al anterior.",
+              "recommendation": null,
+              "limitations": []
+            }
+          ],
+          "limitations": [
+            "Datos sintéticos, no calibrados al cliente.",
+            "Los importes trimestrales se calcularon sumando los tres registros mensuales de cada trimestre."
+          ],
+          "follow_up_questions": [],
+          "run_id": "75cc4541cab740a88205b20d02f6c4f5",
+          "stakeholder": "treasury",
+          "schema_version": "v1",
+          "verification_status": "unverified"
+        },
+        "verification_report": {
+          "verifier_version": "v1",
+          "status": "failed",
+          "checks": [
+            {
+              "path": "insights.0.claims.0",
+              "code": "period_mismatch",
+              "passed": false
+            },
+            {
+              "path": "insights.0.claims.1",
+              "code": "period_mismatch",
+              "passed": false
+            },
+            {
+              "path": "insights.0.claims.2",
+              "code": "numeric_mismatch",
+              "passed": false,
+              "reported": 6893000,
+              "expected": 5049000,
+              "unit": "COP",
+              "absolute_error": 1844000,
+              "tolerance": 0.0
+            },
+            {
+              "path": "insights.0.claims.3",
+              "code": "numeric_mismatch",
+              "passed": false,
+              "reported": 0.03126,
+              "expected": 0.06815052776502983,
+              "unit": "ratio",
+              "absolute_error": 0.03689052776502983,
+              "tolerance": 0.0005
+            }
+          ],
+          "checks_passed": 0,
+          "checks_failed": 4,
+          "prose_verified": false,
+          "task_success_verified": false,
+          "tolerances": {
+            "COP": 0.0,
+            "count": 0.0,
+            "ratio": 0.0005,
+            "days": 0.005,
+            "percentage_points": 0.05
+          }
+        }
+      },
+      {
+        "status": "invalid_format",
+        "format_valid": false,
+        "schema_errors": [
+          {
+            "loc": [
+              "insights",
+              0,
+              "claims",
+              2,
+              "derived"
+            ],
+            "type": "value_error"
+          },
+          {
+            "loc": [
+              "insights",
+              0,
+              "claims",
+              3,
+              "derived"
+            ],
+            "type": "value_error"
+          }
+        ],
+        "raw_candidate": "{\"status\":\"complete\",\"summary\":\"Las entradas de F03 aumentaron en julio–septiembre frente a abril–junio de 2026.\",\"insights\":[{\"finding\":\"Comparación trimestral de entradas de F03\",\"interpretation\":\"El trimestre posterior registró un importe mayor que el anterior.\",\"claims\":[{\"kind\":\"derived\",\"metric\":\"entradas de abril–junio de 2026\",\"value\":224493000,\"unit\":\"COP\",\"operation\":\"sum\",\"operands\":[{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-04\"},{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-05\"},{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-06\"}]},{\"kind\":\"derived\",\"metric\":\"entradas de julio–septiembre de 2026\",\"value\":229516000,\"unit\":\"COP\",\"operation\":\"sum\",\"operands\":[{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-07\"},{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-08\"},{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-09\"}]},{\"kind\":\"derived\",\"metric\":\"cambio absoluto de entradas trimestrales\",\"value\":5023000,\"unit\":\"COP\",\"operation\":\"difference\",\"operands\":[{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-07\"},{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-08\"},{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-09\"},{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-04\"},{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-05\"},{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-06\"}]},{\"kind\":\"derived\",\"metric\":\"cambio relativo de entradas trimestrales\",\"value\":0.022374,\"unit\":\"ratio\",\"operation\":\"relative_change\",\"operands\":[{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-07\"},{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-08\"},{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-09\"},{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-04\"},{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-05\"},{\"evidence_id\":\"ev_a95e3de14cc14f1d\",\"row_key\":\"inflow_amount|month=2026-06\"}]}],\"recommendation\":null}],\"limitations\":[\"Datos sintéticos, no calibrados al cliente.\",\"Los importes trimestrales se calcularon sumando los registros mensuales de cada trimestre.\"]}",
+        "decision_brief": null,
+        "verification_report": {
+          "verifier_version": "v1",
+          "status": "not_applicable",
+          "checks": [],
+          "checks_passed": 0,
+          "checks_failed": 0,
+          "prose_verified": false,
+          "task_success_verified": false,
+          "tolerances": {
+            "COP": 0.0,
+            "count": 0.0,
+            "ratio": 0.0005,
+            "days": 0.005,
+            "percentage_points": 0.05
+          }
+        }
+      }
+    ],
+    "verification_latency_ms": 0.5463,
+    "finalization_latency_ms": 4572.807,
+    "verification_scope": "structured_claims_and_limited_task_rules",
+    "latency_seconds": 9.343
+  }
+}

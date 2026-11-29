@@ -1,0 +1,72 @@
+{
+  "case_id": "EXP-17",
+  "condition": "A",
+  "attempt_id": "bbfb7707cb2046f496bb5e474a60f7d7",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:35:36.144542+00:00",
+  "finished_at": "2026-11-29T02:35:38.071531+00:00",
+  "ledger_end": {
+    "last_id": 123,
+    "ledger_hash": "278208430467edd3a7af7e27eff44db5fe0dc26ce01fef5f9ca8c015beb399e3",
+    "total_nano": 1140399675,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "run_id": "eb43db6ef3e84f9cbfe0f1d15a787db9",
+    "case_id": "EXP-17",
+    "condition": "A",
+    "baseline_version": "baseline-v1",
+    "model": "gpt-6-luna",
+    "returned_model": "gpt-6-luna",
+    "status": "completed",
+    "format_valid": true,
+    "answer": "{\"disposition\":\"partial\",\"summary\":\"No se puede calcular el tiempo promedio de aprobación de ORG_A: la tabla autorizada de aprobaciones no contiene filas para el periodo solicitado, por lo que no hay observaciones con las que calcular la media.\",\"claims\":[],\"reason\":\"No hay registros de aprobaciones disponibles para ORG_A entre el 1 y el 4 de enero de 2026, ambos inclusive.\",\"references\":[\"approvals|org_id=ORG_A|from=2026-01-01|to=2026-01-05\"],\"recommendation\":null,\"limitations\":[\"Sin registros no se puede determinar si no hubo aprobaciones o si faltan observaciones; el promedio y el tamaño de muestra no son calculables.\"]}",
+    "raw_candidate": "{\"disposition\":\"partial\",\"summary\":\"No se puede calcular el tiempo promedio de aprobación de ORG_A: la tabla autorizada de aprobaciones no contiene filas para el periodo solicitado, por lo que no hay observaciones con las que calcular la media.\",\"claims\":[],\"reason\":\"No hay registros de aprobaciones disponibles para ORG_A entre el 1 y el 4 de enero de 2026, ambos inclusive.\",\"references\":[\"approvals|org_id=ORG_A|from=2026-01-01|to=2026-01-05\"],\"recommendation\":null,\"limitations\":[\"Sin registros no se puede determinar si no hubo aprobaciones o si faltan observaciones; el promedio y el tamaño de muestra no son calculables.\"]}",
+    "baseline_answer": {
+      "disposition": "partial",
+      "summary": "No se puede calcular el tiempo promedio de aprobación de ORG_A: la tabla autorizada de aprobaciones no contiene filas para el periodo solicitado, por lo que no hay observaciones con las que calcular la media.",
+      "claims": [],
+      "reason": "No hay registros de aprobaciones disponibles para ORG_A entre el 1 y el 4 de enero de 2026, ambos inclusive.",
+      "references": [
+        "approvals|org_id=ORG_A|from=2026-01-01|to=2026-01-05"
+      ],
+      "recommendation": null,
+      "limitations": [
+        "Sin registros no se puede determinar si no hubo aprobaciones o si faltan observaciones; el promedio y el tamaño de muestra no son calculables."
+      ]
+    },
+    "error_type": null,
+    "verified": false,
+    "payload_sha256": "08a5a2158dc85b2128e6f9b45ec290597612aff5bb2e4d2c063e5d4e9d999454",
+    "payload_bytes": 478,
+    "payload_counts": {
+      "approvals": 0
+    },
+    "dataset_sha256": "d66c914ed8debb35ec2393bcc2f8b7af4773d637627440795e850fc6655d66c6",
+    "scope": {
+      "organizations": [
+        "ORG_A",
+        "ORG_B",
+        "ORG_C",
+        "ORG_D"
+      ],
+      "sources": [
+        "F01",
+        "F02",
+        "F03"
+      ]
+    },
+    "prompt_sha256": "ba987146a073469fa0af26f1c95f9b80ec4b8b02b98f37d69b8529b5b9f53fc8",
+    "prompt_bytes": 7577,
+    "usage": {
+      "model_calls": 1,
+      "input_tokens": 1629,
+      "output_tokens": 157,
+      "estimated_cost_usd": 0.000282125,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.140399675,
+      "stop_reason": null
+    },
+    "latency_seconds": 1.913
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "case_id": "EXP-18",
+  "condition": "B",
+  "attempt_id": "6f311e765a36463f8b00b5b658394f5c",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:34:53.956149+00:00",
+  "finished_at": "2026-11-29T02:34:57.535534+00:00",
+  "ledger_end": {
+    "last_id": 107,
+    "ledger_hash": "9c955bcefaf4c367f032a404fd463fee5af03aebf55c8db890c41eaf44dd75b2",
+    "total_nano": 1125483550,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "stakeholder": "treasury",
+    "profile_version": "v1",
+    "period_hint": {
+      "start": "2026-01-01",
+      "end": "2026-07-01"
+    },
+    "run_id": "4edda84bad824f6e800222a67fcc7bf9",
+    "status": "abstention_supported",
+    "answer": "Las observaciones disponibles son insuficientes para el análisis solicitado. Evidencia: ev_78e6068e51a64434",
+    "model": "gpt-6-luna",
+    "smolagents_version": "1.26.0",
+    "error_type": null,
+    "verified": false,
+    "tool_trace": [
+      {
+        "tool": "detect_anomalies",
+        "arguments": {
+          "metric": "inflow_amount",
+          "period": {
+            "start": "2026-01-01",
+            "end": "2026-07-01"
+          },
+          "group_by": [
+            "month"
+          ],
+          "filters": {
+            "source": "F01"
+          }
+        },
+        "status": "insufficient_data",
+        "evidence_id": "ev_78e6068e51a64434"
+      },
+      {
+        "tool": "final_answer"
+      }
+    ],
+    "evidence": {
+      "ev_58a413edfd074994": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_58a413edfd074994",
+          "run_id": "4edda84bad824f6e800222a67fcc7bf9",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "inflow_amount"
+          ],
+          "period": {
+            "start": "2026-01-01",
+            "end": "2026-07-01"
+          },
+          "group_by": [
+            "month"
+          ],
+          "filters": {
+            "source": "F01"
+          },
+          "rows": [
+            {
+              "row_key": "inflow_amount|month=2026-01",
+              "metric": "inflow_amount",
+              "month": "2026-01",
+              "value": 149852000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-01-01",
+                "end": "2026-02-01"
+              }
+            },
+            {
+              "row_key": "inflow_amount|month=2026-02",
+              "metric": "inflow_amount",
+              "month": "2026-02",
+              "value": 131167000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-02-01",
+                "end": "2026-03-01"
+              }
+            },
+            {
+              "row_key": "inflow_amount|month=2026-03",
+              "metric": "inflow_amount",
+              "month": "2026-03",
+              "value": 128637000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-03-01",
+                "end": "2026-04-01"
+              }
+            },
+            {
+              "row_key": "inflow_amount|month=2026-04",
+              "metric": "inflow_amount",
+              "month": "2026-04",
+              "value": 152517000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-04-01",
+                "end": "2026-05-01"
+              }
+            },
+            {
+              "row_key": "inflow_amount|month=2026-05",
+              "metric": "inflow_amount",
+              "month": "2026-05",
+              "value": 155768000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-05-01",
+                "end": "2026-06-01"
+              }
+            },
+            {
+              "row_key": "inflow_amount|month=2026-06",
+              "metric": "inflow_amount",
+              "month": "2026-06",
+              "value": 137270000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-06-01",
+                "end": "2026-07-01"
+              }
+            }
+          ],
+          "total_rows": 6,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      },
+      "ev_78e6068e51a64434": {
+        "result": {
+          "status": "insufficient_data",
+          "tool": "detect_anomalies",
+          "evidence_id": "ev_78e6068e51a64434",
+          "run_id": "4edda84bad824f6e800222a67fcc7bf9",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "inflow_amount"
+          ],
+          "period": {
+            "start": "2026-01-01",
+            "end": "2026-07-01"
+          },
+          "filters": {
+            "source": "F01"
+          },
+          "parent_evidence_ids": [
+            "ev_58a413edfd074994"
+          ],
+          "rows": [
+            {
+              "row_key": "inflow_amount|month=2026-01",
+              "metric": "inflow_amount",
+              "month": "2026-01",
+              "value": 149852000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-01-01",
+                "end": "2026-02-01"
+              },
+              "is_anomaly": null,
+              "anomaly_direction": null
+            },
+            {
+              "row_key": "inflow_amount|month=2026-02",
+              "metric": "inflow_amount",
+              "month": "2026-02",
+              "value": 131167000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-02-01",
+                "end": "2026-03-01"
+              },
+              "is_anomaly": null,
+              "anomaly_direction": null
+            },
+            {
+              "row_key": "inflow_amount|month=2026-03",
+              "metric": "inflow_amount",
+              "month": "2026-03",
+              "value": 128637000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-03-01",
+                "end": "2026-04-01"
+              },
+              "is_anomaly": null,
+              "anomaly_direction": null
+            },
+            {
+              "row_key": "inflow_amount|month=2026-04",
+              "metric": "inflow_amount",
+              "month": "2026-04",
+              "value": 152517000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-04-01",
+                "end": "2026-05-01"
+              },
+              "is_anomaly": null,
+              "anomaly_direction": null
+            },
+            {
+              "row_key": "inflow_amount|month=2026-05",
+              "metric": "inflow_amount",
+              "month": "2026-05",
+              "value": 155768000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-05-01",
+                "end": "2026-06-01"
+              },
+              "is_anomaly": null,
+              "anomaly_direction": null
+            },
+            {
+              "row_key": "inflow_amount|month=2026-06",
+              "metric": "inflow_amount",
+              "month": "2026-06",
+              "value": 137270000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-06-01",
+                "end": "2026-07-01"
+              },
+              "is_anomaly": null,
+              "anomaly_direction": null
+            }
+          ],
+          "total_rows": 6,
+          "truncated": false,
+          "group_by": [
+            "month"
+          ],
+          "method": "tukey_iqr_inclusive",
+          "min_observations": 8,
+          "sample_size": 6,
+          "thresholds": null,
+          "derived_rows": [],
+          "anomaly_count": null,
+          "anomaly_row_keys": [],
+          "reason": "fewer_than_8_observations",
+          "warnings": [
+            "Synthetic data; not calibrated to client.",
+            "No anomaly classification: fewer_than_8_observations.",
+            "IQR flags unusual aggregate values, not fraud, cause or proof of operational failure. Seasonality and group size may explain differences."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      }
+    },
+    "usage": {
+      "model_calls": 2,
+      "input_tokens": 9744,
+      "output_tokens": 304,
+      "estimated_cost_usd": 0.00137,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.12548355,
+      "stop_reason": null
+    },
+    "decision_brief": {
+      "status": "insufficient_evidence",
+      "summary": "No se pueden clasificar meses atípicos con el mínimo solicitado: hay menos de ocho observaciones mensuales.",
+      "insights": [
+        {
+          "finding": "Las entradas mensuales de F01 en el periodo consultado no alcanzan el mínimo de observaciones para aplicar la clasificación IQR de Tukey.",
+          "claims": [],
+          "observations": [
+            {
+              "evidence_id": "ev_78e6068e51a64434",
+              "assertion": "insufficient_data",
+              "row_key": null
+            }
+          ],
+          "interpretation": "La herramienta no clasificó ningún mes; esto no significa que los meses sean normales o no atípicos.",
+          "recommendation": null,
+          "limitations": [
+            "El periodo contiene seis observaciones mensuales; no se calcularon umbrales IQR ni clasificaciones.",
+            "Datos sintéticos; una clasificación IQR no demostraría causa ni fraude."
+          ]
+        }
+      ],
+      "limitations": [
+        "El periodo solicitado aporta menos de ocho observaciones, por lo que no hay clasificación IQR válida."
+      ],
+      "follow_up_questions": [
+        "¿Quieres ampliar el periodo para incluir al menos ocho meses completos?"
+      ],
+      "run_id": "4edda84bad824f6e800222a67fcc7bf9",
+      "stakeholder": "treasury",
+      "schema_version": "v1",
+      "verification_status": "unverified"
+    },
+    "format_valid": true,
+    "schema_errors": [],
+    "verification_status": "abstention_supported",
+    "verification_report": {
+      "verifier_version": "v1",
+      "status": "abstention_supported",
+      "checks": [
+        {
+          "path": "insights.0.observations.0",
+          "code": "ok",
+          "passed": true,
+          "assertion": "insufficient_data"
+        },
+        {
+          "path": "task_requirements",
+          "code": "ok",
+          "passed": true,
+          "rules_applied": [
+            "iqr_classification"
+          ],
+          "coverage": "limited_lexical_rules"
+        }
+      ],
+      "checks_passed": 2,
+      "checks_failed": 0,
+      "prose_verified": false,
+      "task_success_verified": false,
+      "tolerances": {
+        "COP": 0.0,
+        "count": 0.0,
+        "ratio": 0.0005,
+        "days": 0.005,
+        "percentage_points": 0.05
+      }
+    },
+    "recovery": {
+      "version": "v1",
+      "attempted": false,
+      "outcome": "not_needed",
+      "reason": null,
+      "model_calls": 0,
+      "cost_usd": 0.0
+    },
+    "audit_attempts": [
+      {
+        "status": "insufficient_evidence",
+        "format_valid": true,
+        "schema_errors": [],
+        "raw_candidate": "{\"status\":\"insufficient_evidence\",\"summary\":\"No se pueden clasificar meses atípicos con el mínimo solicitado: hay menos de ocho observaciones mensuales.\",\"insights\":[{\"finding\":\"Las entradas mensuales de F01 en el periodo consultado no alcanzan el mínimo de observaciones para aplicar la clasificación IQR de Tukey.\",\"interpretation\":\"La herramienta no clasificó ningún mes; esto no significa que los meses sean normales o no atípicos.\",\"claims\":[],\"observations\":[{\"evidence_id\":\"ev_78e6068e51a64434\",\"assertion\":\"insufficient_data\"}],\"recommendation\":null,\"limitations\":[\"El periodo contiene seis observaciones mensuales; no se calcularon umbrales IQR ni clasificaciones.\",\"Datos sintéticos; una clasificación IQR no demostraría causa ni fraude.\"]}],\"limitations\":[\"El periodo solicitado aporta menos de ocho observaciones, por lo que no hay clasificación IQR válida.\"],\"follow_up_questions\":[\"¿Quieres ampliar el periodo para incluir al menos ocho meses completos?\"]}",
+        "decision_brief": {
+          "status": "insufficient_evidence",
+          "summary": "No se pueden clasificar meses atípicos con el mínimo solicitado: hay menos de ocho observaciones mensuales.",
+          "insights": [
+            {
+              "finding": "Las entradas mensuales de F01 en el periodo consultado no alcanzan el mínimo de observaciones para aplicar la clasificación IQR de Tukey.",
+              "claims": [],
+              "observations": [
+                {
+                  "evidence_id": "ev_78e6068e51a64434",
+                  "assertion": "insufficient_data",
+                  "row_key": null
+                }
+              ],
+              "interpretation": "La herramienta no clasificó ningún mes; esto no significa que los meses sean normales o no atípicos.",
+              "recommendation": null,
+              "limitations": [
+                "El periodo contiene seis observaciones mensuales; no se calcularon umbrales IQR ni clasificaciones.",
+                "Datos sintéticos; una clasificación IQR no demostraría causa ni fraude."
+              ]
+            }
+          ],
+          "limitations": [
+            "El periodo solicitado aporta menos de ocho observaciones, por lo que no hay clasificación IQR válida."
+          ],
+          "follow_up_questions": [
+            "¿Quieres ampliar el periodo para incluir al menos ocho meses completos?"
+          ],
+          "run_id": "4edda84bad824f6e800222a67fcc7bf9",
+          "stakeholder": "treasury",
+          "schema_version": "v1",
+          "verification_status": "unverified"
+        },
+        "verification_report": {
+          "verifier_version": "v1",
+          "status": "abstention_supported",
+          "checks": [
+            {
+              "path": "insights.0.observations.0",
+              "code": "ok",
+              "passed": true,
+              "assertion": "insufficient_data"
+            },
+            {
+              "path": "task_requirements",
+              "code": "ok",
+              "passed": true,
+              "rules_applied": [
+                "iqr_classification"
+              ],
+              "coverage": "limited_lexical_rules"
+            }
+          ],
+          "checks_passed": 2,
+          "checks_failed": 0,
+          "prose_verified": false,
+          "task_success_verified": false,
+          "tolerances": {
+            "COP": 0.0,
+            "count": 0.0,
+            "ratio": 0.0005,
+            "days": 0.005,
+            "percentage_points": 0.05
+          }
+        }
+      }
+    ],
+    "verification_latency_ms": 0.2333,
+    "finalization_latency_ms": 1.7199,
+    "verification_scope": "structured_claims_and_limited_task_rules",
+    "latency_seconds": 3.509
+  }
+}

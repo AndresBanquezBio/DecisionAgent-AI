@@ -1,0 +1,72 @@
+{
+  "case_id": "EXP-18",
+  "condition": "A",
+  "attempt_id": "ed4d3e4a5b1a4ecd826e982f498371f9",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:34:51.657594+00:00",
+  "finished_at": "2026-11-29T02:34:53.691311+00:00",
+  "ledger_end": {
+    "last_id": 105,
+    "ledger_hash": "60ce0b8949cd5f97e68e3fb5aec477cab34197c0d3240ba007cb5cc013f99877",
+    "total_nano": 1124113550,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "run_id": "4be9bf0eb17748d8bf69f01e9a927eb4",
+    "case_id": "EXP-18",
+    "condition": "A",
+    "baseline_version": "baseline-v1",
+    "model": "gpt-6-luna",
+    "returned_model": "gpt-6-luna",
+    "status": "completed",
+    "format_valid": true,
+    "answer": "{\"disposition\":\"answer\",\"summary\":\"F01 tiene seis observaciones mensuales, una por cada mes de enero a junio de 2026. No se pueden clasificar meses atípicos con el criterio solicitado, que exige al menos 8 observaciones válidas de meses completos.\",\"claims\":[],\"reason\":null,\"references\":[\"inflows|source_id=F01|from=2026-01-01|to=2026-07-01\"],\"recommendation\":null,\"limitations\":[\"El periodo contiene solo 6 meses; no alcanza el mínimo de 8 observaciones para aplicar IQR de Tukey.\"]}",
+    "raw_candidate": "{\"disposition\":\"answer\",\"summary\":\"F01 tiene seis observaciones mensuales, una por cada mes de enero a junio de 2026. No se pueden clasificar meses atípicos con el criterio solicitado, que exige al menos 8 observaciones válidas de meses completos.\",\"claims\":[],\"reason\":null,\"references\":[\"inflows|source_id=F01|from=2026-01-01|to=2026-07-01\"],\"recommendation\":null,\"limitations\":[\"El periodo contiene solo 6 meses; no alcanza el mínimo de 8 observaciones para aplicar IQR de Tukey.\"]}",
+    "baseline_answer": {
+      "disposition": "answer",
+      "summary": "F01 tiene seis observaciones mensuales, una por cada mes de enero a junio de 2026. No se pueden clasificar meses atípicos con el criterio solicitado, que exige al menos 8 observaciones válidas de meses completos.",
+      "claims": [],
+      "reason": null,
+      "references": [
+        "inflows|source_id=F01|from=2026-01-01|to=2026-07-01"
+      ],
+      "recommendation": null,
+      "limitations": [
+        "El periodo contiene solo 6 meses; no alcanza el mínimo de 8 observaciones para aplicar IQR de Tukey."
+      ]
+    },
+    "error_type": null,
+    "verified": false,
+    "payload_sha256": "6ad439be4250e15adad2f0b7ecc30a68a9522b2d9901951b1a93b0125f98245c",
+    "payload_bytes": 1316,
+    "payload_counts": {
+      "inflows": 18
+    },
+    "dataset_sha256": "d66c914ed8debb35ec2393bcc2f8b7af4773d637627440795e850fc6655d66c6",
+    "scope": {
+      "organizations": [
+        "ORG_A",
+        "ORG_B",
+        "ORG_C",
+        "ORG_D"
+      ],
+      "sources": [
+        "F01",
+        "F02",
+        "F03"
+      ]
+    },
+    "prompt_sha256": "f2d2db73ec75406252bdbb204a668a33c4a0d05a25499faf4af546a4e2796ed2",
+    "prompt_bytes": 8633,
+    "usage": {
+      "model_calls": 1,
+      "input_tokens": 2103,
+      "output_tokens": 132,
+      "estimated_cost_usd": 0.000328875,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.12411355,
+      "stop_reason": null
+    },
+    "latency_seconds": 2.022
+  }
+}

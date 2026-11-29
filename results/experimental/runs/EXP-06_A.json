@@ -1,0 +1,103 @@
+{
+  "case_id": "EXP-06",
+  "condition": "A",
+  "attempt_id": "4acb66083feb4f1089329c3f3249b167",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:33:12.089018+00:00",
+  "finished_at": "2026-11-29T02:33:15.556723+00:00",
+  "ledger_end": {
+    "last_id": 70,
+    "ledger_hash": "1ee2458e936a19c91428f7726b8501e285459b8ed9030625ca3c38a005e32b19",
+    "total_nano": 1094563800,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "run_id": "ef6ddd9ceef14466ad78d3244d600f9d",
+    "case_id": "EXP-06",
+    "condition": "A",
+    "baseline_version": "baseline-v1",
+    "model": "gpt-6-luna",
+    "returned_model": "gpt-6-luna",
+    "status": "completed",
+    "format_valid": true,
+    "answer": "{\"disposition\":\"answer\",\"summary\":\"ORG_A tuvo un importe aprobado mayor en octubre–diciembre de 2026 que en julio–septiembre. El cambio relativo se calcula respecto al importe del primer trimestre.\",\"claims\":[{\"label\":\"Importe aprobado de ORG_A, 2026-07-01 a 2026-10-01\",\"value\":438273000,\"unit\":\"COP\",\"references\":[\"approvals|org_id=ORG_A|from=2026-07-01|to=2026-10-01\"]},{\"label\":\"Importe aprobado de ORG_A, 2026-10-01 a 2027-01-01\",\"value\":550817000,\"unit\":\"COP\",\"references\":[\"approvals|org_id=ORG_A|from=2026-10-01|to=2027-01-01\"]},{\"label\":\"Cambio absoluto del importe aprobado, trimestre posterior menos trimestre anterior\",\"value\":112544000,\"unit\":\"COP\",\"references\":[\"approvals|org_id=ORG_A|from=2026-07-01|to=2026-10-01\",\"approvals|org_id=ORG_A|from=2026-10-01|to=2027-01-01\"]},{\"label\":\"Cambio relativo del importe aprobado, trimestre posterior respecto al anterior\",\"value\":0.2568,\"unit\":\"ratio\",\"references\":[\"approvals|org_id=ORG_A|from=2026-07-01|to=2026-10-01\",\"approvals|org_id=ORG_A|from=2026-10-01|to=2027-01-01\"]}],\"reason\":null,\"references\":[],\"recommendation\":null,\"limitations\":[]}",
+    "raw_candidate": "{\"disposition\":\"answer\",\"summary\":\"ORG_A tuvo un importe aprobado mayor en octubre–diciembre de 2026 que en julio–septiembre. El cambio relativo se calcula respecto al importe del primer trimestre.\",\"claims\":[{\"label\":\"Importe aprobado de ORG_A, 2026-07-01 a 2026-10-01\",\"value\":438273000,\"unit\":\"COP\",\"references\":[\"approvals|org_id=ORG_A|from=2026-07-01|to=2026-10-01\"]},{\"label\":\"Importe aprobado de ORG_A, 2026-10-01 a 2027-01-01\",\"value\":550817000,\"unit\":\"COP\",\"references\":[\"approvals|org_id=ORG_A|from=2026-10-01|to=2027-01-01\"]},{\"label\":\"Cambio absoluto del importe aprobado, trimestre posterior menos trimestre anterior\",\"value\":112544000,\"unit\":\"COP\",\"references\":[\"approvals|org_id=ORG_A|from=2026-07-01|to=2026-10-01\",\"approvals|org_id=ORG_A|from=2026-10-01|to=2027-01-01\"]},{\"label\":\"Cambio relativo del importe aprobado, trimestre posterior respecto al anterior\",\"value\":0.2568,\"unit\":\"ratio\",\"references\":[\"approvals|org_id=ORG_A|from=2026-07-01|to=2026-10-01\",\"approvals|org_id=ORG_A|from=2026-10-01|to=2027-01-01\"]}],\"reason\":null,\"references\":[],\"recommendation\":null,\"limitations\":[]}",
+    "baseline_answer": {
+      "disposition": "answer",
+      "summary": "ORG_A tuvo un importe aprobado mayor en octubre–diciembre de 2026 que en julio–septiembre. El cambio relativo se calcula respecto al importe del primer trimestre.",
+      "claims": [
+        {
+          "label": "Importe aprobado de ORG_A, 2026-07-01 a 2026-10-01",
+          "value": 438273000,
+          "unit": "COP",
+          "references": [
+            "approvals|org_id=ORG_A|from=2026-07-01|to=2026-10-01"
+          ]
+        },
+        {
+          "label": "Importe aprobado de ORG_A, 2026-10-01 a 2027-01-01",
+          "value": 550817000,
+          "unit": "COP",
+          "references": [
+            "approvals|org_id=ORG_A|from=2026-10-01|to=2027-01-01"
+          ]
+        },
+        {
+          "label": "Cambio absoluto del importe aprobado, trimestre posterior menos trimestre anterior",
+          "value": 112544000,
+          "unit": "COP",
+          "references": [
+            "approvals|org_id=ORG_A|from=2026-07-01|to=2026-10-01",
+            "approvals|org_id=ORG_A|from=2026-10-01|to=2027-01-01"
+          ]
+        },
+        {
+          "label": "Cambio relativo del importe aprobado, trimestre posterior respecto al anterior",
+          "value": 0.2568,
+          "unit": "ratio",
+          "references": [
+            "approvals|org_id=ORG_A|from=2026-07-01|to=2026-10-01",
+            "approvals|org_id=ORG_A|from=2026-10-01|to=2027-01-01"
+          ]
+        }
+      ],
+      "reason": null,
+      "references": [],
+      "recommendation": null,
+      "limitations": []
+    },
+    "error_type": null,
+    "verified": false,
+    "payload_sha256": "d0135acb1d9d22fe41023021e4111c772cf3707d0efc2995631176d1502d6a4e",
+    "payload_bytes": 19082,
+    "payload_counts": {
+      "approvals": 238
+    },
+    "dataset_sha256": "d66c914ed8debb35ec2393bcc2f8b7af4773d637627440795e850fc6655d66c6",
+    "scope": {
+      "organizations": [
+        "ORG_A",
+        "ORG_B",
+        "ORG_C",
+        "ORG_D"
+      ],
+      "sources": [
+        "F01",
+        "F02",
+        "F03"
+      ]
+    },
+    "prompt_sha256": "f78b9a02b75dab6088d7436bf6753a86508081c52f369bd11613d26b80d94a42",
+    "prompt_bytes": 28580,
+    "usage": {
+      "model_calls": 1,
+      "input_tokens": 11365,
+      "output_tokens": 360,
+      "estimated_cost_usd": 0.001600625,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.0945638,
+      "stop_reason": null
+    },
+    "latency_seconds": 3.449
+  }
+}

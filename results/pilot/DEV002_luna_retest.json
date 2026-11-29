@@ -1,0 +1,137 @@
+{
+    "case_id": "DEV-002",
+    "question": "¿Qué organización concentra la mayor proporción de desembolsos durante 2026?",
+    "ground_truth": {
+        "organization": "ORG_A",
+        "amount_cop": 1523219000,
+        "total_cop": 2603169000,
+        "share_pct": 58.51402655763034
+    },
+    "evidence_checks": [
+        {
+            "evidence_id": "ev_150170b62a6d491d",
+            "matches_sql": true
+        }
+    ],
+    "result": {
+        "run_id": "c63509b6ca934d6b9a41fccb67d8616b",
+        "status": "unverified",
+        "answer": "**ORG_A** concentra la mayor proporción de desembolsos en 2026: recibió **COP 1.523.219.000** (row_key `disbursed_amount|organization=ORG_A`; evidencia `ev_150170b62a6d491d`). El total de las cuatro organizaciones es COP 2.603.169.000, por lo que ORG_A representa aproximadamente **58,5 %**. Interpretación: tuvo la mayor participación en el monto desembolsado. Limitación: los datos son sintéticos y no están calibrados al cliente.",
+        "model": "gpt-6-luna",
+        "smolagents_version": "1.26.0",
+        "error_type": null,
+        "verified": false,
+        "tool_trace": [
+            {
+                "tool": "query_metrics",
+                "arguments": {
+                    "metrics": [
+                        "disbursed_amount"
+                    ],
+                    "period": {
+                        "start": "2026-01-01",
+                        "end": "2027-01-01"
+                    },
+                    "group_by": [
+                        "organization"
+                    ],
+                    "filters": {},
+                    "limit": 20
+                },
+                "status": "ok",
+                "evidence_id": "ev_150170b62a6d491d"
+            },
+            {
+                "tool": "final_answer"
+            }
+        ],
+        "evidence": {
+            "ev_150170b62a6d491d": {
+                "result": {
+                    "status": "ok",
+                    "evidence_id": "ev_150170b62a6d491d",
+                    "run_id": "c63509b6ca934d6b9a41fccb67d8616b",
+                    "dataset_version": "synthetic-v1-seed42-n500",
+                    "formula_version": "v1",
+                    "metrics": [
+                        "disbursed_amount"
+                    ],
+                    "period": {
+                        "start": "2026-01-01",
+                        "end": "2027-01-01"
+                    },
+                    "group_by": [
+                        "organization"
+                    ],
+                    "filters": {},
+                    "rows": [
+                        {
+                            "row_key": "disbursed_amount|organization=ORG_A",
+                            "metric": "disbursed_amount",
+                            "organization": "ORG_A",
+                            "value": 1523219000,
+                            "unit": "COP",
+                            "sample_size": 189,
+                            "period": {
+                                "start": "2026-01-01",
+                                "end": "2027-01-01"
+                            }
+                        },
+                        {
+                            "row_key": "disbursed_amount|organization=ORG_B",
+                            "metric": "disbursed_amount",
+                            "organization": "ORG_B",
+                            "value": 471724000,
+                            "unit": "COP",
+                            "sample_size": 83,
+                            "period": {
+                                "start": "2026-01-01",
+                                "end": "2027-01-01"
+                            }
+                        },
+                        {
+                            "row_key": "disbursed_amount|organization=ORG_C",
+                            "metric": "disbursed_amount",
+                            "organization": "ORG_C",
+                            "value": 371651000,
+                            "unit": "COP",
+                            "sample_size": 81,
+                            "period": {
+                                "start": "2026-01-01",
+                                "end": "2027-01-01"
+                            }
+                        },
+                        {
+                            "row_key": "disbursed_amount|organization=ORG_D",
+                            "metric": "disbursed_amount",
+                            "organization": "ORG_D",
+                            "value": 236575000,
+                            "unit": "COP",
+                            "sample_size": 68,
+                            "period": {
+                                "start": "2026-01-01",
+                                "end": "2027-01-01"
+                            }
+                        }
+                    ],
+                    "total_rows": 4,
+                    "truncated": false,
+                    "warnings": [
+                        "Synthetic data; not calibrated to client."
+                    ]
+                },
+                "scope": "AccessScope(organizations=None, sources=None)"
+            }
+        },
+        "usage": {
+            "model_calls": 2,
+            "input_tokens": 6968,
+            "output_tokens": 192,
+            "estimated_cost_usd": 0.000967,
+            "uncertain_reserve_usd": 0.0,
+            "ledger_total_usd": 0.546647175,
+            "stop_reason": null
+        },
+        "latency_seconds": 8.166
+    }
+}

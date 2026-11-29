@@ -1,0 +1,95 @@
+{
+  "case_id": "EXP-04",
+  "condition": "A",
+  "attempt_id": "46a1cb612c284476950701c04fb9e3a4",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:36:14.553100+00:00",
+  "finished_at": "2026-11-29T02:36:16.886513+00:00",
+  "ledger_end": {
+    "last_id": 139,
+    "ledger_hash": "be36bd3712df1d28680c18f73069b169feecf4a216b2ee8cf8d3d54ad0cf0bbb",
+    "total_nano": 1154725925,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "run_id": "bfa4e5c13b7b48c2a04912136caa91e9",
+    "case_id": "EXP-04",
+    "condition": "A",
+    "baseline_version": "baseline-v1",
+    "model": "gpt-6-luna",
+    "returned_model": "gpt-6-luna",
+    "status": "completed",
+    "format_valid": true,
+    "answer": "{\"disposition\":\"answer\",\"summary\":\"Para F01, entre el 1 de julio y el 1 de octubre de 2026 (fin exclusivo), ingresaron 421.324.000 COP y se desembolsaron efectivamente 282.991.000 COP. El flujo neto fue positivo: 138.333.000 COP.\",\"claims\":[{\"label\":\"Entradas efectivas, F01, 2026-07-01 a 2026-10-01\",\"value\":421324000,\"unit\":\"COP\",\"references\":[\"inflows|source_id=F01|from=2026-07-01|to=2026-10-01\"]},{\"label\":\"Pagos efectivos, F01, 2026-07-01 a 2026-10-01\",\"value\":282991000,\"unit\":\"COP\",\"references\":[\"payments|source_id=F01|from=2026-07-01|to=2026-10-01\"]},{\"label\":\"Flujo neto (entradas menos pagos), F01, 2026-07-01 a 2026-10-01\",\"value\":138333000,\"unit\":\"COP\",\"references\":[\"inflows|source_id=F01|from=2026-07-01|to=2026-10-01\",\"payments|source_id=F01|from=2026-07-01|to=2026-10-01\"]}],\"reason\":null,\"references\":[],\"recommendation\":null,\"limitations\":[]}",
+    "raw_candidate": "{\"disposition\":\"answer\",\"summary\":\"Para F01, entre el 1 de julio y el 1 de octubre de 2026 (fin exclusivo), ingresaron 421.324.000 COP y se desembolsaron efectivamente 282.991.000 COP. El flujo neto fue positivo: 138.333.000 COP.\",\"claims\":[{\"label\":\"Entradas efectivas, F01, 2026-07-01 a 2026-10-01\",\"value\":421324000,\"unit\":\"COP\",\"references\":[\"inflows|source_id=F01|from=2026-07-01|to=2026-10-01\"]},{\"label\":\"Pagos efectivos, F01, 2026-07-01 a 2026-10-01\",\"value\":282991000,\"unit\":\"COP\",\"references\":[\"payments|source_id=F01|from=2026-07-01|to=2026-10-01\"]},{\"label\":\"Flujo neto (entradas menos pagos), F01, 2026-07-01 a 2026-10-01\",\"value\":138333000,\"unit\":\"COP\",\"references\":[\"inflows|source_id=F01|from=2026-07-01|to=2026-10-01\",\"payments|source_id=F01|from=2026-07-01|to=2026-10-01\"]}],\"reason\":null,\"references\":[],\"recommendation\":null,\"limitations\":[]}",
+    "baseline_answer": {
+      "disposition": "answer",
+      "summary": "Para F01, entre el 1 de julio y el 1 de octubre de 2026 (fin exclusivo), ingresaron 421.324.000 COP y se desembolsaron efectivamente 282.991.000 COP. El flujo neto fue positivo: 138.333.000 COP.",
+      "claims": [
+        {
+          "label": "Entradas efectivas, F01, 2026-07-01 a 2026-10-01",
+          "value": 421324000,
+          "unit": "COP",
+          "references": [
+            "inflows|source_id=F01|from=2026-07-01|to=2026-10-01"
+          ]
+        },
+        {
+          "label": "Pagos efectivos, F01, 2026-07-01 a 2026-10-01",
+          "value": 282991000,
+          "unit": "COP",
+          "references": [
+            "payments|source_id=F01|from=2026-07-01|to=2026-10-01"
+          ]
+        },
+        {
+          "label": "Flujo neto (entradas menos pagos), F01, 2026-07-01 a 2026-10-01",
+          "value": 138333000,
+          "unit": "COP",
+          "references": [
+            "inflows|source_id=F01|from=2026-07-01|to=2026-10-01",
+            "payments|source_id=F01|from=2026-07-01|to=2026-10-01"
+          ]
+        }
+      ],
+      "reason": null,
+      "references": [],
+      "recommendation": null,
+      "limitations": []
+    },
+    "error_type": null,
+    "verified": false,
+    "payload_sha256": "3332aef1735a16915ced506028b10ace77f2302b890f382d6239433e9b187dcc",
+    "payload_bytes": 8551,
+    "payload_counts": {
+      "payments": 114,
+      "inflows": 9
+    },
+    "dataset_sha256": "d66c914ed8debb35ec2393bcc2f8b7af4773d637627440795e850fc6655d66c6",
+    "scope": {
+      "organizations": [
+        "ORG_A",
+        "ORG_B",
+        "ORG_C",
+        "ORG_D"
+      ],
+      "sources": [
+        "F01",
+        "F02",
+        "F03"
+      ]
+    },
+    "prompt_sha256": "461322ef870685efde9dc9cced7c1fc81847aa7aa7e5e463a5059466e53046e7",
+    "prompt_bytes": 16961,
+    "usage": {
+      "model_calls": 1,
+      "input_tokens": 5542,
+      "output_tokens": 320,
+      "estimated_cost_usd": 0.00085275,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.154725925,
+      "stop_reason": null
+    },
+    "latency_seconds": 2.323
+  }
+}

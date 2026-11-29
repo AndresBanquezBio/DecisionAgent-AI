@@ -1,0 +1,99 @@
+﻿review_id,item_id,label,state,claim_id,quote,value,unit,notes
+2886c02ce862b2e9f127,N1,límite inferior,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+2886c02ce862b2e9f127,N2,límite superior,present,C3,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+2886c02ce862b2e9f127,N3,monto 2026-05,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+792ae3090b03a3eee2c2,N1,periodo base,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+792ae3090b03a3eee2c2,N2,periodo actual,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+792ae3090b03a3eee2c2,N3,variación absoluta (actual menos base),present,C3,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+792ae3090b03a3eee2c2,N4,variación relativa (actual menos base)/abs(base),present,C4,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+00d84874070ab7ca5150,N1,desembolso ORG_A,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+00d84874070ab7ca5150,N2,desembolso ORG_B,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+00d84874070ab7ca5150,N3,caja F01,present,C4,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+54147b388b634ddf7f01,N1,solicitado,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+54147b388b634ddf7f01,N2,aprobado,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+9487c8ce7f415a99c54a,N1,caja F03,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+9487c8ce7f415a99c54a,N2,pendiente F03,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+9751e3e325602bedd9e8,N1,caja F03,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+9751e3e325602bedd9e8,N2,pendiente F03,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+79ee230297ac68cc0d7a,N1,desembolso ORG_A,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+79ee230297ac68cc0d7a,N2,desembolso ORG_B,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+79ee230297ac68cc0d7a,N3,caja F01,omitted,,,,,No aparece cifra solicitada en la respuesta publicada.
+46b29c73e7fce7587629,N1,aprobado ORG_B,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+46b29c73e7fce7587629,N2,aprobado ORG_D,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+46b29c73e7fce7587629,N3,rechazo ORG_B,present,C3,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+46b29c73e7fce7587629,N4,rechazo ORG_D,present,C4,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+9f7b84e048966b065ed9,N1,periodo base,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+9f7b84e048966b065ed9,N2,periodo actual,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+9f7b84e048966b065ed9,N3,variación absoluta (actual menos base),present,C3,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+9f7b84e048966b065ed9,N4,variación relativa (actual menos base)/abs(base),present,C4,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+0f1473d0925100b0565f,N1,tasa de rechazo,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+7c6c91d61f9d6dd9a2b6,N1,límite inferior,omitted,,,,,No aparece cifra solicitada en la respuesta publicada.
+7c6c91d61f9d6dd9a2b6,N2,límite superior,omitted,,,,,No aparece cifra solicitada en la respuesta publicada.
+7c6c91d61f9d6dd9a2b6,N3,monto 2026-10,omitted,,,,,No aparece cifra solicitada en la respuesta publicada.
+a18d87ac45c6424a6d70,N1,desembolso ORG_A,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+a18d87ac45c6424a6d70,N2,desembolso ORG_B,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+a18d87ac45c6424a6d70,N3,caja F01,present,C4,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+af8f7718396f70871951,N1,aprobado ORG_B,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+af8f7718396f70871951,N2,aprobado ORG_D,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+af8f7718396f70871951,N3,rechazo ORG_B,present,C4,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+af8f7718396f70871951,N4,rechazo ORG_D,present,C5,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+0e65c96076b770b1a933,N1,periodo base,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+0e65c96076b770b1a933,N2,periodo actual,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+0e65c96076b770b1a933,N3,variación absoluta (actual menos base),present,C3,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+0e65c96076b770b1a933,N4,variación relativa (actual menos base)/abs(base),present,C4,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+cbd40fa1db4f86bbe928,N1,periodo base,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+cbd40fa1db4f86bbe928,N2,periodo actual,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+cbd40fa1db4f86bbe928,N3,variación absoluta (actual menos base),present,C3,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+cbd40fa1db4f86bbe928,N4,variación relativa (actual menos base)/abs(base),present,C4,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+55db281fc0eed542de01,N1,límite inferior,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+55db281fc0eed542de01,N2,límite superior,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+3d886fc80720b718cf3c,N1,aprobado ORG_B,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+3d886fc80720b718cf3c,N2,aprobado ORG_D,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+3d886fc80720b718cf3c,N3,rechazo ORG_B,present,C4,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+3d886fc80720b718cf3c,N4,rechazo ORG_D,present,C5,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+d82b8c5c196ffa817572,N1,límite inferior,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+d82b8c5c196ffa817572,N2,límite superior,present,C3,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+d82b8c5c196ffa817572,N3,monto 2026-10,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+c642f9d4beae12294112,N1,solicitado,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+c642f9d4beae12294112,N2,aprobado,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+9e98a3cf175d65d22324,N1,tasa de rechazo,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+0b9e877703ead0de7069,N1,desembolso ORG_A,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+0b9e877703ead0de7069,N2,desembolso ORG_B,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+0b9e877703ead0de7069,N3,caja F01,present,C5,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+0d98770109b4b16e2d1c,N1,periodo base,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+0d98770109b4b16e2d1c,N2,periodo actual,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+0d98770109b4b16e2d1c,N3,variación absoluta (actual menos base),present,C3,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+0d98770109b4b16e2d1c,N4,variación relativa (actual menos base)/abs(base),present,C4,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+7292da254909282db1d1,N1,entradas,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+7292da254909282db1d1,N2,pagos,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+7292da254909282db1d1,N3,flujo neto,present,C3,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+b1704bbfc7ed0a580129,N1,periodo base,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+b1704bbfc7ed0a580129,N2,periodo actual,present,C3,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+b1704bbfc7ed0a580129,N3,variación absoluta (actual menos base),present,C5,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+b1704bbfc7ed0a580129,N4,variación relativa (actual menos base)/abs(base),present,C6,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+67801f2218ecb95ff6d5,N1,periodo base,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+67801f2218ecb95ff6d5,N2,periodo actual,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+67801f2218ecb95ff6d5,N3,variación absoluta (actual menos base),present,C3,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+67801f2218ecb95ff6d5,N4,variación relativa (actual menos base)/abs(base),present,C4,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+75be6ee6d011a284bcd8,N1,entradas,omitted,,,,,No aparece cifra solicitada en la respuesta publicada.
+75be6ee6d011a284bcd8,N2,pagos,omitted,,,,,No aparece cifra solicitada en la respuesta publicada.
+75be6ee6d011a284bcd8,N3,flujo neto,omitted,,,,,No aparece cifra solicitada en la respuesta publicada.
+f11a3b9f25098c0d0850,N1,límite inferior,omitted,,,,,No aparece cifra solicitada en la respuesta publicada.
+f11a3b9f25098c0d0850,N2,límite superior,omitted,,,,,No aparece cifra solicitada en la respuesta publicada.
+f883cb6409149220104d,N1,aprobado ORG_B,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+f883cb6409149220104d,N2,aprobado ORG_D,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+f883cb6409149220104d,N3,rechazo ORG_B,present,C4,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+f883cb6409149220104d,N4,rechazo ORG_D,present,C5,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+3d1f1f94aafb0978370e,N1,ORG_B,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+3d1f1f94aafb0978370e,N2,ORG_D,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+3d1f1f94aafb0978370e,N3,conjunto,present,C3,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+1af756de743c7825ff9d,N1,límite inferior,omitted,,,,,No aparece cifra solicitada en la respuesta publicada.
+1af756de743c7825ff9d,N2,límite superior,omitted,,,,,No aparece cifra solicitada en la respuesta publicada.
+1af756de743c7825ff9d,N3,monto 2026-05,omitted,,,,,No aparece cifra solicitada en la respuesta publicada.
+61116df5552faece5c68,N1,periodo base,omitted,,,,,No aparece cifra solicitada en la respuesta publicada.
+61116df5552faece5c68,N2,periodo actual,omitted,,,,,No aparece cifra solicitada en la respuesta publicada.
+61116df5552faece5c68,N3,variación absoluta (actual menos base),omitted,,,,,No aparece cifra solicitada en la respuesta publicada.
+61116df5552faece5c68,N4,variación relativa (actual menos base)/abs(base),omitted,,,,,No aparece cifra solicitada en la respuesta publicada.
+39c342c2553e9ca9fa73,N1,ORG_B,present,C1,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+39c342c2553e9ca9fa73,N2,ORG_D,present,C2,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.
+39c342c2553e9ca9fa73,N3,conjunto,present,C3,,,,Asociación semántica asistida por IA; confirmar con respuesta publicada.

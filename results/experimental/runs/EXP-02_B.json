@@ -1,0 +1,357 @@
+{
+  "case_id": "EXP-02",
+  "condition": "B",
+  "attempt_id": "6895d31a91be4f26bafe352742886cc5",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:35:09.474193+00:00",
+  "finished_at": "2026-11-29T02:35:13.626435+00:00",
+  "ledger_end": {
+    "last_id": 113,
+    "ledger_hash": "3ce2b248ebbf5338cddbdc60e0567b2f7cb81f33d013d9c0d72f2f2b98c98436",
+    "total_nano": 1132428175,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "stakeholder": "treasury",
+    "profile_version": "v1",
+    "period_hint": {
+      "start": "2026-01-01",
+      "end": "2026-07-01"
+    },
+    "run_id": "b4178b81484b402c8a0cad85c7d8e767",
+    "status": "claims_verified",
+    "answer": "Al cierre de junio de 2026, F03 registraba caja de 221789000 COP y un importe pendiente de desembolso de 64347000 COP; son conceptos distintos.\n\nHallazgo: F03: caja registrada y pendiente de desembolso al corte.\n- cash_balance: 221789000 COP [ev_9a0fb8adbbce4602/cash_balance|source=F03]\n- pending_disbursement: 64347000 COP [ev_9a0fb8adbbce4602/pending_disbursement|source=F03]\nInterpretación: La caja registrada es un saldo; el pendiente de desembolso es un importe separado y no debe confundirse con la caja.\nLimitación: La caja es un saldo acumulado al corte; no representa necesariamente caja libre.\nLimitación: Datos sintéticos, no calibrados al cliente.\nLimitación: El corte corresponde al fin exclusivo 2026-07-01, es decir, al cierre de junio.\nLimitación: La caja registrada no equivale necesariamente a caja libre.\nLimitación: Datos sintéticos, no calibrados al cliente.",
+    "model": "gpt-6-luna",
+    "smolagents_version": "1.26.0",
+    "error_type": null,
+    "verified": true,
+    "tool_trace": [
+      {
+        "tool": "query_metrics",
+        "arguments": {
+          "metrics": [
+            "cash_balance",
+            "pending_disbursement"
+          ],
+          "period": {
+            "start": "2026-01-01",
+            "end": "2026-07-01"
+          },
+          "group_by": [
+            "source"
+          ],
+          "filters": {
+            "source": "F03"
+          },
+          "limit": 20
+        },
+        "status": "ok",
+        "evidence_id": "ev_9a0fb8adbbce4602"
+      },
+      {
+        "tool": "final_answer"
+      }
+    ],
+    "evidence": {
+      "ev_9a0fb8adbbce4602": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_9a0fb8adbbce4602",
+          "run_id": "b4178b81484b402c8a0cad85c7d8e767",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "cash_balance",
+            "pending_disbursement"
+          ],
+          "period": {
+            "start": "2026-01-01",
+            "end": "2026-07-01"
+          },
+          "group_by": [
+            "source"
+          ],
+          "filters": {
+            "source": "F03"
+          },
+          "rows": [
+            {
+              "row_key": "cash_balance|source=F03",
+              "metric": "cash_balance",
+              "source": "F03",
+              "value": 221789000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-01-01",
+                "end": "2026-07-01"
+              }
+            },
+            {
+              "row_key": "pending_disbursement|source=F03",
+              "metric": "pending_disbursement",
+              "source": "F03",
+              "value": 64347000,
+              "unit": "COP",
+              "sample_size": 43,
+              "period": {
+                "start": "2026-01-01",
+                "end": "2026-07-01"
+              }
+            }
+          ],
+          "total_rows": 2,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client.",
+            "Snapshots accumulate before each exclusive end; do not sum monthly balances."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      }
+    },
+    "usage": {
+      "model_calls": 2,
+      "input_tokens": 9303,
+      "output_tokens": 430,
+      "estimated_cost_usd": 0.001377875,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.132428175,
+      "stop_reason": null
+    },
+    "decision_brief": {
+      "status": "complete",
+      "summary": "Al cierre de junio de 2026, F03 registraba caja de 221789000 COP y un importe pendiente de desembolso de 64347000 COP; son conceptos distintos.",
+      "insights": [
+        {
+          "finding": "F03: caja registrada y pendiente de desembolso al corte.",
+          "claims": [
+            {
+              "kind": "direct",
+              "metric": "cash_balance",
+              "value": 221789000,
+              "unit": "COP",
+              "ref": {
+                "evidence_id": "ev_9a0fb8adbbce4602",
+                "row_key": "cash_balance|source=F03",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-01-01",
+                "end": "2026-07-01"
+              }
+            },
+            {
+              "kind": "direct",
+              "metric": "pending_disbursement",
+              "value": 64347000,
+              "unit": "COP",
+              "ref": {
+                "evidence_id": "ev_9a0fb8adbbce4602",
+                "row_key": "pending_disbursement|source=F03",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-01-01",
+                "end": "2026-07-01"
+              }
+            }
+          ],
+          "observations": [],
+          "interpretation": "La caja registrada es un saldo; el pendiente de desembolso es un importe separado y no debe confundirse con la caja.",
+          "recommendation": null,
+          "limitations": [
+            "La caja es un saldo acumulado al corte; no representa necesariamente caja libre.",
+            "Datos sintéticos, no calibrados al cliente."
+          ]
+        }
+      ],
+      "limitations": [
+        "El corte corresponde al fin exclusivo 2026-07-01, es decir, al cierre de junio.",
+        "La caja registrada no equivale necesariamente a caja libre.",
+        "Datos sintéticos, no calibrados al cliente."
+      ],
+      "follow_up_questions": [],
+      "run_id": "b4178b81484b402c8a0cad85c7d8e767",
+      "stakeholder": "treasury",
+      "schema_version": "v1",
+      "verification_status": "unverified"
+    },
+    "format_valid": true,
+    "schema_errors": [],
+    "verification_status": "claims_verified",
+    "verification_report": {
+      "verifier_version": "v1",
+      "status": "claims_verified",
+      "checks": [
+        {
+          "path": "insights.0.claims.0",
+          "code": "ok",
+          "passed": true,
+          "expected": 221789000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-01-01",
+            "end": "2026-07-01"
+          }
+        },
+        {
+          "path": "insights.0.claims.1",
+          "code": "ok",
+          "passed": true,
+          "expected": 64347000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-01-01",
+            "end": "2026-07-01"
+          }
+        },
+        {
+          "path": "task_requirements",
+          "code": "ok",
+          "passed": true,
+          "rules_applied": [],
+          "coverage": "limited_lexical_rules"
+        }
+      ],
+      "checks_passed": 3,
+      "checks_failed": 0,
+      "prose_verified": false,
+      "task_success_verified": false,
+      "tolerances": {
+        "COP": 0.0,
+        "count": 0.0,
+        "ratio": 0.0005,
+        "days": 0.005,
+        "percentage_points": 0.05
+      }
+    },
+    "recovery": {
+      "version": "v1",
+      "attempted": false,
+      "outcome": "not_needed",
+      "reason": null,
+      "model_calls": 0,
+      "cost_usd": 0.0
+    },
+    "audit_attempts": [
+      {
+        "status": "unverified",
+        "format_valid": true,
+        "schema_errors": [],
+        "raw_candidate": "{\"status\":\"complete\",\"summary\":\"Al cierre de junio de 2026, F03 registraba caja de 221789000 COP y un importe pendiente de desembolso de 64347000 COP; son conceptos distintos.\",\"insights\":[{\"finding\":\"F03: caja registrada y pendiente de desembolso al corte.\",\"interpretation\":\"La caja registrada es un saldo; el pendiente de desembolso es un importe separado y no debe confundirse con la caja.\",\"claims\":[{\"kind\":\"direct\",\"metric\":\"cash_balance\",\"value\":221789000,\"unit\":\"COP\",\"ref\":{\"evidence_id\":\"ev_9a0fb8adbbce4602\",\"row_key\":\"cash_balance|source=F03\"},\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-07-01\"}},{\"kind\":\"direct\",\"metric\":\"pending_disbursement\",\"value\":64347000,\"unit\":\"COP\",\"ref\":{\"evidence_id\":\"ev_9a0fb8adbbce4602\",\"row_key\":\"pending_disbursement|source=F03\"},\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-07-01\"}}],\"recommendation\":null,\"limitations\":[\"La caja es un saldo acumulado al corte; no representa necesariamente caja libre.\",\"Datos sintéticos, no calibrados al cliente.\"]}],\"limitations\":[\"El corte corresponde al fin exclusivo 2026-07-01, es decir, al cierre de junio.\",\"La caja registrada no equivale necesariamente a caja libre.\",\"Datos sintéticos, no calibrados al cliente.\"]}",
+        "decision_brief": {
+          "status": "complete",
+          "summary": "Al cierre de junio de 2026, F03 registraba caja de 221789000 COP y un importe pendiente de desembolso de 64347000 COP; son conceptos distintos.",
+          "insights": [
+            {
+              "finding": "F03: caja registrada y pendiente de desembolso al corte.",
+              "claims": [
+                {
+                  "kind": "direct",
+                  "metric": "cash_balance",
+                  "value": 221789000,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_9a0fb8adbbce4602",
+                    "row_key": "cash_balance|source=F03",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-01-01",
+                    "end": "2026-07-01"
+                  }
+                },
+                {
+                  "kind": "direct",
+                  "metric": "pending_disbursement",
+                  "value": 64347000,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_9a0fb8adbbce4602",
+                    "row_key": "pending_disbursement|source=F03",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-01-01",
+                    "end": "2026-07-01"
+                  }
+                }
+              ],
+              "observations": [],
+              "interpretation": "La caja registrada es un saldo; el pendiente de desembolso es un importe separado y no debe confundirse con la caja.",
+              "recommendation": null,
+              "limitations": [
+                "La caja es un saldo acumulado al corte; no representa necesariamente caja libre.",
+                "Datos sintéticos, no calibrados al cliente."
+              ]
+            }
+          ],
+          "limitations": [
+            "El corte corresponde al fin exclusivo 2026-07-01, es decir, al cierre de junio.",
+            "La caja registrada no equivale necesariamente a caja libre.",
+            "Datos sintéticos, no calibrados al cliente."
+          ],
+          "follow_up_questions": [],
+          "run_id": "b4178b81484b402c8a0cad85c7d8e767",
+          "stakeholder": "treasury",
+          "schema_version": "v1",
+          "verification_status": "unverified"
+        },
+        "verification_report": {
+          "verifier_version": "v1",
+          "status": "claims_verified",
+          "checks": [
+            {
+              "path": "insights.0.claims.0",
+              "code": "ok",
+              "passed": true,
+              "expected": 221789000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-01-01",
+                "end": "2026-07-01"
+              }
+            },
+            {
+              "path": "insights.0.claims.1",
+              "code": "ok",
+              "passed": true,
+              "expected": 64347000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-01-01",
+                "end": "2026-07-01"
+              }
+            },
+            {
+              "path": "task_requirements",
+              "code": "ok",
+              "passed": true,
+              "rules_applied": [],
+              "coverage": "limited_lexical_rules"
+            }
+          ],
+          "checks_passed": 3,
+          "checks_failed": 0,
+          "prose_verified": false,
+          "task_success_verified": false,
+          "tolerances": {
+            "COP": 0.0,
+            "count": 0.0,
+            "ratio": 0.0005,
+            "days": 0.005,
+            "percentage_points": 0.05
+          }
+        }
+      }
+    ],
+    "verification_latency_ms": 0.2703,
+    "finalization_latency_ms": 1.8511,
+    "verification_scope": "structured_claims_and_limited_task_rules",
+    "latency_seconds": 4.138
+  }
+}

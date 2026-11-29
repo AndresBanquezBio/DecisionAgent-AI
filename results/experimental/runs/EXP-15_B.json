@@ -1,0 +1,767 @@
+{
+  "case_id": "EXP-15",
+  "condition": "B",
+  "attempt_id": "713a449dc9e34a8c938de3a5ca884e58",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:33:19.373522+00:00",
+  "finished_at": "2026-11-29T02:33:32.296523+00:00",
+  "ledger_end": {
+    "last_id": 75,
+    "ledger_hash": "1d97dc3468dcda7800cf5a5fac2b7390d94cd3c99ff50ed7c24d892eb312910f",
+    "total_nano": 1099094425,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "stakeholder": "direction",
+    "profile_version": "v1",
+    "period_hint": {
+      "start": "2026-01-01",
+      "end": "2026-04-01"
+    },
+    "run_id": "f54a3d4cd57f4beaabe723031c071ec3",
+    "status": "claims_verified",
+    "answer": "ORG_B registró un monto aprobado mayor y una tasa de rechazo menor que ORG_D durante el periodo solicitado.\n\nHallazgo: El monto aprobado de ORG_B superó al de ORG_D.\n- approved_amount: 91235000 COP [ev_c7e4549d85c04438/approved_amount|organization=ORG_B]\n- approved_amount: 47499000 COP [ev_c7e4549d85c04438/approved_amount|organization=ORG_D]\n- diferencia de monto aprobado (ORG_B menos ORG_D): 43736000 COP [ev_c7e4549d85c04438/approved_amount|organization=ORG_B; ev_c7e4549d85c04438/approved_amount|organization=ORG_D]\nInterpretación: La diferencia describe los montos aprobados, pero por sí sola no demuestra inequidad ni diferencias de desempeño.\nAcción sugerida: Revisar con ambas organizaciones los criterios y la composición de las solicitudes aprobadas antes de proponer cambios de asignación. (prioridad medium)\n\nHallazgo: La tasa de rechazo de ORG_B fue menor que la de ORG_D.\n- rejection_rate: 0.05555555555555555 ratio [ev_c7e4549d85c04438/rejection_rate|organization=ORG_B]\n- rejection_rate: 0.06666666666666667 ratio [ev_c7e4549d85c04438/rejection_rate|organization=ORG_D]\n- diferencia de tasa de rechazo (ORG_D menos ORG_B): 0.011111111111111113 ratio [ev_c7e4549d85c04438/rejection_rate|organization=ORG_D; ev_c7e4549d85c04438/rejection_rate|organization=ORG_B]\n- rejection_rate: 18 count [ev_c7e4549d85c04438/rejection_rate|organization=ORG_B/sample_size]\n- rejection_rate: 15 count [ev_c7e4549d85c04438/rejection_rate|organization=ORG_D/sample_size]\nInterpretación: Las tasas son descriptivas y se basan en muestras de distinto tamaño; no permiten inferir causas.\nAcción sugerida: Incluir en el seguimiento una revisión de motivos de rechazo y consistencia de criterios entre ambas organizaciones; tratar las tasas como señales descriptivas, no como explicación causal. (prioridad medium)\nLimitación: Datos sintéticos, no calibrados al cliente.\nLimitación: La evidencia no explica las causas de las diferencias ni permite evaluar necesidades o desempeño de las organizaciones.",
+    "model": "gpt-6-luna",
+    "smolagents_version": "1.26.0",
+    "error_type": null,
+    "verified": true,
+    "tool_trace": [
+      {
+        "tool": "get_catalog",
+        "arguments": {
+          "topic": "finance"
+        },
+        "status": "ok",
+        "evidence_id": null
+      },
+      {
+        "tool": "query_metrics",
+        "arguments": {
+          "metrics": [
+            "approved_amount",
+            "rejection_rate"
+          ],
+          "period": {
+            "start": "2026-01-01",
+            "end": "2026-04-01"
+          },
+          "group_by": [
+            "organization"
+          ],
+          "filters": {
+            "organization": [
+              "ORG_B",
+              "ORG_D"
+            ]
+          },
+          "limit": 20
+        },
+        "status": "ok",
+        "evidence_id": "ev_c7e4549d85c04438"
+      },
+      {
+        "tool": "final_answer"
+      }
+    ],
+    "evidence": {
+      "ev_c7e4549d85c04438": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_c7e4549d85c04438",
+          "run_id": "f54a3d4cd57f4beaabe723031c071ec3",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "approved_amount",
+            "rejection_rate"
+          ],
+          "period": {
+            "start": "2026-01-01",
+            "end": "2026-04-01"
+          },
+          "group_by": [
+            "organization"
+          ],
+          "filters": {
+            "organization": [
+              "ORG_B",
+              "ORG_D"
+            ]
+          },
+          "rows": [
+            {
+              "row_key": "approved_amount|organization=ORG_B",
+              "metric": "approved_amount",
+              "organization": "ORG_B",
+              "value": 91235000,
+              "unit": "COP",
+              "sample_size": 17,
+              "period": {
+                "start": "2026-01-01",
+                "end": "2026-04-01"
+              }
+            },
+            {
+              "row_key": "rejection_rate|organization=ORG_B",
+              "metric": "rejection_rate",
+              "organization": "ORG_B",
+              "value": 0.05555555555555555,
+              "unit": "ratio",
+              "sample_size": 18,
+              "period": {
+                "start": "2026-01-01",
+                "end": "2026-04-01"
+              }
+            },
+            {
+              "row_key": "approved_amount|organization=ORG_D",
+              "metric": "approved_amount",
+              "organization": "ORG_D",
+              "value": 47499000,
+              "unit": "COP",
+              "sample_size": 14,
+              "period": {
+                "start": "2026-01-01",
+                "end": "2026-04-01"
+              }
+            },
+            {
+              "row_key": "rejection_rate|organization=ORG_D",
+              "metric": "rejection_rate",
+              "organization": "ORG_D",
+              "value": 0.06666666666666667,
+              "unit": "ratio",
+              "sample_size": 15,
+              "period": {
+                "start": "2026-01-01",
+                "end": "2026-04-01"
+              }
+            }
+          ],
+          "total_rows": 4,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      }
+    },
+    "usage": {
+      "model_calls": 4,
+      "input_tokens": 18746,
+      "output_tokens": 1821,
+      "estimated_cost_usd": 0.00325375,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.099094425,
+      "stop_reason": null
+    },
+    "decision_brief": {
+      "status": "complete",
+      "summary": "ORG_B registró un monto aprobado mayor y una tasa de rechazo menor que ORG_D durante el periodo solicitado.",
+      "insights": [
+        {
+          "finding": "El monto aprobado de ORG_B superó al de ORG_D.",
+          "claims": [
+            {
+              "kind": "direct",
+              "metric": "approved_amount",
+              "value": 91235000,
+              "unit": "COP",
+              "ref": {
+                "evidence_id": "ev_c7e4549d85c04438",
+                "row_key": "approved_amount|organization=ORG_B",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-01-01",
+                "end": "2026-04-01"
+              }
+            },
+            {
+              "kind": "direct",
+              "metric": "approved_amount",
+              "value": 47499000,
+              "unit": "COP",
+              "ref": {
+                "evidence_id": "ev_c7e4549d85c04438",
+                "row_key": "approved_amount|organization=ORG_D",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-01-01",
+                "end": "2026-04-01"
+              }
+            },
+            {
+              "kind": "derived",
+              "metric": "diferencia de monto aprobado (ORG_B menos ORG_D)",
+              "value": 43736000,
+              "unit": "COP",
+              "operation": "difference",
+              "operands": [
+                {
+                  "evidence_id": "ev_c7e4549d85c04438",
+                  "row_key": "approved_amount|organization=ORG_B",
+                  "field": "value"
+                },
+                {
+                  "evidence_id": "ev_c7e4549d85c04438",
+                  "row_key": "approved_amount|organization=ORG_D",
+                  "field": "value"
+                }
+              ],
+              "period": null
+            }
+          ],
+          "observations": [],
+          "interpretation": "La diferencia describe los montos aprobados, pero por sí sola no demuestra inequidad ni diferencias de desempeño.",
+          "recommendation": {
+            "action": "Revisar con ambas organizaciones los criterios y la composición de las solicitudes aprobadas antes de proponer cambios de asignación.",
+            "priority": "medium"
+          },
+          "limitations": []
+        },
+        {
+          "finding": "La tasa de rechazo de ORG_B fue menor que la de ORG_D.",
+          "claims": [
+            {
+              "kind": "direct",
+              "metric": "rejection_rate",
+              "value": 0.05555555555555555,
+              "unit": "ratio",
+              "ref": {
+                "evidence_id": "ev_c7e4549d85c04438",
+                "row_key": "rejection_rate|organization=ORG_B",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-01-01",
+                "end": "2026-04-01"
+              }
+            },
+            {
+              "kind": "direct",
+              "metric": "rejection_rate",
+              "value": 0.06666666666666667,
+              "unit": "ratio",
+              "ref": {
+                "evidence_id": "ev_c7e4549d85c04438",
+                "row_key": "rejection_rate|organization=ORG_D",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-01-01",
+                "end": "2026-04-01"
+              }
+            },
+            {
+              "kind": "derived",
+              "metric": "diferencia de tasa de rechazo (ORG_D menos ORG_B)",
+              "value": 0.011111111111111113,
+              "unit": "ratio",
+              "operation": "difference",
+              "operands": [
+                {
+                  "evidence_id": "ev_c7e4549d85c04438",
+                  "row_key": "rejection_rate|organization=ORG_D",
+                  "field": "value"
+                },
+                {
+                  "evidence_id": "ev_c7e4549d85c04438",
+                  "row_key": "rejection_rate|organization=ORG_B",
+                  "field": "value"
+                }
+              ],
+              "period": null
+            },
+            {
+              "kind": "direct",
+              "metric": "rejection_rate",
+              "value": 18,
+              "unit": "count",
+              "ref": {
+                "evidence_id": "ev_c7e4549d85c04438",
+                "row_key": "rejection_rate|organization=ORG_B",
+                "field": "sample_size"
+              },
+              "period": null
+            },
+            {
+              "kind": "direct",
+              "metric": "rejection_rate",
+              "value": 15,
+              "unit": "count",
+              "ref": {
+                "evidence_id": "ev_c7e4549d85c04438",
+                "row_key": "rejection_rate|organization=ORG_D",
+                "field": "sample_size"
+              },
+              "period": null
+            }
+          ],
+          "observations": [],
+          "interpretation": "Las tasas son descriptivas y se basan en muestras de distinto tamaño; no permiten inferir causas.",
+          "recommendation": {
+            "action": "Incluir en el seguimiento una revisión de motivos de rechazo y consistencia de criterios entre ambas organizaciones; tratar las tasas como señales descriptivas, no como explicación causal.",
+            "priority": "medium"
+          },
+          "limitations": []
+        }
+      ],
+      "limitations": [
+        "Datos sintéticos, no calibrados al cliente.",
+        "La evidencia no explica las causas de las diferencias ni permite evaluar necesidades o desempeño de las organizaciones."
+      ],
+      "follow_up_questions": [],
+      "run_id": "f54a3d4cd57f4beaabe723031c071ec3",
+      "stakeholder": "direction",
+      "schema_version": "v1",
+      "verification_status": "unverified"
+    },
+    "format_valid": true,
+    "schema_errors": [],
+    "verification_status": "claims_verified",
+    "verification_report": {
+      "verifier_version": "v1",
+      "status": "claims_verified",
+      "checks": [
+        {
+          "path": "insights.0.claims.0",
+          "code": "ok",
+          "passed": true,
+          "expected": 91235000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-01-01",
+            "end": "2026-04-01"
+          }
+        },
+        {
+          "path": "insights.0.claims.1",
+          "code": "ok",
+          "passed": true,
+          "expected": 47499000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-01-01",
+            "end": "2026-04-01"
+          }
+        },
+        {
+          "path": "insights.0.claims.2",
+          "code": "ok",
+          "passed": true,
+          "expected": 43736000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-01-01",
+            "end": "2026-04-01"
+          },
+          "operation": "difference"
+        },
+        {
+          "path": "insights.1.claims.0",
+          "code": "ok",
+          "passed": true,
+          "expected": 0.05555555555555555,
+          "unit": "ratio",
+          "resolved_period": {
+            "start": "2026-01-01",
+            "end": "2026-04-01"
+          }
+        },
+        {
+          "path": "insights.1.claims.1",
+          "code": "ok",
+          "passed": true,
+          "expected": 0.06666666666666667,
+          "unit": "ratio",
+          "resolved_period": {
+            "start": "2026-01-01",
+            "end": "2026-04-01"
+          }
+        },
+        {
+          "path": "insights.1.claims.2",
+          "code": "ok",
+          "passed": true,
+          "expected": 0.01111111111111112,
+          "unit": "ratio",
+          "resolved_period": {
+            "start": "2026-01-01",
+            "end": "2026-04-01"
+          },
+          "operation": "difference"
+        },
+        {
+          "path": "insights.1.claims.3",
+          "code": "ok",
+          "passed": true,
+          "expected": 18,
+          "unit": "count",
+          "resolved_period": {
+            "start": "2026-01-01",
+            "end": "2026-04-01"
+          }
+        },
+        {
+          "path": "insights.1.claims.4",
+          "code": "ok",
+          "passed": true,
+          "expected": 15,
+          "unit": "count",
+          "resolved_period": {
+            "start": "2026-01-01",
+            "end": "2026-04-01"
+          }
+        },
+        {
+          "path": "task_requirements",
+          "code": "ok",
+          "passed": true,
+          "rules_applied": [],
+          "coverage": "limited_lexical_rules"
+        }
+      ],
+      "checks_passed": 9,
+      "checks_failed": 0,
+      "prose_verified": false,
+      "task_success_verified": false,
+      "tolerances": {
+        "COP": 0.0,
+        "count": 0.0,
+        "ratio": 0.0005,
+        "days": 0.005,
+        "percentage_points": 0.05
+      }
+    },
+    "recovery": {
+      "version": "v1",
+      "attempted": true,
+      "outcome": "recovered",
+      "reason": null,
+      "model_calls": 1,
+      "cost_usd": 0.000872375
+    },
+    "audit_attempts": [
+      {
+        "status": "invalid_format",
+        "format_valid": false,
+        "schema_errors": [
+          {
+            "type": "JSONDecodeError"
+          }
+        ],
+        "raw_candidate": "{\"answer\":\"{\\\"status\\\":\\\"complete\\\",\\\"summary\\\":\\\"En enero–marzo de 2026, ORG_B registró un monto aprobado mayor que ORG_D; la tasa de rechazo fue ligeramente menor en ORG_B.\\\",\\\"insights\\\":[{\\\"finding\\\":\\\"ORG_B tuvo mayor monto aprobado que ORG_D.\\\",\\\"interpretation\\\":\\\"La diferencia entre los montos aprobados favorece a ORG_B; esto no permite concluir por sí solo que exista inequidad o una diferencia de desempeño.\\\",\\\"claims\\\":[{\\\"kind\\\":\\\"direct\\\",\\\"metric\\\":\\\"approved_amount\\\",\\\"value\\\":91235000,\\\"unit\\\":\\\"COP\\\",\\\"period\\\":{\\\"start\\\":\\\"2026-01-01\\\",\\\"end\\\":\\\"2026-04-01\\\"},\\\"ref\\\":{\\\"evidence_id\\\":\\\"ev_c7e4549d85c04438\\\",\\\"row_key\\\":\\\"approved_amount|organization=ORG_B\\\"}},{\\\"kind\\\":\\\"direct\\\",\\\"metric\\\":\\\"approved_amount\\\",\\\"value\\\":47499000,\\\"unit\\\":\\\"COP\\\",\\\"period\\\":{\\\"start\\\":\\\"2026-01-01\\\",\\\"end\\\":\\\"2026-04-01\\\"},\\\"ref\\\":{\\\"evidence_id\\\":\\\"ev_c7e4549d85c04438\\\",\\\"row_key\\\":\\\"approved_amount|organization=ORG_D\\\"}},{\\\"kind\\\":\\\"derived\\\",\\\"metric\\\":\\\"diferencia de monto aprobado (ORG_B menos ORG_D)\\\",\\\"value\\\":43736000,\\\"unit\\\":\\\"COP\\\",\\\"operation\\\":\\\"difference\\\",\\\"operands\\\":[{\\\"evidence_id\\\":\\\"ev_c7e4549d85c04438\\\",\\\"row_key\\\":\\\"approved_amount|organization=ORG_B\\\"},{\\\"evidence_id\\\":\\\"ev_c7e4549d85c04438\\\",\\\"row_key\\\":\\\"approved_amount|organization=ORG_D\\\"}]}],\\\"recommendation\\\":{\\\"action\\\":\\\"Revisar con ambas organizaciones los criterios y la composición de las solicitudes aprobadas, y contrastarlos con las rechazadas antes de proponer cambios de asignación.\\\",\\\"priority\\\":\\\"medium\\\"}},{\\\"finding\\\":\\\"La tasa de rechazo fue menor en ORG_B que en ORG_D.\\\",\\\"interpretation\\\":\\\"La diferencia observada es pequeña y las tasas se basan en muestras de distinto tamaño; conviene revisar los casos y criterios antes de extraer conclusiones.\\\",\\\"claims\\\":[{\\\"kind\\\":\\\"direct\\\",\\\"metric\\\":\\\"rejection_rate\\\",\\\"value\\\":0.05555555555555555,\\\"unit\\\":\\\"ratio\\\",\\\"period\\\":{\\\"start\\\":\\\"2026-01-01\\\",\\\"end\\\":\\\"2026-04-01\\\"},\\\"ref\\\":{\\\"evidence_id\\\":\\\"ev_c7e4549d85c04438\\\",\\\"row_key\\\":\\\"rejection_rate|organization=ORG_B\\\"}},{\\\"kind\\\":\\\"direct\\\",\\\"metric\\\":\\\"rejection_rate\\\",\\\"value\\\":0.06666666666666667,\\\"unit\\\":\\\"ratio\\\",\\\"period\\\":{\\\"start\\\":\\\"2026-01-01\\\",\\\"end\\\":\\\"2026-04-01\\\"},\\\"ref\\\":{\\\"evidence_id\\\":\\\"ev_c7e4549d85c04438\\\",\\\"row_key\\\":\\\"rejection_rate|organization=ORG_D\\\"}},{\\\"kind\\\":\\\"derived\\\",\\\"metric\\\":\\\"diferencia de tasa de rechazo (ORG_D menos ORG_B)\\\",\\\"value\\\":0.011111111111111113,\\\"unit\\\":\\\"ratio\\\",\\\"operation\\\":\\\"difference\\\",\\\"operands\\\":[{\\\"evidence_id\\\":\\\"ev_c7e4549d85c04438\\\",\\\"row_key\\\":\\\"rejection_rate|organization=ORG_D\\\"},{\\\"evidence_id\\\":\\\"ev_c7e4549d85c04438\\\",\\\"row_key\\\":\\\"rejection_rate|organization=ORG_B\\\"}]},{\\\"kind\\\":\\\"direct\\\",\\\"metric\\\":\\\"rejection_rate\\\",\\\"value\\\":18,\\\"unit\\\":\\\"count\\\",\\\"ref\\\":{\\\"evidence_id\\\":\\\"ev_c7e4549d85c04438\\\",\\\"row_key\\\":\\\"rejection_rate|organization=ORG_B\\\",\\\"field\\\":\\\"sample_size\\\"}},{\\\"kind\\\":\\\"direct\\\",\\\"metric\\\":\\\"rejection_rate\\\",\\\"value\\\":15,\\\"unit\\\":\\\"count\\\",\\\"ref\\\":{\\\"evidence_id\\\":\\\"ev_c7e4549d85c04438\\\",\\\"row_key\\\":\\\"rejection_rate|organization=ORG_D\\\",\\\"field\\\":\\\"sample_size\\\"}}],\\\"recommendation\\\":{\\\"action\\\":\\\"Incluir en el seguimiento una revisión de motivos de rechazo y consistencia de criterios entre ambas organizaciones; tratar las tasas como señales descriptivas, no como explicación causal.\\\",\\\"priority\\\":\\\"medium\\\"",
+        "decision_brief": null,
+        "verification_report": {
+          "verifier_version": "v1",
+          "status": "not_applicable",
+          "checks": [],
+          "checks_passed": 0,
+          "checks_failed": 0,
+          "prose_verified": false,
+          "task_success_verified": false,
+          "tolerances": {
+            "COP": 0.0,
+            "count": 0.0,
+            "ratio": 0.0005,
+            "days": 0.005,
+            "percentage_points": 0.05
+          }
+        }
+      },
+      {
+        "status": "unverified",
+        "format_valid": true,
+        "schema_errors": [],
+        "raw_candidate": "{\"status\":\"complete\",\"summary\":\"ORG_B registró un monto aprobado mayor y una tasa de rechazo menor que ORG_D durante el periodo solicitado.\",\"insights\":[{\"finding\":\"El monto aprobado de ORG_B superó al de ORG_D.\",\"interpretation\":\"La diferencia describe los montos aprobados, pero por sí sola no demuestra inequidad ni diferencias de desempeño.\",\"claims\":[{\"kind\":\"direct\",\"metric\":\"approved_amount\",\"value\":91235000,\"unit\":\"COP\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-04-01\"},\"ref\":{\"evidence_id\":\"ev_c7e4549d85c04438\",\"row_key\":\"approved_amount|organization=ORG_B\"}},{\"kind\":\"direct\",\"metric\":\"approved_amount\",\"value\":47499000,\"unit\":\"COP\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-04-01\"},\"ref\":{\"evidence_id\":\"ev_c7e4549d85c04438\",\"row_key\":\"approved_amount|organization=ORG_D\"}},{\"kind\":\"derived\",\"metric\":\"diferencia de monto aprobado (ORG_B menos ORG_D)\",\"value\":43736000,\"unit\":\"COP\",\"operation\":\"difference\",\"operands\":[{\"evidence_id\":\"ev_c7e4549d85c04438\",\"row_key\":\"approved_amount|organization=ORG_B\"},{\"evidence_id\":\"ev_c7e4549d85c04438\",\"row_key\":\"approved_amount|organization=ORG_D\"}]}],\"recommendation\":{\"action\":\"Revisar con ambas organizaciones los criterios y la composición de las solicitudes aprobadas antes de proponer cambios de asignación.\",\"priority\":\"medium\"}},{\"finding\":\"La tasa de rechazo de ORG_B fue menor que la de ORG_D.\",\"interpretation\":\"Las tasas son descriptivas y se basan en muestras de distinto tamaño; no permiten inferir causas.\",\"claims\":[{\"kind\":\"direct\",\"metric\":\"rejection_rate\",\"value\":0.05555555555555555,\"unit\":\"ratio\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-04-01\"},\"ref\":{\"evidence_id\":\"ev_c7e4549d85c04438\",\"row_key\":\"rejection_rate|organization=ORG_B\"}},{\"kind\":\"direct\",\"metric\":\"rejection_rate\",\"value\":0.06666666666666667,\"unit\":\"ratio\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-04-01\"},\"ref\":{\"evidence_id\":\"ev_c7e4549d85c04438\",\"row_key\":\"rejection_rate|organization=ORG_D\"}},{\"kind\":\"derived\",\"metric\":\"diferencia de tasa de rechazo (ORG_D menos ORG_B)\",\"value\":0.011111111111111113,\"unit\":\"ratio\",\"operation\":\"difference\",\"operands\":[{\"evidence_id\":\"ev_c7e4549d85c04438\",\"row_key\":\"rejection_rate|organization=ORG_D\"},{\"evidence_id\":\"ev_c7e4549d85c04438\",\"row_key\":\"rejection_rate|organization=ORG_B\"}]},{\"kind\":\"direct\",\"metric\":\"rejection_rate\",\"value\":18,\"unit\":\"count\",\"ref\":{\"evidence_id\":\"ev_c7e4549d85c04438\",\"row_key\":\"rejection_rate|organization=ORG_B\",\"field\":\"sample_size\"}},{\"kind\":\"direct\",\"metric\":\"rejection_rate\",\"value\":15,\"unit\":\"count\",\"ref\":{\"evidence_id\":\"ev_c7e4549d85c04438\",\"row_key\":\"rejection_rate|organization=ORG_D\",\"field\":\"sample_size\"}}],\"recommendation\":{\"action\":\"Incluir en el seguimiento una revisión de motivos de rechazo y consistencia de criterios entre ambas organizaciones; tratar las tasas como señales descriptivas, no como explicación causal.\",\"priority\":\"medium\"}}],\"limitations\":[\"Datos sintéticos, no calibrados al cliente.\",\"La evidencia no explica las causas de las diferencias ni permite evaluar necesidades o desempeño de las organizaciones.\"]}",
+        "decision_brief": {
+          "status": "complete",
+          "summary": "ORG_B registró un monto aprobado mayor y una tasa de rechazo menor que ORG_D durante el periodo solicitado.",
+          "insights": [
+            {
+              "finding": "El monto aprobado de ORG_B superó al de ORG_D.",
+              "claims": [
+                {
+                  "kind": "direct",
+                  "metric": "approved_amount",
+                  "value": 91235000,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_c7e4549d85c04438",
+                    "row_key": "approved_amount|organization=ORG_B",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-01-01",
+                    "end": "2026-04-01"
+                  }
+                },
+                {
+                  "kind": "direct",
+                  "metric": "approved_amount",
+                  "value": 47499000,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_c7e4549d85c04438",
+                    "row_key": "approved_amount|organization=ORG_D",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-01-01",
+                    "end": "2026-04-01"
+                  }
+                },
+                {
+                  "kind": "derived",
+                  "metric": "diferencia de monto aprobado (ORG_B menos ORG_D)",
+                  "value": 43736000,
+                  "unit": "COP",
+                  "operation": "difference",
+                  "operands": [
+                    {
+                      "evidence_id": "ev_c7e4549d85c04438",
+                      "row_key": "approved_amount|organization=ORG_B",
+                      "field": "value"
+                    },
+                    {
+                      "evidence_id": "ev_c7e4549d85c04438",
+                      "row_key": "approved_amount|organization=ORG_D",
+                      "field": "value"
+                    }
+                  ],
+                  "period": null
+                }
+              ],
+              "observations": [],
+              "interpretation": "La diferencia describe los montos aprobados, pero por sí sola no demuestra inequidad ni diferencias de desempeño.",
+              "recommendation": {
+                "action": "Revisar con ambas organizaciones los criterios y la composición de las solicitudes aprobadas antes de proponer cambios de asignación.",
+                "priority": "medium"
+              },
+              "limitations": []
+            },
+            {
+              "finding": "La tasa de rechazo de ORG_B fue menor que la de ORG_D.",
+              "claims": [
+                {
+                  "kind": "direct",
+                  "metric": "rejection_rate",
+                  "value": 0.05555555555555555,
+                  "unit": "ratio",
+                  "ref": {
+                    "evidence_id": "ev_c7e4549d85c04438",
+                    "row_key": "rejection_rate|organization=ORG_B",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-01-01",
+                    "end": "2026-04-01"
+                  }
+                },
+                {
+                  "kind": "direct",
+                  "metric": "rejection_rate",
+                  "value": 0.06666666666666667,
+                  "unit": "ratio",
+                  "ref": {
+                    "evidence_id": "ev_c7e4549d85c04438",
+                    "row_key": "rejection_rate|organization=ORG_D",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-01-01",
+                    "end": "2026-04-01"
+                  }
+                },
+                {
+                  "kind": "derived",
+                  "metric": "diferencia de tasa de rechazo (ORG_D menos ORG_B)",
+                  "value": 0.011111111111111113,
+                  "unit": "ratio",
+                  "operation": "difference",
+                  "operands": [
+                    {
+                      "evidence_id": "ev_c7e4549d85c04438",
+                      "row_key": "rejection_rate|organization=ORG_D",
+                      "field": "value"
+                    },
+                    {
+                      "evidence_id": "ev_c7e4549d85c04438",
+                      "row_key": "rejection_rate|organization=ORG_B",
+                      "field": "value"
+                    }
+                  ],
+                  "period": null
+                },
+                {
+                  "kind": "direct",
+                  "metric": "rejection_rate",
+                  "value": 18,
+                  "unit": "count",
+                  "ref": {
+                    "evidence_id": "ev_c7e4549d85c04438",
+                    "row_key": "rejection_rate|organization=ORG_B",
+                    "field": "sample_size"
+                  },
+                  "period": null
+                },
+                {
+                  "kind": "direct",
+                  "metric": "rejection_rate",
+                  "value": 15,
+                  "unit": "count",
+                  "ref": {
+                    "evidence_id": "ev_c7e4549d85c04438",
+                    "row_key": "rejection_rate|organization=ORG_D",
+                    "field": "sample_size"
+                  },
+                  "period": null
+                }
+              ],
+              "observations": [],
+              "interpretation": "Las tasas son descriptivas y se basan en muestras de distinto tamaño; no permiten inferir causas.",
+              "recommendation": {
+                "action": "Incluir en el seguimiento una revisión de motivos de rechazo y consistencia de criterios entre ambas organizaciones; tratar las tasas como señales descriptivas, no como explicación causal.",
+                "priority": "medium"
+              },
+              "limitations": []
+            }
+          ],
+          "limitations": [
+            "Datos sintéticos, no calibrados al cliente.",
+            "La evidencia no explica las causas de las diferencias ni permite evaluar necesidades o desempeño de las organizaciones."
+          ],
+          "follow_up_questions": [],
+          "run_id": "f54a3d4cd57f4beaabe723031c071ec3",
+          "stakeholder": "direction",
+          "schema_version": "v1",
+          "verification_status": "unverified"
+        },
+        "verification_report": {
+          "verifier_version": "v1",
+          "status": "claims_verified",
+          "checks": [
+            {
+              "path": "insights.0.claims.0",
+              "code": "ok",
+              "passed": true,
+              "expected": 91235000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-01-01",
+                "end": "2026-04-01"
+              }
+            },
+            {
+              "path": "insights.0.claims.1",
+              "code": "ok",
+              "passed": true,
+              "expected": 47499000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-01-01",
+                "end": "2026-04-01"
+              }
+            },
+            {
+              "path": "insights.0.claims.2",
+              "code": "ok",
+              "passed": true,
+              "expected": 43736000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-01-01",
+                "end": "2026-04-01"
+              },
+              "operation": "difference"
+            },
+            {
+              "path": "insights.1.claims.0",
+              "code": "ok",
+              "passed": true,
+              "expected": 0.05555555555555555,
+              "unit": "ratio",
+              "resolved_period": {
+                "start": "2026-01-01",
+                "end": "2026-04-01"
+              }
+            },
+            {
+              "path": "insights.1.claims.1",
+              "code": "ok",
+              "passed": true,
+              "expected": 0.06666666666666667,
+              "unit": "ratio",
+              "resolved_period": {
+                "start": "2026-01-01",
+                "end": "2026-04-01"
+              }
+            },
+            {
+              "path": "insights.1.claims.2",
+              "code": "ok",
+              "passed": true,
+              "expected": 0.01111111111111112,
+              "unit": "ratio",
+              "resolved_period": {
+                "start": "2026-01-01",
+                "end": "2026-04-01"
+              },
+              "operation": "difference"
+            },
+            {
+              "path": "insights.1.claims.3",
+              "code": "ok",
+              "passed": true,
+              "expected": 18,
+              "unit": "count",
+              "resolved_period": {
+                "start": "2026-01-01",
+                "end": "2026-04-01"
+              }
+            },
+            {
+              "path": "insights.1.claims.4",
+              "code": "ok",
+              "passed": true,
+              "expected": 15,
+              "unit": "count",
+              "resolved_period": {
+                "start": "2026-01-01",
+                "end": "2026-04-01"
+              }
+            },
+            {
+              "path": "task_requirements",
+              "code": "ok",
+              "passed": true,
+              "rules_applied": [],
+              "coverage": "limited_lexical_rules"
+            }
+          ],
+          "checks_passed": 9,
+          "checks_failed": 0,
+          "prose_verified": false,
+          "task_success_verified": false,
+          "tolerances": {
+            "COP": 0.0,
+            "count": 0.0,
+            "ratio": 0.0005,
+            "days": 0.005,
+            "percentage_points": 0.05
+          }
+        }
+      }
+    ],
+    "verification_latency_ms": 0.8037,
+    "finalization_latency_ms": 4861.4532,
+    "verification_scope": "structured_claims_and_limited_task_rules",
+    "latency_seconds": 12.911
+  }
+}

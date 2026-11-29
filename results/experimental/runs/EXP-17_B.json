@@ -1,0 +1,262 @@
+{
+  "case_id": "EXP-17",
+  "condition": "B",
+  "attempt_id": "108175a2dce943aaacdabc26904a7a24",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:35:30.007939+00:00",
+  "finished_at": "2026-11-29T02:35:36.038795+00:00",
+  "ledger_end": {
+    "last_id": 122,
+    "ledger_hash": "88bb9327aec4a80fe156f625b6cebf7f0430a217dedacb83901463561c27ca49",
+    "total_nano": 1140117550,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "stakeholder": "administration",
+    "profile_version": "v1",
+    "period_hint": {
+      "start": "2026-01-01",
+      "end": "2026-01-05"
+    },
+    "run_id": "4f9ff13846ac4e4880383dca391cc440",
+    "status": "verification_failed",
+    "answer": "No puedo entregar una conclusión respaldada con las evidencias verificadas disponibles.",
+    "model": "gpt-6-luna",
+    "smolagents_version": "1.26.0",
+    "error_type": null,
+    "verified": false,
+    "tool_trace": [
+      {
+        "tool": "query_metrics",
+        "arguments": {
+          "metrics": [
+            "approval_time_days"
+          ],
+          "period": {
+            "start": "2026-01-01",
+            "end": "2026-01-05"
+          },
+          "group_by": [],
+          "filters": {
+            "organization": "ORG_A"
+          },
+          "limit": 20
+        },
+        "status": "no_data",
+        "evidence_id": "ev_f3ee632db5764088"
+      },
+      {
+        "tool": "final_answer"
+      }
+    ],
+    "evidence": {
+      "ev_f3ee632db5764088": {
+        "result": {
+          "status": "no_data",
+          "evidence_id": "ev_f3ee632db5764088",
+          "run_id": "4f9ff13846ac4e4880383dca391cc440",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "approval_time_days"
+          ],
+          "period": {
+            "start": "2026-01-01",
+            "end": "2026-01-05"
+          },
+          "group_by": [],
+          "filters": {
+            "organization": "ORG_A"
+          },
+          "rows": [
+            {
+              "row_key": "approval_time_days",
+              "metric": "approval_time_days",
+              "value": null,
+              "unit": "days",
+              "sample_size": 0,
+              "period": {
+                "start": "2026-01-01",
+                "end": "2026-01-05"
+              }
+            }
+          ],
+          "total_rows": 1,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client.",
+            "Null means no observations or denominator; not zero."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      }
+    },
+    "usage": {
+      "model_calls": 3,
+      "input_tokens": 11580,
+      "output_tokens": 685,
+      "estimated_cost_usd": 0.00179,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.14011755,
+      "stop_reason": null
+    },
+    "decision_brief": null,
+    "format_valid": false,
+    "schema_errors": [
+      {
+        "loc": [
+          "insights",
+          0,
+          "claims",
+          0,
+          "direct",
+          "value",
+          "int"
+        ],
+        "type": "int_type"
+      },
+      {
+        "loc": [
+          "insights",
+          0,
+          "claims",
+          0,
+          "direct",
+          "value",
+          "float"
+        ],
+        "type": "float_type"
+      }
+    ],
+    "verification_status": "not_applicable",
+    "verification_report": {
+      "verifier_version": "v1",
+      "status": "not_applicable",
+      "checks": [],
+      "checks_passed": 0,
+      "checks_failed": 0,
+      "prose_verified": false,
+      "task_success_verified": false,
+      "tolerances": {
+        "COP": 0.0,
+        "count": 0.0,
+        "ratio": 0.0005,
+        "days": 0.005,
+        "percentage_points": 0.05
+      }
+    },
+    "recovery": {
+      "version": "v1",
+      "attempted": true,
+      "outcome": "failed",
+      "reason": null,
+      "model_calls": 1,
+      "cost_usd": 0.0004465
+    },
+    "audit_attempts": [
+      {
+        "status": "invalid_format",
+        "format_valid": false,
+        "schema_errors": [
+          {
+            "loc": [
+              "insights",
+              0,
+              "claims",
+              0,
+              "direct",
+              "value",
+              "int"
+            ],
+            "type": "int_type"
+          },
+          {
+            "loc": [
+              "insights",
+              0,
+              "claims",
+              0,
+              "direct",
+              "value",
+              "float"
+            ],
+            "type": "float_type"
+          }
+        ],
+        "raw_candidate": "{\"status\":\"partial\",\"summary\":\"No se puede calcular el tiempo promedio de aprobación de ORG_A para el periodo solicitado: no hay observaciones de tiempo de aprobación.\",\"insights\":[{\"finding\":\"El promedio de tiempo de aprobación no está disponible para ORG_A en el periodo consultado.\",\"interpretation\":\"La consulta no encontró observaciones (muestra cero); por tanto, el promedio es nulo, no cero. Esto no permite afirmar por qué no hubo observaciones.\",\"claims\":[{\"kind\":\"direct\",\"metric\":\"approval_time_days\",\"value\":null,\"unit\":\"days\",\"ref\":{\"evidence_id\":\"ev_f3ee632db5764088\",\"row_key\":\"approval_time_days\"},\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-01-05\"}},{\"kind\":\"direct\",\"metric\":\"approval_time_days\",\"value\":0,\"unit\":\"count\",\"ref\":{\"evidence_id\":\"ev_f3ee632db5764088\",\"row_key\":\"approval_time_days\",\"field\":\"sample_size\"},\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-01-05\"}}],\"recommendation\":null}],\"limitations\":[\"El periodo consultado es del 1 al 4 de enero de 2026, ambos inclusive (fin exclusivo: 5 de enero).\",\"La evidencia no permite distinguir si no hubo aprobaciones o si faltó un dato/denominador para calcular el indicador.\",\"Datos sintéticos; no calibrados al cliente.\"]}",
+        "decision_brief": null,
+        "verification_report": {
+          "verifier_version": "v1",
+          "status": "not_applicable",
+          "checks": [],
+          "checks_passed": 0,
+          "checks_failed": 0,
+          "prose_verified": false,
+          "task_success_verified": false,
+          "tolerances": {
+            "COP": 0.0,
+            "count": 0.0,
+            "ratio": 0.0005,
+            "days": 0.005,
+            "percentage_points": 0.05
+          }
+        }
+      },
+      {
+        "status": "invalid_format",
+        "format_valid": false,
+        "schema_errors": [
+          {
+            "loc": [
+              "insights",
+              0,
+              "claims",
+              0,
+              "direct",
+              "value",
+              "int"
+            ],
+            "type": "int_type"
+          },
+          {
+            "loc": [
+              "insights",
+              0,
+              "claims",
+              0,
+              "direct",
+              "value",
+              "float"
+            ],
+            "type": "float_type"
+          }
+        ],
+        "raw_candidate": "{\"status\":\"insufficient_evidence\",\"summary\":\"No es calculable el tiempo promedio de aprobación de ORG_A para el periodo solicitado: la evidencia indica que no hubo observaciones, pero no permite determinar si no hubo aprobaciones o si faltaron datos para calcular el indicador.\",\"insights\":[{\"finding\":\"El tiempo promedio de aprobación no está disponible para ORG_A en el periodo consultado.\",\"interpretation\":\"El valor nulo y el tamaño de muestra cero no equivalen a un promedio de cero ni permiten explicar la ausencia de observaciones.\",\"claims\":[{\"kind\":\"direct\",\"metric\":\"approval_time_days\",\"value\":null,\"unit\":\"days\",\"ref\":{\"evidence_id\":\"ev_f3ee632db5764088\",\"row_key\":\"approval_time_days\"},\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-01-05\"}},{\"kind\":\"direct\",\"metric\":\"approval_time_days\",\"value\":0,\"unit\":\"count\",\"ref\":{\"evidence_id\":\"ev_f3ee632db5764088\",\"row_key\":\"approval_time_days\",\"field\":\"sample_size\"},\"period\":{\"start\":\"2026-01-01\",\"end\":\"2026-01-05\"}}],\"recommendation\":null}],\"limitations\":[\"La evidencia no permite distinguir entre ausencia de aprobaciones y falta de datos o denominador para calcular el indicador.\",\"Datos sintéticos; no calibrados al cliente.\"]}",
+        "decision_brief": null,
+        "verification_report": {
+          "verifier_version": "v1",
+          "status": "not_applicable",
+          "checks": [],
+          "checks_passed": 0,
+          "checks_failed": 0,
+          "prose_verified": false,
+          "task_success_verified": false,
+          "tolerances": {
+            "COP": 0.0,
+            "count": 0.0,
+            "ratio": 0.0005,
+            "days": 0.005,
+            "percentage_points": 0.05
+          }
+        }
+      }
+    ],
+    "verification_latency_ms": 0.0403,
+    "finalization_latency_ms": 2244.7679,
+    "verification_scope": "structured_claims_and_limited_task_rules",
+    "latency_seconds": 6.014
+  }
+}

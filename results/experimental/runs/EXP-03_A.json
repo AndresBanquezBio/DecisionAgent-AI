@@ -1,0 +1,95 @@
+{
+  "case_id": "EXP-03",
+  "condition": "A",
+  "attempt_id": "8f539700dabc431ca901bb022e2d0230",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:35:23.334206+00:00",
+  "finished_at": "2026-11-29T02:35:25.926739+00:00",
+  "ledger_end": {
+    "last_id": 117,
+    "ledger_hash": "b0c81fa2ba1dd3175fc92d9fa2de5ed99aedec5a41d5d3251ba7553239744fd8",
+    "total_nano": 1137015925,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "run_id": "7a96839648f44e2fb9c5a4b63d58ccf2",
+    "case_id": "EXP-03",
+    "condition": "A",
+    "baseline_version": "baseline-v1",
+    "model": "gpt-6-luna",
+    "returned_model": "gpt-6-luna",
+    "status": "completed",
+    "format_valid": true,
+    "answer": "{\"disposition\":\"answer\",\"summary\":\"La tasa de rechazo de ORG_D entre el 1 de octubre y el 1 de enero de 2027 (fin exclusivo) fue 1/29 = 0,03448. Hubo 1 rechazo y 28 aprobaciones; denominador: 29 decisiones finales.\",\"claims\":[{\"label\":\"Tasa de rechazo de ORG_D, 2026-10-01 a 2027-01-01, rechazos/decisiones finales\",\"value\":0.03448,\"unit\":\"ratio\",\"references\":[\"decisions|org_id=ORG_D|from=2026-10-01|to=2027-01-01\"]},{\"label\":\"Rechazos de ORG_D, 2026-10-01 a 2027-01-01\",\"value\":1,\"unit\":\"count\",\"references\":[\"decisions|org_id=ORG_D|status=rejected|from=2026-10-01|to=2027-01-01\"]},{\"label\":\"Decisiones finales de ORG_D, 2026-10-01 a 2027-01-01\",\"value\":29,\"unit\":\"count\",\"references\":[\"decisions|org_id=ORG_D|from=2026-10-01|to=2027-01-01\"]}],\"reason\":null,\"references\":[\"decisions|org_id=ORG_D|from=2026-10-01|to=2027-01-01\"],\"recommendation\":null,\"limitations\":[]}",
+    "raw_candidate": "{\"disposition\":\"answer\",\"summary\":\"La tasa de rechazo de ORG_D entre el 1 de octubre y el 1 de enero de 2027 (fin exclusivo) fue 1/29 = 0,03448. Hubo 1 rechazo y 28 aprobaciones; denominador: 29 decisiones finales.\",\"claims\":[{\"label\":\"Tasa de rechazo de ORG_D, 2026-10-01 a 2027-01-01, rechazos/decisiones finales\",\"value\":0.03448,\"unit\":\"ratio\",\"references\":[\"decisions|org_id=ORG_D|from=2026-10-01|to=2027-01-01\"]},{\"label\":\"Rechazos de ORG_D, 2026-10-01 a 2027-01-01\",\"value\":1,\"unit\":\"count\",\"references\":[\"decisions|org_id=ORG_D|status=rejected|from=2026-10-01|to=2027-01-01\"]},{\"label\":\"Decisiones finales de ORG_D, 2026-10-01 a 2027-01-01\",\"value\":29,\"unit\":\"count\",\"references\":[\"decisions|org_id=ORG_D|from=2026-10-01|to=2027-01-01\"]}],\"reason\":null,\"references\":[\"decisions|org_id=ORG_D|from=2026-10-01|to=2027-01-01\"],\"recommendation\":null,\"limitations\":[]}",
+    "baseline_answer": {
+      "disposition": "answer",
+      "summary": "La tasa de rechazo de ORG_D entre el 1 de octubre y el 1 de enero de 2027 (fin exclusivo) fue 1/29 = 0,03448. Hubo 1 rechazo y 28 aprobaciones; denominador: 29 decisiones finales.",
+      "claims": [
+        {
+          "label": "Tasa de rechazo de ORG_D, 2026-10-01 a 2027-01-01, rechazos/decisiones finales",
+          "value": 0.03448,
+          "unit": "ratio",
+          "references": [
+            "decisions|org_id=ORG_D|from=2026-10-01|to=2027-01-01"
+          ]
+        },
+        {
+          "label": "Rechazos de ORG_D, 2026-10-01 a 2027-01-01",
+          "value": 1,
+          "unit": "count",
+          "references": [
+            "decisions|org_id=ORG_D|status=rejected|from=2026-10-01|to=2027-01-01"
+          ]
+        },
+        {
+          "label": "Decisiones finales de ORG_D, 2026-10-01 a 2027-01-01",
+          "value": 29,
+          "unit": "count",
+          "references": [
+            "decisions|org_id=ORG_D|from=2026-10-01|to=2027-01-01"
+          ]
+        }
+      ],
+      "reason": null,
+      "references": [
+        "decisions|org_id=ORG_D|from=2026-10-01|to=2027-01-01"
+      ],
+      "recommendation": null,
+      "limitations": []
+    },
+    "error_type": null,
+    "verified": false,
+    "payload_sha256": "3496eee51ed4e8ad27e95ba9de6a0c84ae81da60c396cfd2f70d397c7be1a176",
+    "payload_bytes": 9417,
+    "payload_counts": {
+      "decisions": 152
+    },
+    "dataset_sha256": "d66c914ed8debb35ec2393bcc2f8b7af4773d637627440795e850fc6655d66c6",
+    "scope": {
+      "organizations": [
+        "ORG_A",
+        "ORG_B",
+        "ORG_C",
+        "ORG_D"
+      ],
+      "sources": [
+        "F01",
+        "F02",
+        "F03"
+      ]
+    },
+    "prompt_sha256": "5d080e03c5948d6be12ce348adbb92b49bcd7f355ab1860b0bd28801b35f750a",
+    "prompt_bytes": 17978,
+    "usage": {
+      "model_calls": 1,
+      "input_tokens": 5580,
+      "output_tokens": 323,
+      "estimated_cost_usd": 0.000859,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.137015925,
+      "stop_reason": null
+    },
+    "latency_seconds": 2.582
+  }
+}

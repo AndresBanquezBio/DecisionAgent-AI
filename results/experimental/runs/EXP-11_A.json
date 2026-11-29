@@ -1,0 +1,72 @@
+{
+  "case_id": "EXP-11",
+  "condition": "A",
+  "attempt_id": "556e9691cb024ecd895e8e9858639d6b",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:35:02.908638+00:00",
+  "finished_at": "2026-11-29T02:35:06.435217+00:00",
+  "ledger_end": {
+    "last_id": 110,
+    "ledger_hash": "63fe18ac735b8e168011b42c22c72f98c20d96d48007c475b7affbee184f4a1d",
+    "total_nano": 1129002300,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "run_id": "4d0a0a3464c944fd84a91dbd6c3f5e34",
+    "case_id": "EXP-11",
+    "condition": "A",
+    "baseline_version": "baseline-v1",
+    "model": "gpt-6-luna",
+    "returned_model": "gpt-6-luna",
+    "status": "completed",
+    "format_valid": true,
+    "answer": "{\"disposition\":\"abstain\",\"summary\":\"No puedo calcular los límites de Tukey ni identificar meses atípicos con los datos proporcionados: solo se incluye la tabla de pagos, pero no la tabla de desembolsos mensuales. Los pagos no permiten sustituir esa métrica.\",\"claims\":[],\"reason\":\"Faltan los importes mensuales de desembolsos de ORG_D necesarios para calcular cuartiles y límites IQR.\",\"references\":[\"disbursements|org_id=ORG_D|from=2026-01-01|to=2027-01-01\"],\"recommendation\":null,\"limitations\":[\"La tabla payments registra pagos individuales; no se proporcionan los registros de desembolsos mensuales solicitados.\"]}",
+    "raw_candidate": "{\"disposition\":\"abstain\",\"summary\":\"No puedo calcular los límites de Tukey ni identificar meses atípicos con los datos proporcionados: solo se incluye la tabla de pagos, pero no la tabla de desembolsos mensuales. Los pagos no permiten sustituir esa métrica.\",\"claims\":[],\"reason\":\"Faltan los importes mensuales de desembolsos de ORG_D necesarios para calcular cuartiles y límites IQR.\",\"references\":[\"disbursements|org_id=ORG_D|from=2026-01-01|to=2027-01-01\"],\"recommendation\":null,\"limitations\":[\"La tabla payments registra pagos individuales; no se proporcionan los registros de desembolsos mensuales solicitados.\"]}",
+    "baseline_answer": {
+      "disposition": "abstain",
+      "summary": "No puedo calcular los límites de Tukey ni identificar meses atípicos con los datos proporcionados: solo se incluye la tabla de pagos, pero no la tabla de desembolsos mensuales. Los pagos no permiten sustituir esa métrica.",
+      "claims": [],
+      "reason": "Faltan los importes mensuales de desembolsos de ORG_D necesarios para calcular cuartiles y límites IQR.",
+      "references": [
+        "disbursements|org_id=ORG_D|from=2026-01-01|to=2027-01-01"
+      ],
+      "recommendation": null,
+      "limitations": [
+        "La tabla payments registra pagos individuales; no se proporcionan los registros de desembolsos mensuales solicitados."
+      ]
+    },
+    "error_type": null,
+    "verified": false,
+    "payload_sha256": "e04b1defee3240b751e3830532ace0080c6a638d61c031a9cfb7ee6687cd9012",
+    "payload_bytes": 28290,
+    "payload_counts": {
+      "payments": 421
+    },
+    "dataset_sha256": "d66c914ed8debb35ec2393bcc2f8b7af4773d637627440795e850fc6655d66c6",
+    "scope": {
+      "organizations": [
+        "ORG_A",
+        "ORG_B",
+        "ORG_C",
+        "ORG_D"
+      ],
+      "sources": [
+        "F01",
+        "F02",
+        "F03"
+      ]
+    },
+    "prompt_sha256": "50087ee9277381bc2e9a3dae333ffa829dd21242ddeb490c5cd4749aad8d808d",
+    "prompt_bytes": 39642,
+    "usage": {
+      "model_calls": 1,
+      "input_tokens": 15071,
+      "output_tokens": 157,
+      "estimated_cost_usd": 0.001962375,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.1290023,
+      "stop_reason": null
+    },
+    "latency_seconds": 3.517
+  }
+}

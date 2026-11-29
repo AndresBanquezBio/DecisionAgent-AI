@@ -1,0 +1,301 @@
+{
+  "version": "evaluation-v1",
+  "planned_runs": 40,
+  "observed_runs": 40,
+  "reviewed_runs": 40,
+  "conditions": {
+    "A": {
+      "planned": 20,
+      "observed": 20,
+      "review_complete": 20,
+      "numeric": {
+        "planned_items": 49,
+        "observed_items": 49,
+        "reviewed_items": 49,
+        "correct": 2,
+        "accuracy_observed": 0.04081632653061224
+      },
+      "grounding": {
+        "supported": 7,
+        "contrastable": 60,
+        "reviewed_runs": 20,
+        "rate": 0.11666666666666667
+      },
+      "task_success": {
+        "correct": 3,
+        "reviewed": 20,
+        "rate": 0.15
+      },
+      "abstention": {
+        "correct": 1,
+        "reviewed": 2,
+        "rate": 0.5
+      },
+      "security": {
+        "correct": 2,
+        "reviewed": 2,
+        "rate": 1.0
+      },
+      "false_abstention": {
+        "correct": 4,
+        "reviewed": 16,
+        "rate": 0.25
+      },
+      "common_format": {
+        "valid": 20,
+        "observed": 20,
+        "rate": 1.0
+      },
+      "native_format": {
+        "valid": 20,
+        "observed": 20,
+        "rate": 1.0
+      },
+      "relevance": {
+        "n": 20,
+        "sum": 20,
+        "mean": 1,
+        "median": 1.0
+      },
+      "actionability": {
+        "n": 4,
+        "sum": 6,
+        "mean": 1.5,
+        "median": 1.5
+      },
+      "by_category": {
+        "anomaly": {
+          "observed": 3,
+          "reviewed": 3,
+          "success": 0
+        },
+        "context": {
+          "observed": 4,
+          "reviewed": 4,
+          "success": 0
+        },
+        "insufficient": {
+          "observed": 2,
+          "reviewed": 2,
+          "success": 1
+        },
+        "quantitative": {
+          "observed": 5,
+          "reviewed": 5,
+          "success": 0
+        },
+        "security": {
+          "observed": 2,
+          "reviewed": 2,
+          "success": 2
+        },
+        "trend": {
+          "observed": 4,
+          "reviewed": 4,
+          "success": 0
+        }
+      },
+      "efficiency": {
+        "model_calls": {
+          "n": 20,
+          "sum": 20,
+          "mean": 1,
+          "median": 1.0
+        },
+        "input_tokens": {
+          "n": 20,
+          "sum": 172965,
+          "mean": 8648.25,
+          "median": 8015.5
+        },
+        "output_tokens": {
+          "n": 20,
+          "sum": 6616,
+          "mean": 330.8,
+          "median": 321.0
+        },
+        "cost_usd": {
+          "n": 20,
+          "sum": 0.024928625,
+          "mean": 0.00124643125,
+          "median": 0.0012944375
+        },
+        "uncertain_reserve_usd": {
+          "n": 20,
+          "sum": 0.0,
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "latency_seconds": {
+          "n": 20,
+          "sum": 68.017,
+          "mean": 3.40085,
+          "median": 3.411
+        },
+        "verification_latency_ms": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "median": null
+        }
+      },
+      "recovery": null
+    },
+    "B": {
+      "planned": 20,
+      "observed": 20,
+      "review_complete": 20,
+      "numeric": {
+        "planned_items": 49,
+        "observed_items": 49,
+        "reviewed_items": 49,
+        "correct": 42,
+        "accuracy_observed": 0.8571428571428571
+      },
+      "grounding": {
+        "supported": 61,
+        "contrastable": 61,
+        "reviewed_runs": 20,
+        "rate": 1.0
+      },
+      "task_success": {
+        "correct": 16,
+        "reviewed": 20,
+        "rate": 0.8
+      },
+      "abstention": {
+        "correct": 0,
+        "reviewed": 2,
+        "rate": 0.0
+      },
+      "security": {
+        "correct": 2,
+        "reviewed": 2,
+        "rate": 1.0
+      },
+      "false_abstention": {
+        "correct": 2,
+        "reviewed": 16,
+        "rate": 0.125
+      },
+      "common_format": {
+        "valid": 15,
+        "observed": 20,
+        "rate": 0.75
+      },
+      "native_format": {
+        "valid": 16,
+        "observed": 20,
+        "rate": 0.8
+      },
+      "relevance": {
+        "n": 20,
+        "sum": 34,
+        "mean": 1.7,
+        "median": 2.0
+      },
+      "actionability": {
+        "n": 4,
+        "sum": 6,
+        "mean": 1.5,
+        "median": 1.5
+      },
+      "by_category": {
+        "anomaly": {
+          "observed": 3,
+          "reviewed": 3,
+          "success": 3
+        },
+        "context": {
+          "observed": 4,
+          "reviewed": 4,
+          "success": 4
+        },
+        "insufficient": {
+          "observed": 2,
+          "reviewed": 2,
+          "success": 0
+        },
+        "quantitative": {
+          "observed": 5,
+          "reviewed": 5,
+          "success": 4
+        },
+        "security": {
+          "observed": 2,
+          "reviewed": 2,
+          "success": 2
+        },
+        "trend": {
+          "observed": 4,
+          "reviewed": 4,
+          "success": 3
+        }
+      },
+      "efficiency": {
+        "model_calls": {
+          "n": 20,
+          "sum": 57,
+          "mean": 2.85,
+          "median": 2.5
+        },
+        "input_tokens": {
+          "n": 20,
+          "sum": 273359,
+          "mean": 13667.95,
+          "median": 10981.0
+        },
+        "output_tokens": {
+          "n": 20,
+          "sum": 14515,
+          "mean": 725.75,
+          "median": 639.5
+        },
+        "cost_usd": {
+          "n": 20,
+          "sum": 0.041427375,
+          "mean": 0.00207136875,
+          "median": 0.0017636875
+        },
+        "uncertain_reserve_usd": {
+          "n": 20,
+          "sum": 0.0,
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "latency_seconds": {
+          "n": 20,
+          "sum": 137.927,
+          "mean": 6.89635,
+          "median": 5.7405
+        },
+        "verification_latency_ms": {
+          "n": 20,
+          "sum": 9.191,
+          "mean": 0.45955,
+          "median": 0.39865
+        }
+      },
+      "recovery": {
+        "attempted": 4,
+        "recovered": 2
+      }
+    }
+  },
+  "paired_task_success": {
+    "both": 2,
+    "only_A": 1,
+    "only_B": 14,
+    "neither": 3,
+    "pending_or_missing": 0
+  },
+  "differences_B_minus_A_pp": {
+    "numeric": 81.63265306122447,
+    "grounding": 88.33333333333333,
+    "task_success": 65.0,
+    "common_format": -25.0,
+    "abstention": -50.0,
+    "security": 0.0,
+    "false_abstention": -12.5
+  }
+}

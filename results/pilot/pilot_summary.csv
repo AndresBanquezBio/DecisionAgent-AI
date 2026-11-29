@@ -1,0 +1,3 @@
+﻿model,executions,total_calls,mean_calls,total_input_tokens,total_output_tokens,total_cost_usd,mean_cost_usd,mean_latency
+gpt-4o-mini-2024-07-18,5,14,2.8,52869,941,0.008494950000000001,0.0016989900000000003,7.9474
+gpt-6-luna,5,10,2.0,36523,1172,0.005151375,0.001030275,4.5626

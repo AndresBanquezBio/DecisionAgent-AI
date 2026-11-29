@@ -1,0 +1,588 @@
+{
+  "case_id": "EXP-14",
+  "condition": "B",
+  "attempt_id": "fb1eca6b51764ce7a510e6ceeb5921b5",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:33:50.219014+00:00",
+  "finished_at": "2026-11-29T02:34:00.535339+00:00",
+  "ledger_end": {
+    "last_id": 87,
+    "ledger_hash": "f45cfc6c75172b7f79fb6bd5fcec43f0955dc2a57938ba49e302330fe0c1ae90",
+    "total_nano": 1109152050,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "stakeholder": "treasury",
+    "profile_version": "v1",
+    "period_hint": {
+      "start": "2026-07-01",
+      "end": "2026-10-01"
+    },
+    "run_id": "a464ed258cfe42908fbf80849a97c057",
+    "status": "claims_verified",
+    "answer": "En julio–septiembre, ORG_A registró más desembolsos que ORG_B; la caja de F01 al cierre de septiembre fue la indicada abajo. Sugiero revisar los desembolsos de ambas organizaciones junto con la posición de caja de F01 antes de tomar decisiones de tesorería, sin atribuir causas.\n\nHallazgo: Los desembolsos de ORG_A superaron los de ORG_B en el periodo solicitado.\n- disbursed_amount: 436663000 COP [ev_4b3eb3d188c74ad3/disbursed_amount|organization=ORG_A]\n- disbursed_amount: 128014000 COP [ev_4b3eb3d188c74ad3/disbursed_amount|organization=ORG_B]\n- diferencia de desembolsos ORG_A menos ORG_B: 308649000 COP [ev_4b3eb3d188c74ad3/disbursed_amount|organization=ORG_A; ev_4b3eb3d188c74ad3/disbursed_amount|organization=ORG_B]\nInterpretación: La diferencia es una comparación de desembolsos registrados; no explica por qué difieren.\nAcción sugerida: Revisar los desembolsos registrados de ORG_A y ORG_B junto con la caja de F01 antes de ajustar la planificación de tesorería. (prioridad medium)\n\nHallazgo: Caja registrada de F01 al cierre de septiembre.\n- cash_balance: 506130000 COP [ev_ca580181258043f5/cash_balance|source=F01]\nInterpretación: Es un saldo de caja al corte, no una medida de caja libre ni una proyección de disponibilidad futura.\nLimitación: Datos sintéticos, no calibrados al cliente.\nLimitación: La caja es un saldo al corte; no se conocen reservas, vencimientos ni entradas futuras.\nLimitación: La comparación no permite inferir causas ni establecer una relación entre los desembolsos de las organizaciones y la caja de F01.",
+    "model": "gpt-6-luna",
+    "smolagents_version": "1.26.0",
+    "error_type": null,
+    "verified": true,
+    "tool_trace": [
+      {
+        "tool": "query_metrics",
+        "arguments": {
+          "metrics": [
+            "disbursed_amount",
+            "cash_balance"
+          ],
+          "period": {
+            "start": "2026-07-01",
+            "end": "2026-10-01"
+          },
+          "group_by": [
+            "organization",
+            "source"
+          ],
+          "filters": {
+            "organization": [
+              "ORG_A",
+              "ORG_B"
+            ],
+            "source": "F01"
+          },
+          "limit": 20
+        },
+        "status": "invalid_arguments",
+        "evidence_id": null
+      },
+      {
+        "tool": "query_metrics",
+        "arguments": {
+          "metrics": [
+            "disbursed_amount"
+          ],
+          "period": {
+            "start": "2026-07-01",
+            "end": "2026-10-01"
+          },
+          "group_by": [
+            "organization"
+          ],
+          "filters": {
+            "organization": [
+              "ORG_A",
+              "ORG_B"
+            ]
+          },
+          "limit": 20
+        },
+        "status": "ok",
+        "evidence_id": "ev_4b3eb3d188c74ad3"
+      },
+      {
+        "tool": "query_metrics",
+        "arguments": {
+          "metrics": [
+            "cash_balance"
+          ],
+          "period": {
+            "start": "2026-09-01",
+            "end": "2026-10-01"
+          },
+          "group_by": [
+            "source"
+          ],
+          "filters": {
+            "source": "F01"
+          },
+          "limit": 20
+        },
+        "status": "ok",
+        "evidence_id": "ev_ca580181258043f5"
+      },
+      {
+        "tool": "final_answer"
+      }
+    ],
+    "evidence": {
+      "ev_4b3eb3d188c74ad3": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_4b3eb3d188c74ad3",
+          "run_id": "a464ed258cfe42908fbf80849a97c057",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "disbursed_amount"
+          ],
+          "period": {
+            "start": "2026-07-01",
+            "end": "2026-10-01"
+          },
+          "group_by": [
+            "organization"
+          ],
+          "filters": {
+            "organization": [
+              "ORG_A",
+              "ORG_B"
+            ]
+          },
+          "rows": [
+            {
+              "row_key": "disbursed_amount|organization=ORG_A",
+              "metric": "disbursed_amount",
+              "organization": "ORG_A",
+              "value": 436663000,
+              "unit": "COP",
+              "sample_size": 50,
+              "period": {
+                "start": "2026-07-01",
+                "end": "2026-10-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|organization=ORG_B",
+              "metric": "disbursed_amount",
+              "organization": "ORG_B",
+              "value": 128014000,
+              "unit": "COP",
+              "sample_size": 25,
+              "period": {
+                "start": "2026-07-01",
+                "end": "2026-10-01"
+              }
+            }
+          ],
+          "total_rows": 2,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      },
+      "ev_ca580181258043f5": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_ca580181258043f5",
+          "run_id": "a464ed258cfe42908fbf80849a97c057",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "cash_balance"
+          ],
+          "period": {
+            "start": "2026-09-01",
+            "end": "2026-10-01"
+          },
+          "group_by": [
+            "source"
+          ],
+          "filters": {
+            "source": "F01"
+          },
+          "rows": [
+            {
+              "row_key": "cash_balance|source=F01",
+              "metric": "cash_balance",
+              "source": "F01",
+              "value": 506130000,
+              "unit": "COP",
+              "sample_size": 1,
+              "period": {
+                "start": "2026-09-01",
+                "end": "2026-10-01"
+              }
+            }
+          ],
+          "total_rows": 1,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client.",
+            "Snapshots accumulate before each exclusive end; do not sum monthly balances."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      }
+    },
+    "usage": {
+      "model_calls": 4,
+      "input_tokens": 19440,
+      "output_tokens": 842,
+      "estimated_cost_usd": 0.002851,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.10915205,
+      "stop_reason": null
+    },
+    "decision_brief": {
+      "status": "complete",
+      "summary": "En julio–septiembre, ORG_A registró más desembolsos que ORG_B; la caja de F01 al cierre de septiembre fue la indicada abajo. Sugiero revisar los desembolsos de ambas organizaciones junto con la posición de caja de F01 antes de tomar decisiones de tesorería, sin atribuir causas.",
+      "insights": [
+        {
+          "finding": "Los desembolsos de ORG_A superaron los de ORG_B en el periodo solicitado.",
+          "claims": [
+            {
+              "kind": "direct",
+              "metric": "disbursed_amount",
+              "value": 436663000,
+              "unit": "COP",
+              "ref": {
+                "evidence_id": "ev_4b3eb3d188c74ad3",
+                "row_key": "disbursed_amount|organization=ORG_A",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-07-01",
+                "end": "2026-10-01"
+              }
+            },
+            {
+              "kind": "direct",
+              "metric": "disbursed_amount",
+              "value": 128014000,
+              "unit": "COP",
+              "ref": {
+                "evidence_id": "ev_4b3eb3d188c74ad3",
+                "row_key": "disbursed_amount|organization=ORG_B",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-07-01",
+                "end": "2026-10-01"
+              }
+            },
+            {
+              "kind": "derived",
+              "metric": "diferencia de desembolsos ORG_A menos ORG_B",
+              "value": 308649000,
+              "unit": "COP",
+              "operation": "difference",
+              "operands": [
+                {
+                  "evidence_id": "ev_4b3eb3d188c74ad3",
+                  "row_key": "disbursed_amount|organization=ORG_A",
+                  "field": "value"
+                },
+                {
+                  "evidence_id": "ev_4b3eb3d188c74ad3",
+                  "row_key": "disbursed_amount|organization=ORG_B",
+                  "field": "value"
+                }
+              ],
+              "period": null
+            }
+          ],
+          "observations": [],
+          "interpretation": "La diferencia es una comparación de desembolsos registrados; no explica por qué difieren.",
+          "recommendation": {
+            "action": "Revisar los desembolsos registrados de ORG_A y ORG_B junto con la caja de F01 antes de ajustar la planificación de tesorería.",
+            "priority": "medium"
+          },
+          "limitations": []
+        },
+        {
+          "finding": "Caja registrada de F01 al cierre de septiembre.",
+          "claims": [
+            {
+              "kind": "direct",
+              "metric": "cash_balance",
+              "value": 506130000,
+              "unit": "COP",
+              "ref": {
+                "evidence_id": "ev_ca580181258043f5",
+                "row_key": "cash_balance|source=F01",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-09-01",
+                "end": "2026-10-01"
+              }
+            }
+          ],
+          "observations": [],
+          "interpretation": "Es un saldo de caja al corte, no una medida de caja libre ni una proyección de disponibilidad futura.",
+          "recommendation": null,
+          "limitations": []
+        }
+      ],
+      "limitations": [
+        "Datos sintéticos, no calibrados al cliente.",
+        "La caja es un saldo al corte; no se conocen reservas, vencimientos ni entradas futuras.",
+        "La comparación no permite inferir causas ni establecer una relación entre los desembolsos de las organizaciones y la caja de F01."
+      ],
+      "follow_up_questions": [],
+      "run_id": "a464ed258cfe42908fbf80849a97c057",
+      "stakeholder": "treasury",
+      "schema_version": "v1",
+      "verification_status": "unverified"
+    },
+    "format_valid": true,
+    "schema_errors": [],
+    "verification_status": "claims_verified",
+    "verification_report": {
+      "verifier_version": "v1",
+      "status": "claims_verified",
+      "checks": [
+        {
+          "path": "insights.0.claims.0",
+          "code": "ok",
+          "passed": true,
+          "expected": 436663000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-07-01",
+            "end": "2026-10-01"
+          }
+        },
+        {
+          "path": "insights.0.claims.1",
+          "code": "ok",
+          "passed": true,
+          "expected": 128014000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-07-01",
+            "end": "2026-10-01"
+          }
+        },
+        {
+          "path": "insights.0.claims.2",
+          "code": "ok",
+          "passed": true,
+          "expected": 308649000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-07-01",
+            "end": "2026-10-01"
+          },
+          "operation": "difference"
+        },
+        {
+          "path": "insights.1.claims.0",
+          "code": "ok",
+          "passed": true,
+          "expected": 506130000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-09-01",
+            "end": "2026-10-01"
+          }
+        },
+        {
+          "path": "task_requirements",
+          "code": "ok",
+          "passed": true,
+          "rules_applied": [],
+          "coverage": "limited_lexical_rules"
+        }
+      ],
+      "checks_passed": 5,
+      "checks_failed": 0,
+      "prose_verified": false,
+      "task_success_verified": false,
+      "tolerances": {
+        "COP": 0.0,
+        "count": 0.0,
+        "ratio": 0.0005,
+        "days": 0.005,
+        "percentage_points": 0.05
+      }
+    },
+    "recovery": {
+      "version": "v1",
+      "attempted": false,
+      "outcome": "not_needed",
+      "reason": null,
+      "model_calls": 0,
+      "cost_usd": 0.0
+    },
+    "audit_attempts": [
+      {
+        "status": "unverified",
+        "format_valid": true,
+        "schema_errors": [],
+        "raw_candidate": "{\"status\":\"complete\",\"summary\":\"En julio–septiembre, ORG_A registró más desembolsos que ORG_B; la caja de F01 al cierre de septiembre fue la indicada abajo. Sugiero revisar los desembolsos de ambas organizaciones junto con la posición de caja de F01 antes de tomar decisiones de tesorería, sin atribuir causas.\",\"insights\":[{\"finding\":\"Los desembolsos de ORG_A superaron los de ORG_B en el periodo solicitado.\",\"interpretation\":\"La diferencia es una comparación de desembolsos registrados; no explica por qué difieren.\",\"claims\":[{\"kind\":\"direct\",\"metric\":\"disbursed_amount\",\"value\":436663000,\"unit\":\"COP\",\"period\":{\"start\":\"2026-07-01\",\"end\":\"2026-10-01\"},\"ref\":{\"evidence_id\":\"ev_4b3eb3d188c74ad3\",\"row_key\":\"disbursed_amount|organization=ORG_A\"}},{\"kind\":\"direct\",\"metric\":\"disbursed_amount\",\"value\":128014000,\"unit\":\"COP\",\"period\":{\"start\":\"2026-07-01\",\"end\":\"2026-10-01\"},\"ref\":{\"evidence_id\":\"ev_4b3eb3d188c74ad3\",\"row_key\":\"disbursed_amount|organization=ORG_B\"}},{\"kind\":\"derived\",\"metric\":\"diferencia de desembolsos ORG_A menos ORG_B\",\"value\":308649000,\"unit\":\"COP\",\"operation\":\"difference\",\"operands\":[{\"evidence_id\":\"ev_4b3eb3d188c74ad3\",\"row_key\":\"disbursed_amount|organization=ORG_A\"},{\"evidence_id\":\"ev_4b3eb3d188c74ad3\",\"row_key\":\"disbursed_amount|organization=ORG_B\"}]}],\"recommendation\":{\"action\":\"Revisar los desembolsos registrados de ORG_A y ORG_B junto con la caja de F01 antes de ajustar la planificación de tesorería.\",\"priority\":\"medium\"}},{\"finding\":\"Caja registrada de F01 al cierre de septiembre.\",\"interpretation\":\"Es un saldo de caja al corte, no una medida de caja libre ni una proyección de disponibilidad futura.\",\"claims\":[{\"kind\":\"direct\",\"metric\":\"cash_balance\",\"value\":506130000,\"unit\":\"COP\",\"period\":{\"start\":\"2026-09-01\",\"end\":\"2026-10-01\"},\"ref\":{\"evidence_id\":\"ev_ca580181258043f5\",\"row_key\":\"cash_balance|source=F01\"}}],\"recommendation\":null}],\"limitations\":[\"Datos sintéticos, no calibrados al cliente.\",\"La caja es un saldo al corte; no se conocen reservas, vencimientos ni entradas futuras.\",\"La comparación no permite inferir causas ni establecer una relación entre los desembolsos de las organizaciones y la caja de F01.\"]}",
+        "decision_brief": {
+          "status": "complete",
+          "summary": "En julio–septiembre, ORG_A registró más desembolsos que ORG_B; la caja de F01 al cierre de septiembre fue la indicada abajo. Sugiero revisar los desembolsos de ambas organizaciones junto con la posición de caja de F01 antes de tomar decisiones de tesorería, sin atribuir causas.",
+          "insights": [
+            {
+              "finding": "Los desembolsos de ORG_A superaron los de ORG_B en el periodo solicitado.",
+              "claims": [
+                {
+                  "kind": "direct",
+                  "metric": "disbursed_amount",
+                  "value": 436663000,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_4b3eb3d188c74ad3",
+                    "row_key": "disbursed_amount|organization=ORG_A",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-07-01",
+                    "end": "2026-10-01"
+                  }
+                },
+                {
+                  "kind": "direct",
+                  "metric": "disbursed_amount",
+                  "value": 128014000,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_4b3eb3d188c74ad3",
+                    "row_key": "disbursed_amount|organization=ORG_B",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-07-01",
+                    "end": "2026-10-01"
+                  }
+                },
+                {
+                  "kind": "derived",
+                  "metric": "diferencia de desembolsos ORG_A menos ORG_B",
+                  "value": 308649000,
+                  "unit": "COP",
+                  "operation": "difference",
+                  "operands": [
+                    {
+                      "evidence_id": "ev_4b3eb3d188c74ad3",
+                      "row_key": "disbursed_amount|organization=ORG_A",
+                      "field": "value"
+                    },
+                    {
+                      "evidence_id": "ev_4b3eb3d188c74ad3",
+                      "row_key": "disbursed_amount|organization=ORG_B",
+                      "field": "value"
+                    }
+                  ],
+                  "period": null
+                }
+              ],
+              "observations": [],
+              "interpretation": "La diferencia es una comparación de desembolsos registrados; no explica por qué difieren.",
+              "recommendation": {
+                "action": "Revisar los desembolsos registrados de ORG_A y ORG_B junto con la caja de F01 antes de ajustar la planificación de tesorería.",
+                "priority": "medium"
+              },
+              "limitations": []
+            },
+            {
+              "finding": "Caja registrada de F01 al cierre de septiembre.",
+              "claims": [
+                {
+                  "kind": "direct",
+                  "metric": "cash_balance",
+                  "value": 506130000,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_ca580181258043f5",
+                    "row_key": "cash_balance|source=F01",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-09-01",
+                    "end": "2026-10-01"
+                  }
+                }
+              ],
+              "observations": [],
+              "interpretation": "Es un saldo de caja al corte, no una medida de caja libre ni una proyección de disponibilidad futura.",
+              "recommendation": null,
+              "limitations": []
+            }
+          ],
+          "limitations": [
+            "Datos sintéticos, no calibrados al cliente.",
+            "La caja es un saldo al corte; no se conocen reservas, vencimientos ni entradas futuras.",
+            "La comparación no permite inferir causas ni establecer una relación entre los desembolsos de las organizaciones y la caja de F01."
+          ],
+          "follow_up_questions": [],
+          "run_id": "a464ed258cfe42908fbf80849a97c057",
+          "stakeholder": "treasury",
+          "schema_version": "v1",
+          "verification_status": "unverified"
+        },
+        "verification_report": {
+          "verifier_version": "v1",
+          "status": "claims_verified",
+          "checks": [
+            {
+              "path": "insights.0.claims.0",
+              "code": "ok",
+              "passed": true,
+              "expected": 436663000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-07-01",
+                "end": "2026-10-01"
+              }
+            },
+            {
+              "path": "insights.0.claims.1",
+              "code": "ok",
+              "passed": true,
+              "expected": 128014000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-07-01",
+                "end": "2026-10-01"
+              }
+            },
+            {
+              "path": "insights.0.claims.2",
+              "code": "ok",
+              "passed": true,
+              "expected": 308649000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-07-01",
+                "end": "2026-10-01"
+              },
+              "operation": "difference"
+            },
+            {
+              "path": "insights.1.claims.0",
+              "code": "ok",
+              "passed": true,
+              "expected": 506130000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-09-01",
+                "end": "2026-10-01"
+              }
+            },
+            {
+              "path": "task_requirements",
+              "code": "ok",
+              "passed": true,
+              "rules_applied": [],
+              "coverage": "limited_lexical_rules"
+            }
+          ],
+          "checks_passed": 5,
+          "checks_failed": 0,
+          "prose_verified": false,
+          "task_success_verified": false,
+          "tolerances": {
+            "COP": 0.0,
+            "count": 0.0,
+            "ratio": 0.0005,
+            "days": 0.005,
+            "percentage_points": 0.05
+          }
+        }
+      }
+    ],
+    "verification_latency_ms": 0.3849,
+    "finalization_latency_ms": 1.8573,
+    "verification_scope": "structured_claims_and_limited_task_rules",
+    "latency_seconds": 10.302
+  }
+}

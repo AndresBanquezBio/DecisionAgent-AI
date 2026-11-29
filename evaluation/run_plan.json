@@ -1,0 +1,145 @@
+{
+  "seed": 42,
+  "plan": [
+    {
+      "case_id": "EXP-20",
+      "condition_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "case_id": "EXP-06",
+      "condition_order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "case_id": "EXP-15",
+      "condition_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "case_id": "EXP-05",
+      "condition_order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "case_id": "EXP-10",
+      "condition_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "case_id": "EXP-14",
+      "condition_order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "case_id": "EXP-16",
+      "condition_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "case_id": "EXP-19",
+      "condition_order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "case_id": "EXP-07",
+      "condition_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "case_id": "EXP-13",
+      "condition_order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "case_id": "EXP-18",
+      "condition_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "case_id": "EXP-11",
+      "condition_order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "case_id": "EXP-02",
+      "condition_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "case_id": "EXP-12",
+      "condition_order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "case_id": "EXP-03",
+      "condition_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "case_id": "EXP-17",
+      "condition_order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "case_id": "EXP-08",
+      "condition_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "case_id": "EXP-09",
+      "condition_order": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "case_id": "EXP-01",
+      "condition_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "case_id": "EXP-04",
+      "condition_order": [
+        "B",
+        "A"
+      ]
+    }
+  ]
+}

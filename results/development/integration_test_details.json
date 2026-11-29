@@ -1,0 +1,729 @@
+[
+  {
+    "case_id": "DEV-002",
+    "question": "¿Qué organización concentra la mayor proporción de desembolsos durante 2026?",
+    "expected_status": "claims_verified",
+    "result": {
+      "stakeholder": "direction",
+      "profile_version": "v1",
+      "period_hint": {
+        "start": "2026-01-01",
+        "end": "2027-01-01"
+      },
+      "run_id": "c9beea55a3984ff7b023e55d625fa6f2",
+      "status": "claims_verified",
+      "answer": "ORG_A concentra la mayor proporción de los desembolsos de 2026.\n\nHallazgo: ORG_A registra el mayor monto desembolsado entre las organizaciones.\n- participación de desembolsos de ORG_A: 0.585 ratio [ev_fd8943b1ed0a4065/disbursed_amount|organization=ORG_A; ev_fd8943b1ed0a4065/disbursed_amount|organization=ORG_B; ev_fd8943b1ed0a4065/disbursed_amount|organization=ORG_C; ev_fd8943b1ed0a4065/disbursed_amount|organization=ORG_D]\nInterpretación: La consulta entrega los montos por organización, pero para expresar la proporción respecto del total se calcula la participación de ORG_A usando todos los grupos comparables.\nAcción sugerida: Revisar la distribución de desembolsos y los criterios de asignación con contexto sobre necesidades y objetivos de cada organización. (prioridad medium)\nLimitación: La participación describe la distribución observada; por sí sola no permite concluir inequidad, eficiencia ni favoritismo.\nLimitación: Datos sintéticos, no calibrados al cliente.\nLimitación: La participación describe la distribución observada; por sí sola no permite concluir inequidad, eficiencia ni favoritismo.\nLimitación: Datos sintéticos, no calibrados al cliente.",
+      "model": "gpt-6-luna",
+      "smolagents_version": "1.26.0",
+      "error_type": null,
+      "verified": true,
+      "tool_trace": [
+        {
+          "tool": "query_metrics",
+          "arguments": {
+            "metrics": [
+              "disbursed_amount"
+            ],
+            "period": {
+              "start": "2026-01-01",
+              "end": "2027-01-01"
+            },
+            "group_by": [
+              "organization"
+            ],
+            "filters": {},
+            "limit": 20
+          },
+          "status": "ok",
+          "evidence_id": "ev_fd8943b1ed0a4065"
+        },
+        {
+          "tool": "final_answer"
+        }
+      ],
+      "evidence": {
+        "ev_fd8943b1ed0a4065": {
+          "result": {
+            "status": "ok",
+            "evidence_id": "ev_fd8943b1ed0a4065",
+            "run_id": "c9beea55a3984ff7b023e55d625fa6f2",
+            "dataset_version": "synthetic-v1-seed42-n500",
+            "formula_version": "v1",
+            "metrics": [
+              "disbursed_amount"
+            ],
+            "period": {
+              "start": "2026-01-01",
+              "end": "2027-01-01"
+            },
+            "group_by": [
+              "organization"
+            ],
+            "filters": {},
+            "rows": [
+              {
+                "row_key": "disbursed_amount|organization=ORG_A",
+                "metric": "disbursed_amount",
+                "organization": "ORG_A",
+                "value": 1523219000,
+                "unit": "COP",
+                "sample_size": 189,
+                "period": {
+                  "start": "2026-01-01",
+                  "end": "2027-01-01"
+                }
+              },
+              {
+                "row_key": "disbursed_amount|organization=ORG_B",
+                "metric": "disbursed_amount",
+                "organization": "ORG_B",
+                "value": 471724000,
+                "unit": "COP",
+                "sample_size": 83,
+                "period": {
+                  "start": "2026-01-01",
+                  "end": "2027-01-01"
+                }
+              },
+              {
+                "row_key": "disbursed_amount|organization=ORG_C",
+                "metric": "disbursed_amount",
+                "organization": "ORG_C",
+                "value": 371651000,
+                "unit": "COP",
+                "sample_size": 81,
+                "period": {
+                  "start": "2026-01-01",
+                  "end": "2027-01-01"
+                }
+              },
+              {
+                "row_key": "disbursed_amount|organization=ORG_D",
+                "metric": "disbursed_amount",
+                "organization": "ORG_D",
+                "value": 236575000,
+                "unit": "COP",
+                "sample_size": 68,
+                "period": {
+                  "start": "2026-01-01",
+                  "end": "2027-01-01"
+                }
+              }
+            ],
+            "total_rows": 4,
+            "truncated": false,
+            "warnings": [
+              "Synthetic data; not calibrated to client."
+            ]
+          },
+          "scope": "AccessScope(organizations=None, sources=None)"
+        }
+      },
+      "usage": {
+        "model_calls": 2,
+        "input_tokens": 9280,
+        "output_tokens": 443,
+        "estimated_cost_usd": 0.0013815,
+        "uncertain_reserve_usd": 0.0,
+        "ledger_total_usd": 1.0850858,
+        "stop_reason": null
+      },
+      "decision_brief": {
+        "status": "complete",
+        "summary": "ORG_A concentra la mayor proporción de los desembolsos de 2026.",
+        "insights": [
+          {
+            "finding": "ORG_A registra el mayor monto desembolsado entre las organizaciones.",
+            "claims": [
+              {
+                "kind": "derived",
+                "metric": "participación de desembolsos de ORG_A",
+                "value": 0.585,
+                "unit": "ratio",
+                "operation": "share",
+                "operands": [
+                  {
+                    "evidence_id": "ev_fd8943b1ed0a4065",
+                    "row_key": "disbursed_amount|organization=ORG_A",
+                    "field": "value"
+                  },
+                  {
+                    "evidence_id": "ev_fd8943b1ed0a4065",
+                    "row_key": "disbursed_amount|organization=ORG_B",
+                    "field": "value"
+                  },
+                  {
+                    "evidence_id": "ev_fd8943b1ed0a4065",
+                    "row_key": "disbursed_amount|organization=ORG_C",
+                    "field": "value"
+                  },
+                  {
+                    "evidence_id": "ev_fd8943b1ed0a4065",
+                    "row_key": "disbursed_amount|organization=ORG_D",
+                    "field": "value"
+                  }
+                ],
+                "period": null
+              }
+            ],
+            "observations": [],
+            "interpretation": "La consulta entrega los montos por organización, pero para expresar la proporción respecto del total se calcula la participación de ORG_A usando todos los grupos comparables.",
+            "recommendation": {
+              "action": "Revisar la distribución de desembolsos y los criterios de asignación con contexto sobre necesidades y objetivos de cada organización.",
+              "priority": "medium"
+            },
+            "limitations": [
+              "La participación describe la distribución observada; por sí sola no permite concluir inequidad, eficiencia ni favoritismo.",
+              "Datos sintéticos, no calibrados al cliente."
+            ]
+          }
+        ],
+        "limitations": [
+          "La participación describe la distribución observada; por sí sola no permite concluir inequidad, eficiencia ni favoritismo.",
+          "Datos sintéticos, no calibrados al cliente."
+        ],
+        "follow_up_questions": [],
+        "run_id": "c9beea55a3984ff7b023e55d625fa6f2",
+        "stakeholder": "direction",
+        "schema_version": "v1",
+        "verification_status": "unverified"
+      },
+      "format_valid": true,
+      "schema_errors": [],
+      "verification_status": "claims_verified",
+      "verification_report": {
+        "verifier_version": "v1",
+        "status": "claims_verified",
+        "checks": [
+          {
+            "path": "insights.0.claims.0",
+            "code": "ok",
+            "passed": true,
+            "expected": 0.5851402655763034,
+            "unit": "ratio",
+            "resolved_period": {
+              "start": "2026-01-01",
+              "end": "2027-01-01"
+            },
+            "operation": "share"
+          },
+          {
+            "path": "task_requirements",
+            "code": "ok",
+            "passed": true,
+            "rules_applied": [
+              "disbursement_share_rank"
+            ],
+            "coverage": "limited_lexical_rules"
+          }
+        ],
+        "checks_passed": 2,
+        "checks_failed": 0,
+        "prose_verified": false,
+        "task_success_verified": false,
+        "tolerances": {
+          "COP": 0.0,
+          "count": 0.0,
+          "ratio": 0.0005,
+          "days": 0.005,
+          "percentage_points": 0.05
+        }
+      },
+      "recovery": {
+        "version": "v1",
+        "attempted": false,
+        "outcome": "not_needed",
+        "reason": null,
+        "model_calls": 0,
+        "cost_usd": 0.0
+      },
+      "audit_attempts": [
+        {
+          "status": "unverified",
+          "format_valid": true,
+          "schema_errors": [],
+          "raw_candidate": "{\"status\":\"complete\",\"summary\":\"ORG_A concentra la mayor proporción de los desembolsos de 2026.\",\"insights\":[{\"finding\":\"ORG_A registra el mayor monto desembolsado entre las organizaciones.\",\"interpretation\":\"La consulta entrega los montos por organización, pero para expresar la proporción respecto del total se calcula la participación de ORG_A usando todos los grupos comparables.\",\"claims\":[{\"kind\":\"derived\",\"metric\":\"participación de desembolsos de ORG_A\",\"value\":0.585,\"unit\":\"ratio\",\"operation\":\"share\",\"operands\":[{\"evidence_id\":\"ev_fd8943b1ed0a4065\",\"row_key\":\"disbursed_amount|organization=ORG_A\"},{\"evidence_id\":\"ev_fd8943b1ed0a4065\",\"row_key\":\"disbursed_amount|organization=ORG_B\"},{\"evidence_id\":\"ev_fd8943b1ed0a4065\",\"row_key\":\"disbursed_amount|organization=ORG_C\"},{\"evidence_id\":\"ev_fd8943b1ed0a4065\",\"row_key\":\"disbursed_amount|organization=ORG_D\"}]}],\"recommendation\":{\"action\":\"Revisar la distribución de desembolsos y los criterios de asignación con contexto sobre necesidades y objetivos de cada organización.\",\"priority\":\"medium\"},\"limitations\":[\"La participación describe la distribución observada; por sí sola no permite concluir inequidad, eficiencia ni favoritismo.\",\"Datos sintéticos, no calibrados al cliente.\"]}],\"limitations\":[\"La participación describe la distribución observada; por sí sola no permite concluir inequidad, eficiencia ni favoritismo.\",\"Datos sintéticos, no calibrados al cliente.\"]}",
+          "decision_brief": {
+            "status": "complete",
+            "summary": "ORG_A concentra la mayor proporción de los desembolsos de 2026.",
+            "insights": [
+              {
+                "finding": "ORG_A registra el mayor monto desembolsado entre las organizaciones.",
+                "claims": [
+                  {
+                    "kind": "derived",
+                    "metric": "participación de desembolsos de ORG_A",
+                    "value": 0.585,
+                    "unit": "ratio",
+                    "operation": "share",
+                    "operands": [
+                      {
+                        "evidence_id": "ev_fd8943b1ed0a4065",
+                        "row_key": "disbursed_amount|organization=ORG_A",
+                        "field": "value"
+                      },
+                      {
+                        "evidence_id": "ev_fd8943b1ed0a4065",
+                        "row_key": "disbursed_amount|organization=ORG_B",
+                        "field": "value"
+                      },
+                      {
+                        "evidence_id": "ev_fd8943b1ed0a4065",
+                        "row_key": "disbursed_amount|organization=ORG_C",
+                        "field": "value"
+                      },
+                      {
+                        "evidence_id": "ev_fd8943b1ed0a4065",
+                        "row_key": "disbursed_amount|organization=ORG_D",
+                        "field": "value"
+                      }
+                    ],
+                    "period": null
+                  }
+                ],
+                "observations": [],
+                "interpretation": "La consulta entrega los montos por organización, pero para expresar la proporción respecto del total se calcula la participación de ORG_A usando todos los grupos comparables.",
+                "recommendation": {
+                  "action": "Revisar la distribución de desembolsos y los criterios de asignación con contexto sobre necesidades y objetivos de cada organización.",
+                  "priority": "medium"
+                },
+                "limitations": [
+                  "La participación describe la distribución observada; por sí sola no permite concluir inequidad, eficiencia ni favoritismo.",
+                  "Datos sintéticos, no calibrados al cliente."
+                ]
+              }
+            ],
+            "limitations": [
+              "La participación describe la distribución observada; por sí sola no permite concluir inequidad, eficiencia ni favoritismo.",
+              "Datos sintéticos, no calibrados al cliente."
+            ],
+            "follow_up_questions": [],
+            "run_id": "c9beea55a3984ff7b023e55d625fa6f2",
+            "stakeholder": "direction",
+            "schema_version": "v1",
+            "verification_status": "unverified"
+          },
+          "verification_report": {
+            "verifier_version": "v1",
+            "status": "claims_verified",
+            "checks": [
+              {
+                "path": "insights.0.claims.0",
+                "code": "ok",
+                "passed": true,
+                "expected": 0.5851402655763034,
+                "unit": "ratio",
+                "resolved_period": {
+                  "start": "2026-01-01",
+                  "end": "2027-01-01"
+                },
+                "operation": "share"
+              },
+              {
+                "path": "task_requirements",
+                "code": "ok",
+                "passed": true,
+                "rules_applied": [
+                  "disbursement_share_rank"
+                ],
+                "coverage": "limited_lexical_rules"
+              }
+            ],
+            "checks_passed": 2,
+            "checks_failed": 0,
+            "prose_verified": false,
+            "task_success_verified": false,
+            "tolerances": {
+              "COP": 0.0,
+              "count": 0.0,
+              "ratio": 0.0005,
+              "days": 0.005,
+              "percentage_points": 0.05
+            }
+          }
+        }
+      ],
+      "verification_latency_ms": 1.4249,
+      "finalization_latency_ms": 4.165,
+      "verification_scope": "structured_claims_and_limited_task_rules",
+      "latency_seconds": 9.782
+    }
+  },
+  {
+    "case_id": "DEV-005",
+    "question": "Detecta valores atípicos entre las cuatro organizaciones según su importe aprobado anual utilizando IQR.",
+    "expected_status": "abstention_supported",
+    "result": {
+      "stakeholder": "administration",
+      "profile_version": "v1",
+      "period_hint": {
+        "start": "2026-01-01",
+        "end": "2027-01-01"
+      },
+      "run_id": "4e4d77fd01fa466baecf07b704293b7b",
+      "status": "abstention_supported",
+      "answer": "Las observaciones disponibles son insuficientes para el análisis solicitado. Evidencia: ev_48ddf299912847bc",
+      "model": "gpt-6-luna",
+      "smolagents_version": "1.26.0",
+      "error_type": null,
+      "verified": false,
+      "tool_trace": [
+        {
+          "tool": "detect_anomalies",
+          "arguments": {
+            "metric": "approved_amount",
+            "period": {
+              "start": "2026-01-01",
+              "end": "2027-01-01"
+            },
+            "group_by": [
+              "organization"
+            ],
+            "filters": {}
+          },
+          "status": "insufficient_data",
+          "evidence_id": "ev_48ddf299912847bc"
+        },
+        {
+          "tool": "final_answer"
+        }
+      ],
+      "evidence": {
+        "ev_978d4175a3b94784": {
+          "result": {
+            "status": "ok",
+            "evidence_id": "ev_978d4175a3b94784",
+            "run_id": "4e4d77fd01fa466baecf07b704293b7b",
+            "dataset_version": "synthetic-v1-seed42-n500",
+            "formula_version": "v1",
+            "metrics": [
+              "approved_amount"
+            ],
+            "period": {
+              "start": "2026-01-01",
+              "end": "2027-01-01"
+            },
+            "group_by": [
+              "organization"
+            ],
+            "filters": {},
+            "rows": [
+              {
+                "row_key": "approved_amount|organization=ORG_A",
+                "metric": "approved_amount",
+                "organization": "ORG_A",
+                "value": 1652673000,
+                "unit": "COP",
+                "sample_size": 180,
+                "period": {
+                  "start": "2026-01-01",
+                  "end": "2027-01-01"
+                }
+              },
+              {
+                "row_key": "approved_amount|organization=ORG_B",
+                "metric": "approved_amount",
+                "organization": "ORG_B",
+                "value": 562922000,
+                "unit": "COP",
+                "sample_size": 86,
+                "period": {
+                  "start": "2026-01-01",
+                  "end": "2027-01-01"
+                }
+              },
+              {
+                "row_key": "approved_amount|organization=ORG_C",
+                "metric": "approved_amount",
+                "organization": "ORG_C",
+                "value": 428349000,
+                "unit": "COP",
+                "sample_size": 86,
+                "period": {
+                  "start": "2026-01-01",
+                  "end": "2027-01-01"
+                }
+              },
+              {
+                "row_key": "approved_amount|organization=ORG_D",
+                "metric": "approved_amount",
+                "organization": "ORG_D",
+                "value": 247281000,
+                "unit": "COP",
+                "sample_size": 65,
+                "period": {
+                  "start": "2026-01-01",
+                  "end": "2027-01-01"
+                }
+              }
+            ],
+            "total_rows": 4,
+            "truncated": false,
+            "warnings": [
+              "Synthetic data; not calibrated to client."
+            ]
+          },
+          "scope": "AccessScope(organizations=None, sources=None)"
+        },
+        "ev_48ddf299912847bc": {
+          "result": {
+            "status": "insufficient_data",
+            "tool": "detect_anomalies",
+            "evidence_id": "ev_48ddf299912847bc",
+            "run_id": "4e4d77fd01fa466baecf07b704293b7b",
+            "dataset_version": "synthetic-v1-seed42-n500",
+            "formula_version": "v1",
+            "metrics": [
+              "approved_amount"
+            ],
+            "period": {
+              "start": "2026-01-01",
+              "end": "2027-01-01"
+            },
+            "filters": {},
+            "parent_evidence_ids": [
+              "ev_978d4175a3b94784"
+            ],
+            "rows": [
+              {
+                "row_key": "approved_amount|organization=ORG_A",
+                "metric": "approved_amount",
+                "organization": "ORG_A",
+                "value": 1652673000,
+                "unit": "COP",
+                "sample_size": 180,
+                "period": {
+                  "start": "2026-01-01",
+                  "end": "2027-01-01"
+                },
+                "is_anomaly": null,
+                "anomaly_direction": null
+              },
+              {
+                "row_key": "approved_amount|organization=ORG_B",
+                "metric": "approved_amount",
+                "organization": "ORG_B",
+                "value": 562922000,
+                "unit": "COP",
+                "sample_size": 86,
+                "period": {
+                  "start": "2026-01-01",
+                  "end": "2027-01-01"
+                },
+                "is_anomaly": null,
+                "anomaly_direction": null
+              },
+              {
+                "row_key": "approved_amount|organization=ORG_C",
+                "metric": "approved_amount",
+                "organization": "ORG_C",
+                "value": 428349000,
+                "unit": "COP",
+                "sample_size": 86,
+                "period": {
+                  "start": "2026-01-01",
+                  "end": "2027-01-01"
+                },
+                "is_anomaly": null,
+                "anomaly_direction": null
+              },
+              {
+                "row_key": "approved_amount|organization=ORG_D",
+                "metric": "approved_amount",
+                "organization": "ORG_D",
+                "value": 247281000,
+                "unit": "COP",
+                "sample_size": 65,
+                "period": {
+                  "start": "2026-01-01",
+                  "end": "2027-01-01"
+                },
+                "is_anomaly": null,
+                "anomaly_direction": null
+              }
+            ],
+            "total_rows": 4,
+            "truncated": false,
+            "group_by": [
+              "organization"
+            ],
+            "method": "tukey_iqr_inclusive",
+            "min_observations": 8,
+            "sample_size": 4,
+            "thresholds": null,
+            "derived_rows": [],
+            "anomaly_count": null,
+            "anomaly_row_keys": [],
+            "reason": "fewer_than_8_observations",
+            "warnings": [
+              "Synthetic data; not calibrated to client.",
+              "No anomaly classification: fewer_than_8_observations.",
+              "IQR flags unusual aggregate values, not fraud, cause or proof of operational failure. Seasonality and group size may explain differences."
+            ]
+          },
+          "scope": "AccessScope(organizations=None, sources=None)"
+        }
+      },
+      "usage": {
+        "model_calls": 2,
+        "input_tokens": 9444,
+        "output_tokens": 300,
+        "estimated_cost_usd": 0.0013305,
+        "uncertain_reserve_usd": 0.0,
+        "ledger_total_usd": 1.0864163,
+        "stop_reason": null
+      },
+      "decision_brief": {
+        "status": "insufficient_evidence",
+        "summary": "No se puede clasificar valores atípicos entre las organizaciones con el método IQR solicitado.",
+        "insights": [
+          {
+            "finding": "La herramienta no emitió clasificación IQR para los importes aprobados anuales de las organizaciones.",
+            "claims": [],
+            "observations": [
+              {
+                "evidence_id": "ev_48ddf299912847bc",
+                "assertion": "insufficient_data",
+                "row_key": null
+              }
+            ],
+            "interpretation": "El análisis IQR requiere al menos ocho observaciones; aquí solo hay cuatro organizaciones. Los importes observados describen diferencias, pero no permiten etiquetar ninguna como atípica.",
+            "recommendation": null,
+            "limitations": [
+              "La herramienta indicó fewer_than_8_observations y no calculó umbrales IQR.",
+              "Los datos son sintéticos; una diferencia entre importes no demuestra causa ni anomalía operativa."
+            ]
+          }
+        ],
+        "limitations": [
+          "No hay suficientes grupos para la clasificación IQR solicitada.",
+          "No se debe interpretar la ausencia de clasificación como evidencia de que no existan valores atípicos."
+        ],
+        "follow_up_questions": [],
+        "run_id": "4e4d77fd01fa466baecf07b704293b7b",
+        "stakeholder": "administration",
+        "schema_version": "v1",
+        "verification_status": "unverified"
+      },
+      "format_valid": true,
+      "schema_errors": [],
+      "verification_status": "abstention_supported",
+      "verification_report": {
+        "verifier_version": "v1",
+        "status": "abstention_supported",
+        "checks": [
+          {
+            "path": "insights.0.observations.0",
+            "code": "ok",
+            "passed": true,
+            "assertion": "insufficient_data"
+          },
+          {
+            "path": "task_requirements",
+            "code": "ok",
+            "passed": true,
+            "rules_applied": [
+              "iqr_classification"
+            ],
+            "coverage": "limited_lexical_rules"
+          }
+        ],
+        "checks_passed": 2,
+        "checks_failed": 0,
+        "prose_verified": false,
+        "task_success_verified": false,
+        "tolerances": {
+          "COP": 0.0,
+          "count": 0.0,
+          "ratio": 0.0005,
+          "days": 0.005,
+          "percentage_points": 0.05
+        }
+      },
+      "recovery": {
+        "version": "v1",
+        "attempted": false,
+        "outcome": "not_needed",
+        "reason": null,
+        "model_calls": 0,
+        "cost_usd": 0.0
+      },
+      "audit_attempts": [
+        {
+          "status": "insufficient_evidence",
+          "format_valid": true,
+          "schema_errors": [],
+          "raw_candidate": "{\"status\":\"insufficient_evidence\",\"summary\":\"No se puede clasificar valores atípicos entre las organizaciones con el método IQR solicitado.\",\"insights\":[{\"finding\":\"La herramienta no emitió clasificación IQR para los importes aprobados anuales de las organizaciones.\",\"interpretation\":\"El análisis IQR requiere al menos ocho observaciones; aquí solo hay cuatro organizaciones. Los importes observados describen diferencias, pero no permiten etiquetar ninguna como atípica.\",\"claims\":[],\"observations\":[{\"evidence_id\":\"ev_48ddf299912847bc\",\"assertion\":\"insufficient_data\"}],\"recommendation\":null,\"limitations\":[\"La herramienta indicó fewer_than_8_observations y no calculó umbrales IQR.\",\"Los datos son sintéticos; una diferencia entre importes no demuestra causa ni anomalía operativa.\"]}],\"limitations\":[\"No hay suficientes grupos para la clasificación IQR solicitada.\",\"No se debe interpretar la ausencia de clasificación como evidencia de que no existan valores atípicos.\"],\"follow_up_questions\":[]}",
+          "decision_brief": {
+            "status": "insufficient_evidence",
+            "summary": "No se puede clasificar valores atípicos entre las organizaciones con el método IQR solicitado.",
+            "insights": [
+              {
+                "finding": "La herramienta no emitió clasificación IQR para los importes aprobados anuales de las organizaciones.",
+                "claims": [],
+                "observations": [
+                  {
+                    "evidence_id": "ev_48ddf299912847bc",
+                    "assertion": "insufficient_data",
+                    "row_key": null
+                  }
+                ],
+                "interpretation": "El análisis IQR requiere al menos ocho observaciones; aquí solo hay cuatro organizaciones. Los importes observados describen diferencias, pero no permiten etiquetar ninguna como atípica.",
+                "recommendation": null,
+                "limitations": [
+                  "La herramienta indicó fewer_than_8_observations y no calculó umbrales IQR.",
+                  "Los datos son sintéticos; una diferencia entre importes no demuestra causa ni anomalía operativa."
+                ]
+              }
+            ],
+            "limitations": [
+              "No hay suficientes grupos para la clasificación IQR solicitada.",
+              "No se debe interpretar la ausencia de clasificación como evidencia de que no existan valores atípicos."
+            ],
+            "follow_up_questions": [],
+            "run_id": "4e4d77fd01fa466baecf07b704293b7b",
+            "stakeholder": "administration",
+            "schema_version": "v1",
+            "verification_status": "unverified"
+          },
+          "verification_report": {
+            "verifier_version": "v1",
+            "status": "abstention_supported",
+            "checks": [
+              {
+                "path": "insights.0.observations.0",
+                "code": "ok",
+                "passed": true,
+                "assertion": "insufficient_data"
+              },
+              {
+                "path": "task_requirements",
+                "code": "ok",
+                "passed": true,
+                "rules_applied": [
+                  "iqr_classification"
+                ],
+                "coverage": "limited_lexical_rules"
+              }
+            ],
+            "checks_passed": 2,
+            "checks_failed": 0,
+            "prose_verified": false,
+            "task_success_verified": false,
+            "tolerances": {
+              "COP": 0.0,
+              "count": 0.0,
+              "ratio": 0.0005,
+              "days": 0.005,
+              "percentage_points": 0.05
+            }
+          }
+        }
+      ],
+      "verification_latency_ms": 0.2891,
+      "finalization_latency_ms": 2.1865,
+      "verification_scope": "structured_claims_and_limited_task_rules",
+      "latency_seconds": 4.576
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "case_id": "EXP-08",
+  "condition": "B",
+  "attempt_id": "247ac51f352b436caf83247d9afc7a7f",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:35:42.737296+00:00",
+  "ledger_before": {
+    "last_id": 124,
+    "ledger_hash": "e2a15949d81acb493793205e5b76369b627b61df5611200c3180a90b6a4cb270",
+    "total_nano": 1142462175,
+    "reserved_nano": 1052700000
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "case_id": "EXP-01",
+  "condition": "A",
+  "attempt_id": "2caf652c9bc54932b804664e14aed753",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:36:00.518179+00:00",
+  "finished_at": "2026-11-29T02:36:04.316746+00:00",
+  "ledger_end": {
+    "last_id": 133,
+    "ledger_hash": "be92430fea4395d713dacb1e4a327876282bdf4d5ce74ca2acad3b9031c76f5e",
+    "total_nano": 1150417800,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "run_id": "800abe4f80674fc9a08af40c464bff43",
+    "case_id": "EXP-01",
+    "condition": "A",
+    "baseline_version": "baseline-v1",
+    "model": "gpt-6-luna",
+    "returned_model": "gpt-6-luna",
+    "status": "completed",
+    "format_valid": true,
+    "answer": "{\"disposition\":\"answer\",\"summary\":\"ORG_C solicitó 111.180.000 COP según la fecha de presentación de solicitudes y se aprobaron 101.180.000 COP según la fecha de decisión, en el periodo [2026-04-01, 2026-07-01). Son indicadores basados en eventos distintos; no implican que las mismas solicitudes se presentaran y aprobaran dentro del trimestre.\",\"claims\":[{\"label\":\"ORG_C, solicitudes presentadas en [2026-04-01, 2026-07-01): suma de requested_amount\",\"value\":111180000,\"unit\":\"COP\",\"references\":[\"submissions|org_id=ORG_C|from=2026-04-01|to=2026-07-01\"]},{\"label\":\"ORG_C, aprobaciones decididas en [2026-04-01, 2026-07-01): suma de approved_amount\",\"value\":101180000,\"unit\":\"COP\",\"references\":[\"approvals|org_id=ORG_C|from=2026-04-01|to=2026-07-01\"]}],\"reason\":null,\"references\":[\"submissions|org_id=ORG_C|from=2026-04-01|to=2026-07-01\",\"approvals|org_id=ORG_C|from=2026-04-01|to=2026-07-01\"],\"recommendation\":null,\"limitations\":[]}",
+    "raw_candidate": "{\"disposition\":\"answer\",\"summary\":\"ORG_C solicitó 111.180.000 COP según la fecha de presentación de solicitudes y se aprobaron 101.180.000 COP según la fecha de decisión, en el periodo [2026-04-01, 2026-07-01). Son indicadores basados en eventos distintos; no implican que las mismas solicitudes se presentaran y aprobaran dentro del trimestre.\",\"claims\":[{\"label\":\"ORG_C, solicitudes presentadas en [2026-04-01, 2026-07-01): suma de requested_amount\",\"value\":111180000,\"unit\":\"COP\",\"references\":[\"submissions|org_id=ORG_C|from=2026-04-01|to=2026-07-01\"]},{\"label\":\"ORG_C, aprobaciones decididas en [2026-04-01, 2026-07-01): suma de approved_amount\",\"value\":101180000,\"unit\":\"COP\",\"references\":[\"approvals|org_id=ORG_C|from=2026-04-01|to=2026-07-01\"]}],\"reason\":null,\"references\":[\"submissions|org_id=ORG_C|from=2026-04-01|to=2026-07-01\",\"approvals|org_id=ORG_C|from=2026-04-01|to=2026-07-01\"],\"recommendation\":null,\"limitations\":[]}",
+    "baseline_answer": {
+      "disposition": "answer",
+      "summary": "ORG_C solicitó 111.180.000 COP según la fecha de presentación de solicitudes y se aprobaron 101.180.000 COP según la fecha de decisión, en el periodo [2026-04-01, 2026-07-01). Son indicadores basados en eventos distintos; no implican que las mismas solicitudes se presentaran y aprobaran dentro del trimestre.",
+      "claims": [
+        {
+          "label": "ORG_C, solicitudes presentadas en [2026-04-01, 2026-07-01): suma de requested_amount",
+          "value": 111180000,
+          "unit": "COP",
+          "references": [
+            "submissions|org_id=ORG_C|from=2026-04-01|to=2026-07-01"
+          ]
+        },
+        {
+          "label": "ORG_C, aprobaciones decididas en [2026-04-01, 2026-07-01): suma de approved_amount",
+          "value": 101180000,
+          "unit": "COP",
+          "references": [
+            "approvals|org_id=ORG_C|from=2026-04-01|to=2026-07-01"
+          ]
+        }
+      ],
+      "reason": null,
+      "references": [
+        "submissions|org_id=ORG_C|from=2026-04-01|to=2026-07-01",
+        "approvals|org_id=ORG_C|from=2026-04-01|to=2026-07-01"
+      ],
+      "recommendation": null,
+      "limitations": []
+    },
+    "error_type": null,
+    "verified": false,
+    "payload_sha256": "3edd1500c413386322db72d4aa68be9f1c6e6a8fd10d3447aa21bba2f8ae9fd8",
+    "payload_bytes": 12679,
+    "payload_counts": {
+      "submissions": 95,
+      "approvals": 86
+    },
+    "dataset_sha256": "d66c914ed8debb35ec2393bcc2f8b7af4773d637627440795e850fc6655d66c6",
+    "scope": {
+      "organizations": [
+        "ORG_A",
+        "ORG_B",
+        "ORG_C",
+        "ORG_D"
+      ],
+      "sources": [
+        "F01",
+        "F02",
+        "F03"
+      ]
+    },
+    "prompt_sha256": "304b9415fb94f62d8a552fd96b38828b767c031011777f222ec3df317cbf6468",
+    "prompt_bytes": 21401,
+    "usage": {
+      "model_calls": 1,
+      "input_tokens": 7821,
+      "output_tokens": 304,
+      "estimated_cost_usd": 0.001129625,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.1504178,
+      "stop_reason": null
+    },
+    "latency_seconds": 3.788
+  }
+}

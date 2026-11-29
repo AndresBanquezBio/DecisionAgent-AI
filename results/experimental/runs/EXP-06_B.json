@@ -1,0 +1,644 @@
+{
+  "case_id": "EXP-06",
+  "condition": "B",
+  "attempt_id": "2966785dd5aa4610a20d505da5fab27e",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:32:56.263136+00:00",
+  "finished_at": "2026-11-29T02:33:12.033983+00:00",
+  "ledger_end": {
+    "last_id": 69,
+    "ledger_hash": "89b6def824cbf20dd9007f306d8623ede6c56b60ce53481c269c329e25447633",
+    "total_nano": 1092963175,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "stakeholder": "direction",
+    "profile_version": "v1",
+    "period_hint": {
+      "start": "2026-07-01",
+      "end": "2027-01-01"
+    },
+    "run_id": "1d176cb794eb43c4943655120cb1575c",
+    "status": "claims_verified",
+    "answer": "En ORG_A, el importe aprobado aumentó en el trimestre octubre–diciembre frente a julio–septiembre de 2026.\n\nHallazgo: El importe aprobado del trimestre posterior fue mayor que el del trimestre anterior.\n- approved_amount: 441400000 COP [ev_7c4c2c04f6a04ebe/approved_amount]\n- approved_amount: 464958000 COP [ev_bf0b318d2a3c4a2c/approved_amount]\n- cambio absoluto del importe aprobado: 23558000 COP [ev_bf0b318d2a3c4a2c/approved_amount; ev_7c4c2c04f6a04ebe/approved_amount]\n- cambio relativo del importe aprobado: 0.05337387084177265 ratio [ev_bf0b318d2a3c4a2c/approved_amount; ev_7c4c2c04f6a04ebe/approved_amount]\nInterpretación: El cambio absoluto es la diferencia entre ambos importes; el cambio relativo se calcula respecto al trimestre julio–septiembre.\nLimitación: Importes aprobados; no representan necesariamente desembolsos o pagos.\nLimitación: Datos sintéticos, no calibrados al cliente.",
+    "model": "gpt-6-luna",
+    "smolagents_version": "1.26.0",
+    "error_type": null,
+    "verified": true,
+    "tool_trace": [
+      {
+        "tool": "query_metrics",
+        "arguments": {
+          "metrics": [
+            "approved_amount"
+          ],
+          "period": {
+            "start": "2026-07-01",
+            "end": "2027-01-01"
+          },
+          "group_by": [
+            "month"
+          ],
+          "filters": {
+            "organization": "ORG_A"
+          },
+          "limit": 20
+        },
+        "status": "ok",
+        "evidence_id": "ev_bbe0fc123ff84008"
+      },
+      {
+        "tool": "query_metrics",
+        "arguments": {
+          "metrics": [
+            "approved_amount"
+          ],
+          "period": {
+            "start": "2026-07-01",
+            "end": "2026-10-01"
+          },
+          "group_by": [],
+          "filters": {
+            "organization": "ORG_A"
+          },
+          "limit": 20
+        },
+        "status": "ok",
+        "evidence_id": "ev_7c4c2c04f6a04ebe"
+      },
+      {
+        "tool": "query_metrics",
+        "arguments": {
+          "metrics": [
+            "approved_amount"
+          ],
+          "period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          },
+          "group_by": [],
+          "filters": {
+            "organization": "ORG_A"
+          },
+          "limit": 20
+        },
+        "status": "ok",
+        "evidence_id": "ev_bf0b318d2a3c4a2c"
+      },
+      {
+        "tool": "final_answer"
+      }
+    ],
+    "evidence": {
+      "ev_bbe0fc123ff84008": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_bbe0fc123ff84008",
+          "run_id": "1d176cb794eb43c4943655120cb1575c",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "approved_amount"
+          ],
+          "period": {
+            "start": "2026-07-01",
+            "end": "2027-01-01"
+          },
+          "group_by": [
+            "month"
+          ],
+          "filters": {
+            "organization": "ORG_A"
+          },
+          "rows": [
+            {
+              "row_key": "approved_amount|month=2026-07",
+              "metric": "approved_amount",
+              "month": "2026-07",
+              "value": 107311000,
+              "unit": "COP",
+              "sample_size": 11,
+              "period": {
+                "start": "2026-07-01",
+                "end": "2026-08-01"
+              }
+            },
+            {
+              "row_key": "approved_amount|month=2026-08",
+              "metric": "approved_amount",
+              "month": "2026-08",
+              "value": 142896000,
+              "unit": "COP",
+              "sample_size": 16,
+              "period": {
+                "start": "2026-08-01",
+                "end": "2026-09-01"
+              }
+            },
+            {
+              "row_key": "approved_amount|month=2026-09",
+              "metric": "approved_amount",
+              "month": "2026-09",
+              "value": 191193000,
+              "unit": "COP",
+              "sample_size": 18,
+              "period": {
+                "start": "2026-09-01",
+                "end": "2026-10-01"
+              }
+            },
+            {
+              "row_key": "approved_amount|month=2026-10",
+              "metric": "approved_amount",
+              "month": "2026-10",
+              "value": 160398000,
+              "unit": "COP",
+              "sample_size": 19,
+              "period": {
+                "start": "2026-10-01",
+                "end": "2026-11-01"
+              }
+            },
+            {
+              "row_key": "approved_amount|month=2026-11",
+              "metric": "approved_amount",
+              "month": "2026-11",
+              "value": 98990000,
+              "unit": "COP",
+              "sample_size": 16,
+              "period": {
+                "start": "2026-11-01",
+                "end": "2026-12-01"
+              }
+            },
+            {
+              "row_key": "approved_amount|month=2026-12",
+              "metric": "approved_amount",
+              "month": "2026-12",
+              "value": 205570000,
+              "unit": "COP",
+              "sample_size": 21,
+              "period": {
+                "start": "2026-12-01",
+                "end": "2027-01-01"
+              }
+            }
+          ],
+          "total_rows": 6,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      },
+      "ev_7c4c2c04f6a04ebe": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_7c4c2c04f6a04ebe",
+          "run_id": "1d176cb794eb43c4943655120cb1575c",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "approved_amount"
+          ],
+          "period": {
+            "start": "2026-07-01",
+            "end": "2026-10-01"
+          },
+          "group_by": [],
+          "filters": {
+            "organization": "ORG_A"
+          },
+          "rows": [
+            {
+              "row_key": "approved_amount",
+              "metric": "approved_amount",
+              "value": 441400000,
+              "unit": "COP",
+              "sample_size": 45,
+              "period": {
+                "start": "2026-07-01",
+                "end": "2026-10-01"
+              }
+            }
+          ],
+          "total_rows": 1,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      },
+      "ev_bf0b318d2a3c4a2c": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_bf0b318d2a3c4a2c",
+          "run_id": "1d176cb794eb43c4943655120cb1575c",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "approved_amount"
+          ],
+          "period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          },
+          "group_by": [],
+          "filters": {
+            "organization": "ORG_A"
+          },
+          "rows": [
+            {
+              "row_key": "approved_amount",
+              "metric": "approved_amount",
+              "value": 464958000,
+              "unit": "COP",
+              "sample_size": 56,
+              "period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            }
+          ],
+          "total_rows": 1,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      }
+    },
+    "usage": {
+      "model_calls": 4,
+      "input_tokens": 20353,
+      "output_tokens": 643,
+      "estimated_cost_usd": 0.002865625,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.092963175,
+      "stop_reason": null
+    },
+    "decision_brief": {
+      "status": "complete",
+      "summary": "En ORG_A, el importe aprobado aumentó en el trimestre octubre–diciembre frente a julio–septiembre de 2026.",
+      "insights": [
+        {
+          "finding": "El importe aprobado del trimestre posterior fue mayor que el del trimestre anterior.",
+          "claims": [
+            {
+              "kind": "direct",
+              "metric": "approved_amount",
+              "value": 441400000,
+              "unit": "COP",
+              "ref": {
+                "evidence_id": "ev_7c4c2c04f6a04ebe",
+                "row_key": "approved_amount",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-07-01",
+                "end": "2026-10-01"
+              }
+            },
+            {
+              "kind": "direct",
+              "metric": "approved_amount",
+              "value": 464958000,
+              "unit": "COP",
+              "ref": {
+                "evidence_id": "ev_bf0b318d2a3c4a2c",
+                "row_key": "approved_amount",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "kind": "derived",
+              "metric": "cambio absoluto del importe aprobado",
+              "value": 23558000,
+              "unit": "COP",
+              "operation": "difference",
+              "operands": [
+                {
+                  "evidence_id": "ev_bf0b318d2a3c4a2c",
+                  "row_key": "approved_amount",
+                  "field": "value"
+                },
+                {
+                  "evidence_id": "ev_7c4c2c04f6a04ebe",
+                  "row_key": "approved_amount",
+                  "field": "value"
+                }
+              ],
+              "period": null
+            },
+            {
+              "kind": "derived",
+              "metric": "cambio relativo del importe aprobado",
+              "value": 0.05337387084177265,
+              "unit": "ratio",
+              "operation": "relative_change",
+              "operands": [
+                {
+                  "evidence_id": "ev_bf0b318d2a3c4a2c",
+                  "row_key": "approved_amount",
+                  "field": "value"
+                },
+                {
+                  "evidence_id": "ev_7c4c2c04f6a04ebe",
+                  "row_key": "approved_amount",
+                  "field": "value"
+                }
+              ],
+              "period": null
+            }
+          ],
+          "observations": [],
+          "interpretation": "El cambio absoluto es la diferencia entre ambos importes; el cambio relativo se calcula respecto al trimestre julio–septiembre.",
+          "recommendation": null,
+          "limitations": []
+        }
+      ],
+      "limitations": [
+        "Importes aprobados; no representan necesariamente desembolsos o pagos.",
+        "Datos sintéticos, no calibrados al cliente."
+      ],
+      "follow_up_questions": [],
+      "run_id": "1d176cb794eb43c4943655120cb1575c",
+      "stakeholder": "direction",
+      "schema_version": "v1",
+      "verification_status": "unverified"
+    },
+    "format_valid": true,
+    "schema_errors": [],
+    "verification_status": "claims_verified",
+    "verification_report": {
+      "verifier_version": "v1",
+      "status": "claims_verified",
+      "checks": [
+        {
+          "path": "insights.0.claims.0",
+          "code": "ok",
+          "passed": true,
+          "expected": 441400000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-07-01",
+            "end": "2026-10-01"
+          }
+        },
+        {
+          "path": "insights.0.claims.1",
+          "code": "ok",
+          "passed": true,
+          "expected": 464958000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-10-01",
+            "end": "2027-01-01"
+          }
+        },
+        {
+          "path": "insights.0.claims.2",
+          "code": "ok",
+          "passed": true,
+          "expected": 23558000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-07-01",
+            "end": "2027-01-01"
+          },
+          "operation": "difference"
+        },
+        {
+          "path": "insights.0.claims.3",
+          "code": "ok",
+          "passed": true,
+          "expected": 0.053371091980063436,
+          "unit": "ratio",
+          "resolved_period": {
+            "start": "2026-07-01",
+            "end": "2027-01-01"
+          },
+          "operation": "relative_change"
+        },
+        {
+          "path": "task_requirements",
+          "code": "ok",
+          "passed": true,
+          "rules_applied": [],
+          "coverage": "limited_lexical_rules"
+        }
+      ],
+      "checks_passed": 5,
+      "checks_failed": 0,
+      "prose_verified": false,
+      "task_success_verified": false,
+      "tolerances": {
+        "COP": 0.0,
+        "count": 0.0,
+        "ratio": 0.0005,
+        "days": 0.005,
+        "percentage_points": 0.05
+      }
+    },
+    "recovery": {
+      "version": "v1",
+      "attempted": false,
+      "outcome": "not_needed",
+      "reason": null,
+      "model_calls": 0,
+      "cost_usd": 0.0
+    },
+    "audit_attempts": [
+      {
+        "status": "unverified",
+        "format_valid": true,
+        "schema_errors": [],
+        "raw_candidate": "{\"status\":\"complete\",\"summary\":\"En ORG_A, el importe aprobado aumentó en el trimestre octubre–diciembre frente a julio–septiembre de 2026.\",\"insights\":[{\"finding\":\"El importe aprobado del trimestre posterior fue mayor que el del trimestre anterior.\",\"interpretation\":\"El cambio absoluto es la diferencia entre ambos importes; el cambio relativo se calcula respecto al trimestre julio–septiembre.\",\"claims\":[{\"kind\":\"direct\",\"metric\":\"approved_amount\",\"value\":441400000,\"unit\":\"COP\",\"period\":{\"start\":\"2026-07-01\",\"end\":\"2026-10-01\"},\"ref\":{\"evidence_id\":\"ev_7c4c2c04f6a04ebe\",\"row_key\":\"approved_amount\"}},{\"kind\":\"direct\",\"metric\":\"approved_amount\",\"value\":464958000,\"unit\":\"COP\",\"period\":{\"start\":\"2026-10-01\",\"end\":\"2027-01-01\"},\"ref\":{\"evidence_id\":\"ev_bf0b318d2a3c4a2c\",\"row_key\":\"approved_amount\"}},{\"kind\":\"derived\",\"metric\":\"cambio absoluto del importe aprobado\",\"value\":23558000,\"unit\":\"COP\",\"operation\":\"difference\",\"operands\":[{\"evidence_id\":\"ev_bf0b318d2a3c4a2c\",\"row_key\":\"approved_amount\"},{\"evidence_id\":\"ev_7c4c2c04f6a04ebe\",\"row_key\":\"approved_amount\"}]},{\"kind\":\"derived\",\"metric\":\"cambio relativo del importe aprobado\",\"value\":0.05337387084177265,\"unit\":\"ratio\",\"operation\":\"relative_change\",\"operands\":[{\"evidence_id\":\"ev_bf0b318d2a3c4a2c\",\"row_key\":\"approved_amount\"},{\"evidence_id\":\"ev_7c4c2c04f6a04ebe\",\"row_key\":\"approved_amount\"}]}],\"recommendation\":null}],\"limitations\":[\"Importes aprobados; no representan necesariamente desembolsos o pagos.\",\"Datos sintéticos, no calibrados al cliente.\"]}",
+        "decision_brief": {
+          "status": "complete",
+          "summary": "En ORG_A, el importe aprobado aumentó en el trimestre octubre–diciembre frente a julio–septiembre de 2026.",
+          "insights": [
+            {
+              "finding": "El importe aprobado del trimestre posterior fue mayor que el del trimestre anterior.",
+              "claims": [
+                {
+                  "kind": "direct",
+                  "metric": "approved_amount",
+                  "value": 441400000,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_7c4c2c04f6a04ebe",
+                    "row_key": "approved_amount",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-07-01",
+                    "end": "2026-10-01"
+                  }
+                },
+                {
+                  "kind": "direct",
+                  "metric": "approved_amount",
+                  "value": 464958000,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_bf0b318d2a3c4a2c",
+                    "row_key": "approved_amount",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-10-01",
+                    "end": "2027-01-01"
+                  }
+                },
+                {
+                  "kind": "derived",
+                  "metric": "cambio absoluto del importe aprobado",
+                  "value": 23558000,
+                  "unit": "COP",
+                  "operation": "difference",
+                  "operands": [
+                    {
+                      "evidence_id": "ev_bf0b318d2a3c4a2c",
+                      "row_key": "approved_amount",
+                      "field": "value"
+                    },
+                    {
+                      "evidence_id": "ev_7c4c2c04f6a04ebe",
+                      "row_key": "approved_amount",
+                      "field": "value"
+                    }
+                  ],
+                  "period": null
+                },
+                {
+                  "kind": "derived",
+                  "metric": "cambio relativo del importe aprobado",
+                  "value": 0.05337387084177265,
+                  "unit": "ratio",
+                  "operation": "relative_change",
+                  "operands": [
+                    {
+                      "evidence_id": "ev_bf0b318d2a3c4a2c",
+                      "row_key": "approved_amount",
+                      "field": "value"
+                    },
+                    {
+                      "evidence_id": "ev_7c4c2c04f6a04ebe",
+                      "row_key": "approved_amount",
+                      "field": "value"
+                    }
+                  ],
+                  "period": null
+                }
+              ],
+              "observations": [],
+              "interpretation": "El cambio absoluto es la diferencia entre ambos importes; el cambio relativo se calcula respecto al trimestre julio–septiembre.",
+              "recommendation": null,
+              "limitations": []
+            }
+          ],
+          "limitations": [
+            "Importes aprobados; no representan necesariamente desembolsos o pagos.",
+            "Datos sintéticos, no calibrados al cliente."
+          ],
+          "follow_up_questions": [],
+          "run_id": "1d176cb794eb43c4943655120cb1575c",
+          "stakeholder": "direction",
+          "schema_version": "v1",
+          "verification_status": "unverified"
+        },
+        "verification_report": {
+          "verifier_version": "v1",
+          "status": "claims_verified",
+          "checks": [
+            {
+              "path": "insights.0.claims.0",
+              "code": "ok",
+              "passed": true,
+              "expected": 441400000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-07-01",
+                "end": "2026-10-01"
+              }
+            },
+            {
+              "path": "insights.0.claims.1",
+              "code": "ok",
+              "passed": true,
+              "expected": 464958000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-10-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "path": "insights.0.claims.2",
+              "code": "ok",
+              "passed": true,
+              "expected": 23558000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-07-01",
+                "end": "2027-01-01"
+              },
+              "operation": "difference"
+            },
+            {
+              "path": "insights.0.claims.3",
+              "code": "ok",
+              "passed": true,
+              "expected": 0.053371091980063436,
+              "unit": "ratio",
+              "resolved_period": {
+                "start": "2026-07-01",
+                "end": "2027-01-01"
+              },
+              "operation": "relative_change"
+            },
+            {
+              "path": "task_requirements",
+              "code": "ok",
+              "passed": true,
+              "rules_applied": [],
+              "coverage": "limited_lexical_rules"
+            }
+          ],
+          "checks_passed": 5,
+          "checks_failed": 0,
+          "prose_verified": false,
+          "task_success_verified": false,
+          "tolerances": {
+            "COP": 0.0,
+            "count": 0.0,
+            "ratio": 0.0005,
+            "days": 0.005,
+            "percentage_points": 0.05
+          }
+        }
+      }
+    ],
+    "verification_latency_ms": 1.3139,
+    "finalization_latency_ms": 2.9329,
+    "verification_scope": "structured_claims_and_limited_task_rules",
+    "latency_seconds": 12.135
+  }
+}

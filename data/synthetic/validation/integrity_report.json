@@ -1,0 +1,41 @@
+{
+  "checks": {
+    "sqlite_integrity": true,
+    "foreign_keys": true,
+    "payment_after_approval": true,
+    "no_overpayment": true,
+    "chronology": true,
+    "no_duplicate_payment_reference": true,
+    "requests.created_at_in_range": true,
+    "requests.submitted_at_in_range": true,
+    "requests.decided_at_in_range": true,
+    "inflows.effective_at_in_range": true,
+    "disbursements.effective_at_in_range": true,
+    "nonnegative_cash_F01": true,
+    "nonnegative_cash_F02": true,
+    "nonnegative_cash_F03": true
+  },
+  "cash_by_source": [
+    {
+      "source_id": "F01",
+      "opening_balance_cop": 65000000,
+      "closing_balance_cop": 592911000,
+      "pending_disbursement_cop": 128721000,
+      "minimum_cash_cop": 65000000
+    },
+    {
+      "source_id": "F02",
+      "opening_balance_cop": 35000000,
+      "closing_balance_cop": 49943000,
+      "pending_disbursement_cop": 72916000,
+      "minimum_cash_cop": 35000000
+    },
+    {
+      "source_id": "F03",
+      "opening_balance_cop": 45000000,
+      "closing_balance_cop": 242926000,
+      "pending_disbursement_cop": 86419000,
+      "minimum_cash_cop": 45000000
+    }
+  ]
+}

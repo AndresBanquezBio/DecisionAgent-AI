@@ -1,0 +1,65 @@
+# Credenciales y configuración local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Entornos virtuales y artefactos Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Jupyter e IDE
+.ipynb_checkpoints/
+agent_tests.ipynb
+/notebooks/scratch/
+.vscode/
+.idea/
+
+# Documentación interna (no ignorar todos los Markdown)
+/AGENT.md
+/AGENTS.md
+/PROJECT_SPEC.md
+/CONTEXT.md
+/DECISION_BRIEF.md
+/INTEGRATION.md
+/OPENAI_SETUP.md
+/PILOT.md
+/TOOLS.md
+/VERIFIER.md
+/FASE*_LEEME.md
+/DIA*_LEEME.md
+/PHASE*_test_results.txt
+/arbol.txt
+
+# Ledger local y archivos transitorios de SQLite
+/results/api_budget.sqlite
+/results/api_budget.sqlite-*
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+
+# Copias de trabajo duplicadas; conservar revisión y puntuación finales
+/review_draft/
+/por_ejecucion_provisional.csv
+/resumen_numerico_provisional.json
+/results/experimental/analysis_draft/
+/results/experimental/review/
+
+# Paquetes y archivos temporales
+*.bak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

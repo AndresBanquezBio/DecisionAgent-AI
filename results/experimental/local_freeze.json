@@ -1,0 +1,74 @@
+{
+  "version": "runner-v1",
+  "protocol": "exp-v1",
+  "frozen_at": "2026-11-29T02:30:20.220398+00:00",
+  "model": "gpt-6-luna",
+  "sha256": {
+    "src/decision_agent/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/decision_agent/agent.py": "66debe54c353a0f2ab5f8730a148068aa7ef5d8aa58c5e57557dd9337749a82c",
+    "src/decision_agent/analytics.py": "eeb0456904ca0571755905b1481aa7d6c4c5998f354f8772fbbf1d4a85d89095",
+    "src/decision_agent/budget.py": "dfe7f67789630912cb5217d7021bba1492660b2e208f043dcbb7f6a9b1cad6d7",
+    "src/decision_agent/catalog.py": "6de44f25022d182ae1b8c5bb35cb3b2e242f88150af8599478abc6830a6fb4c5",
+    "src/decision_agent/config.py": "9ef11e9e85dd8b7ec4a3d9ce23776138304482794ab65beea27c89a1e6f13589",
+    "src/decision_agent/context.py": "6b9e96353c4164485f8a5a2c5ca62c779ce3af87cc3dfa939d6e3e1ba4c1eabd",
+    "src/decision_agent/metrics.py": "0b1ff525337c6c448bf6c457f903716acc4926eefb4c220f1e28d35eea3a176e",
+    "src/decision_agent/recovery.py": "76248c2b95d4aa8f7ea5c7ddd3440ba84b76bb4386c22a189b8664b2c501fe17",
+    "src/decision_agent/schemas.py": "003176d24623745fc5ada77831593443a07c279cb51ec4f373c3c30e0fe548b4",
+    "src/decision_agent/semantics.py": "a7209a92da43912417ec6de4c88a1352fdd5474b51143652a65075005a99e996",
+    "src/decision_agent/smoke_openai.py": "6a78a045b97c98b2b21c7b077a93a3809ff96b9c9f252c1a473bc6cc5b2f46a3",
+    "src/decision_agent/tools.py": "75f3f7147d90c215c1aa7a4c31255cb470eb36d55ae690c2c80526b563ae0205",
+    "src/decision_agent/verifier.py": "0624350b6a72255ffe03dfd190ebb14084c0e48c65f5e1e8d8526decd7e4b8b8",
+    "data/generate_synthetic.py": "20855d7a968141514fe83ee1764f9b2fdaa1f51d393efcaf063fbbd8809d51dd",
+    "requirements.txt": "49f7d152b51e34ef61443ad811c8b9cd9a4bb25f4343199a2f1a1242b723f384",
+    "evaluation/cases.json": "bcbb4f853fa5d451fb599388da308183dac13b483aafab8952e8dfbf4b1b6395",
+    "evaluation/references.json": "3dcef7a579aebe6d290421ad6fd2d17531271d120a05634090e231a33b0021fd",
+    "evaluation/run_plan.json": "84c4316d0a5ed8ebaa3e366173311724fe4e2511722c7518f1f93a1c6b1e2d75",
+    "evaluation/prepare_cases.py": "43dedf5180000deac1e2bda9fca9ff3a9fdbe5fd3838603654764924970e1228",
+    "evaluation/PROTOCOL.md": "7c692b1d48e54fb67e3f4f6d1dbdbdf0d6ed0a25ed2a8c6834bb738b3bfd40ba",
+    "evaluation/baseline.py": "302a9924282409af63f853e5d965359896e5ca6eca0b8203271b2ed3d73e34fc",
+    "evaluation/evaluator.py": "6d2323caaa5ec5d374d4ff7e096004920ca2885a9c093802bf82e0bbfa4034e5",
+    "evaluation/review_evidence.py": "5f32b49d6789e939b2802e1892a312b7aa5f3ab293f7838a622992fc88527267",
+    "evaluation/check_freeze.py": "b21b7970682c63299129897c0f439fd5c75d9694aebd4c13671e31d93712df87",
+    "evaluation/EVALUATION.md": "b10e576aaf20627f42b88a911c29d2f475cb2cdb8a6ff1fdd946caf9f7dbb1fb",
+    "tests/test_evaluator.py": "a6d5da322892c4d981b757291b88b119f27547d0410a99e6eb0c374d8c20d476",
+    "evaluation/freeze_manifest.json": "531ae5faf996db42822cb8d8ed1a230f1c5c4ffa7f1c72fce4d64323d233de16",
+    "evaluation/evaluator_manifest.json": "a521b61b1db0bd1a24ec84ee882188e679ebe171dcf57bf27c7155a9801d5098",
+    "evaluation/run_experiment.py": "4348d777f5ecd59fcb748c8b7dae62298bce6b87befbb9622df6478cc46d7370",
+    "evaluation/EXECUTION.md": "52227a62fa7a10afbd53e31aa2b520b78b1d9c4aab8fa0b0ddcb7f18f345d357",
+    "tests/test_run_experiment.py": "cd4686cf10de34ab8672da69b4f3a6c7e5c22129e7d43784e4129b656e9ea023",
+    "data/synthetic/manifest.json": "575a1cd33b531483a4ca3a48e9e87cea0699c1adf2c1391d992e3b42bc216a4a",
+    "data/synthetic/funds.sqlite": "d66c914ed8debb35ec2393bcc2f8b7af4773d637627440795e850fc6655d66c6"
+  },
+  "reviewed_changes": [
+    {
+      "path": "evaluation/baseline.py",
+      "expected": "d29f9793ea6ee3a12b6d3d21989f35758ba25bd14688c4a862676075c48fec03",
+      "actual": "302a9924282409af63f853e5d965359896e5ca6eca0b8203271b2ed3d73e34fc"
+    }
+  ],
+  "line_endings_only": [],
+  "change_reason": "Ajuste de instrucciones de completitud previo al experimento",
+  "reserves_acknowledged": true,
+  "runtime": {
+    "python": "3.14.6",
+    "sqlite": "3.50.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "openai": "3.60.0",
+      "smolagents": "1.26.0",
+      "pydantic": "2.14.4",
+      "python-dotenv": "1.2.4",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1"
+    }
+  },
+  "git_commit": "6951dd6c571112deda61ebd98cb6da57ca8a1cc6",
+  "git_dirty": true,
+  "ledger_start": {
+    "last_id": 62,
+    "ledger_hash": "5ea0c465f3bd65cfa5ef5645f54cd1e9b2a35e31e39f991e99d44b7041161d62",
+    "total_nano": 1088369925,
+    "reserved_nano": 1052700000
+  },
+  "tests_exit_code": 0
+}

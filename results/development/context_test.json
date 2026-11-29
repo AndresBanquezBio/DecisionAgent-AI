@@ -1,0 +1,829 @@
+{
+    "question": "¿Qué aspecto merece atención prioritaria durante el segundo semestre de 2026? Sustenta tu respuesta con cifras y sugiere una acción.",
+    "period": {
+        "start": "2026-07-01",
+        "end": "2027-01-01"
+    },
+    "results": [
+        {
+            "stakeholder": "direction",
+            "profile_version": "v1",
+            "period_hint": {
+                "start": "2026-07-01",
+                "end": "2027-01-01"
+            },
+            "run_id": "37a40b4c7bed418d8a0d3bec37b98ed1",
+            "status": "unverified",
+            "answer": "**Atención prioritaria: la concentración de desembolsos en ORG_A.** En el segundo semestre de 2026 recibió COP 860.080.000 de un total de COP 1.463.520.000 desembolsados entre las cuatro organizaciones (aprox. 58,8%). La siguiente fue ORG_C, con COP 226.261.000. Evidencia: `ev_f2ed6b2b6bf54cf7`; filas `disbursed_amount|organization=ORG_A` y `disbursed_amount|organization=ORG_C` (también se reportaron ORG_B y ORG_D en la misma consulta). **Interpretación:** hay una concentración marcada del pago en una organización; por sí sola no demuestra inequidad ni favoritismo. **Acción sugerida:** revisar con criterio humano la distribución y los criterios de asignación, contrastándolos con necesidades y objetivos que no están en estos datos. **Limitación:** cifras sintéticas; los montos solicitados, aprobados y desembolsados son conceptos distintos.",
+            "model": "gpt-6-luna",
+            "smolagents_version": "1.26.0",
+            "error_type": null,
+            "verified": false,
+            "tool_trace": [
+                {
+                    "tool": "get_catalog",
+                    "arguments": {
+                        "topic": "all"
+                    },
+                    "status": "ok",
+                    "evidence_id": null
+                },
+                {
+                    "tool": "query_metrics",
+                    "arguments": {
+                        "metrics": [
+                            "disbursed_amount",
+                            "approved_amount",
+                            "requested_amount"
+                        ],
+                        "period": {
+                            "start": "2026-07-01",
+                            "end": "2027-01-01"
+                        },
+                        "group_by": [
+                            "organization"
+                        ],
+                        "filters": {},
+                        "limit": 20
+                    },
+                    "status": "ok",
+                    "evidence_id": "ev_f2ed6b2b6bf54cf7"
+                },
+                {
+                    "tool": "final_answer"
+                }
+            ],
+            "evidence": {
+                "ev_f2ed6b2b6bf54cf7": {
+                    "result": {
+                        "status": "ok",
+                        "evidence_id": "ev_f2ed6b2b6bf54cf7",
+                        "run_id": "37a40b4c7bed418d8a0d3bec37b98ed1",
+                        "dataset_version": "synthetic-v1-seed42-n500",
+                        "formula_version": "v1",
+                        "metrics": [
+                            "disbursed_amount",
+                            "approved_amount",
+                            "requested_amount"
+                        ],
+                        "period": {
+                            "start": "2026-07-01",
+                            "end": "2027-01-01"
+                        },
+                        "group_by": [
+                            "organization"
+                        ],
+                        "filters": {},
+                        "rows": [
+                            {
+                                "row_key": "disbursed_amount|organization=ORG_A",
+                                "metric": "disbursed_amount",
+                                "organization": "ORG_A",
+                                "value": 860080000,
+                                "unit": "COP",
+                                "sample_size": 106,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "approved_amount|organization=ORG_A",
+                                "metric": "approved_amount",
+                                "organization": "ORG_A",
+                                "value": 906358000,
+                                "unit": "COP",
+                                "sample_size": 101,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "requested_amount|organization=ORG_A",
+                                "metric": "requested_amount",
+                                "organization": "ORG_A",
+                                "value": 1029533000,
+                                "unit": "COP",
+                                "sample_size": 115,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "disbursed_amount|organization=ORG_B",
+                                "metric": "disbursed_amount",
+                                "organization": "ORG_B",
+                                "value": 206911000,
+                                "unit": "COP",
+                                "sample_size": 39,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "approved_amount|organization=ORG_B",
+                                "metric": "approved_amount",
+                                "organization": "ORG_B",
+                                "value": 278953000,
+                                "unit": "COP",
+                                "sample_size": 44,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "requested_amount|organization=ORG_B",
+                                "metric": "requested_amount",
+                                "organization": "ORG_B",
+                                "value": 438852000,
+                                "unit": "COP",
+                                "sample_size": 71,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "disbursed_amount|organization=ORG_C",
+                                "metric": "disbursed_amount",
+                                "organization": "ORG_C",
+                                "value": 226261000,
+                                "unit": "COP",
+                                "sample_size": 53,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "approved_amount|organization=ORG_C",
+                                "metric": "approved_amount",
+                                "organization": "ORG_C",
+                                "value": 240229000,
+                                "unit": "COP",
+                                "sample_size": 53,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "requested_amount|organization=ORG_C",
+                                "metric": "requested_amount",
+                                "organization": "ORG_C",
+                                "value": 289521000,
+                                "unit": "COP",
+                                "sample_size": 59,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "disbursed_amount|organization=ORG_D",
+                                "metric": "disbursed_amount",
+                                "organization": "ORG_D",
+                                "value": 170268000,
+                                "unit": "COP",
+                                "sample_size": 43,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "approved_amount|organization=ORG_D",
+                                "metric": "approved_amount",
+                                "organization": "ORG_D",
+                                "value": 173814000,
+                                "unit": "COP",
+                                "sample_size": 40,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "requested_amount|organization=ORG_D",
+                                "metric": "requested_amount",
+                                "organization": "ORG_D",
+                                "value": 188662000,
+                                "unit": "COP",
+                                "sample_size": 44,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            }
+                        ],
+                        "total_rows": 12,
+                        "truncated": false,
+                        "warnings": [
+                            "Synthetic data; not calibrated to client."
+                        ]
+                    },
+                    "scope": "AccessScope(organizations=None, sources=None)"
+                }
+            },
+            "usage": {
+                "model_calls": 3,
+                "input_tokens": 13481,
+                "output_tokens": 316,
+                "estimated_cost_usd": 0.001843125,
+                "uncertain_reserve_usd": 0.0,
+                "ledger_total_usd": 0.5484903,
+                "stop_reason": null
+            },
+            "latency_seconds": 11.774
+        },
+        {
+            "stakeholder": "treasury",
+            "profile_version": "v1",
+            "period_hint": {
+                "start": "2026-07-01",
+                "end": "2027-01-01"
+            },
+            "run_id": "79d5a5d2753d44eeaca56bdb4edda7fa",
+            "status": "unverified",
+            "answer": "**Atención prioritaria: la fuente F02**, que presenta insuficiencia de cobertura al corte del segundo semestre de 2026. Su cobertura es **0,685** (menor que 1), con caja de **COP 49.943.000** frente a compromisos pendientes de **COP 72.916.000**. En contraste, F01 registra cobertura de 4,606 y F03 de 2,811. **Acción sugerida:** revisar para F02 el calendario de compromisos y las entradas confirmadas antes de asumir obligaciones adicionales; esto es una revisión, no una previsión ni una conclusión sobre impagos. Evidencia: `ev_360b0e713b0244e9`; filas `commitment_coverage|source=F02`, `cash_balance|source=F02`, `pending_disbursement|source=F02` (comparación: `commitment_coverage|source=F01` y `commitment_coverage|source=F03`). Limitación: son datos sintéticos y la cobertura es un corte histórico, no un pronóstico de liquidez.",
+            "model": "gpt-6-luna",
+            "smolagents_version": "1.26.0",
+            "error_type": null,
+            "verified": false,
+            "tool_trace": [
+                {
+                    "tool": "query_metrics",
+                    "arguments": {
+                        "metrics": [
+                            "commitment_coverage",
+                            "cash_balance",
+                            "pending_disbursement"
+                        ],
+                        "period": {
+                            "start": "2026-07-01",
+                            "end": "2027-01-01"
+                        },
+                        "group_by": [
+                            "source"
+                        ],
+                        "filters": {},
+                        "limit": 20
+                    },
+                    "status": "ok",
+                    "evidence_id": "ev_360b0e713b0244e9"
+                },
+                {
+                    "tool": "final_answer"
+                }
+            ],
+            "evidence": {
+                "ev_360b0e713b0244e9": {
+                    "result": {
+                        "status": "ok",
+                        "evidence_id": "ev_360b0e713b0244e9",
+                        "run_id": "79d5a5d2753d44eeaca56bdb4edda7fa",
+                        "dataset_version": "synthetic-v1-seed42-n500",
+                        "formula_version": "v1",
+                        "metrics": [
+                            "commitment_coverage",
+                            "cash_balance",
+                            "pending_disbursement"
+                        ],
+                        "period": {
+                            "start": "2026-07-01",
+                            "end": "2027-01-01"
+                        },
+                        "group_by": [
+                            "source"
+                        ],
+                        "filters": {},
+                        "rows": [
+                            {
+                                "row_key": "commitment_coverage|source=F01",
+                                "metric": "commitment_coverage",
+                                "source": "F01",
+                                "value": 4.6061714871699255,
+                                "unit": "ratio",
+                                "sample_size": 165,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "cash_balance|source=F01",
+                                "metric": "cash_balance",
+                                "source": "F01",
+                                "value": 592911000,
+                                "unit": "COP",
+                                "sample_size": 1,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "pending_disbursement|source=F01",
+                                "metric": "pending_disbursement",
+                                "source": "F01",
+                                "value": 128721000,
+                                "unit": "COP",
+                                "sample_size": 165,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "commitment_coverage|source=F02",
+                                "metric": "commitment_coverage",
+                                "source": "F02",
+                                "value": 0.6849388337264798,
+                                "unit": "ratio",
+                                "sample_size": 132,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "cash_balance|source=F02",
+                                "metric": "cash_balance",
+                                "source": "F02",
+                                "value": 49943000,
+                                "unit": "COP",
+                                "sample_size": 1,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "pending_disbursement|source=F02",
+                                "metric": "pending_disbursement",
+                                "source": "F02",
+                                "value": 72916000,
+                                "unit": "COP",
+                                "sample_size": 132,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "commitment_coverage|source=F03",
+                                "metric": "commitment_coverage",
+                                "source": "F03",
+                                "value": 2.811025353220935,
+                                "unit": "ratio",
+                                "sample_size": 120,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "cash_balance|source=F03",
+                                "metric": "cash_balance",
+                                "source": "F03",
+                                "value": 242926000,
+                                "unit": "COP",
+                                "sample_size": 1,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            {
+                                "row_key": "pending_disbursement|source=F03",
+                                "metric": "pending_disbursement",
+                                "source": "F03",
+                                "value": 86419000,
+                                "unit": "COP",
+                                "sample_size": 120,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            }
+                        ],
+                        "total_rows": 9,
+                        "truncated": false,
+                        "warnings": [
+                            "Synthetic data; not calibrated to client.",
+                            "Snapshots accumulate before each exclusive end; do not sum monthly balances.",
+                            "Coverage = cash / pending commitments at same cutoff; can exceed 1. Null if pending is zero; not a liquidity forecast."
+                        ]
+                    },
+                    "scope": "AccessScope(organizations=None, sources=None)"
+                }
+            },
+            "usage": {
+                "model_calls": 2,
+                "input_tokens": 8242,
+                "output_tokens": 313,
+                "estimated_cost_usd": 0.00118675,
+                "uncertain_reserve_usd": 0.0,
+                "ledger_total_usd": 0.54967705,
+                "stop_reason": null
+            },
+            "latency_seconds": 4.466
+        },
+        {
+            "stakeholder": "administration",
+            "profile_version": "v1",
+            "period_hint": {
+                "start": "2026-07-01",
+                "end": "2027-01-01"
+            },
+            "run_id": "57b4b87111034f62a921743f80264676",
+            "status": "unverified",
+            "answer": "**Atención prioritaria: los tiempos de aprobación**, que aumentaron en el segundo semestre. La media pasó de **3,58 días** en enero–junio (n=179) a **5,58 días** en julio–diciembre (n=238): **+2,00 días** (55,7%). En el semestre, la media mensual subió de 4,62 días en julio a 6,53 en diciembre; diciembre tuvo 55 aprobaciones observadas. Evidencia: `ev_6c7d40875157437a`, filas `comparison:baseline`, `comparison:current`, `change:absolute`, `change:relative` y `approval_time_days|month=2026-07` a `approval_time_days|month=2026-12`.\n\n**Acción sugerida:** revisar con el equipo las etapas del proceso y los casos de mayor duración, y monitorear mensualmente los tiempos para identificar dónde conviene investigar. Los datos agregados no explican causas ni permiten atribuir responsabilidades; son sintéticos y la comparación es descriptiva, no una prueba de significancia.",
+            "model": "gpt-6-luna",
+            "smolagents_version": "1.26.0",
+            "error_type": null,
+            "verified": false,
+            "tool_trace": [
+                {
+                    "tool": "get_catalog",
+                    "arguments": {
+                        "topic": "operations"
+                    },
+                    "status": "ok",
+                    "evidence_id": null
+                },
+                {
+                    "tool": "analyze_trends",
+                    "arguments": {
+                        "metric": "approval_time_days",
+                        "period": {
+                            "start": "2026-07-01",
+                            "end": "2027-01-01"
+                        },
+                        "granularity": "month",
+                        "filters": {},
+                        "comparison_period": {
+                            "start": "2026-01-01",
+                            "end": "2026-07-01"
+                        }
+                    },
+                    "status": "ok",
+                    "evidence_id": "ev_6c7d40875157437a"
+                },
+                {
+                    "tool": "final_answer"
+                }
+            ],
+            "evidence": {
+                "ev_446ca91281aa4a7b": {
+                    "result": {
+                        "status": "ok",
+                        "evidence_id": "ev_446ca91281aa4a7b",
+                        "run_id": "57b4b87111034f62a921743f80264676",
+                        "dataset_version": "synthetic-v1-seed42-n500",
+                        "formula_version": "v1",
+                        "metrics": [
+                            "approval_time_days"
+                        ],
+                        "period": {
+                            "start": "2026-07-01",
+                            "end": "2027-01-01"
+                        },
+                        "group_by": [
+                            "month"
+                        ],
+                        "filters": {},
+                        "rows": [
+                            {
+                                "row_key": "approval_time_days|month=2026-07",
+                                "metric": "approval_time_days",
+                                "month": "2026-07",
+                                "value": 4.615,
+                                "unit": "days",
+                                "sample_size": 25,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2026-08-01"
+                                }
+                            },
+                            {
+                                "row_key": "approval_time_days|month=2026-08",
+                                "metric": "approval_time_days",
+                                "month": "2026-08",
+                                "value": 5.239864864864865,
+                                "unit": "days",
+                                "sample_size": 37,
+                                "period": {
+                                    "start": "2026-08-01",
+                                    "end": "2026-09-01"
+                                }
+                            },
+                            {
+                                "row_key": "approval_time_days|month=2026-09",
+                                "metric": "approval_time_days",
+                                "month": "2026-09",
+                                "value": 4.334280303030304,
+                                "unit": "days",
+                                "sample_size": 44,
+                                "period": {
+                                    "start": "2026-09-01",
+                                    "end": "2026-10-01"
+                                }
+                            },
+                            {
+                                "row_key": "approval_time_days|month=2026-10",
+                                "metric": "approval_time_days",
+                                "month": "2026-10",
+                                "value": 6.100694444444445,
+                                "unit": "days",
+                                "sample_size": 36,
+                                "period": {
+                                    "start": "2026-10-01",
+                                    "end": "2026-11-01"
+                                }
+                            },
+                            {
+                                "row_key": "approval_time_days|month=2026-11",
+                                "metric": "approval_time_days",
+                                "month": "2026-11",
+                                "value": 6.0650406504065035,
+                                "unit": "days",
+                                "sample_size": 41,
+                                "period": {
+                                    "start": "2026-11-01",
+                                    "end": "2026-12-01"
+                                }
+                            },
+                            {
+                                "row_key": "approval_time_days|month=2026-12",
+                                "metric": "approval_time_days",
+                                "month": "2026-12",
+                                "value": 6.534090909090909,
+                                "unit": "days",
+                                "sample_size": 55,
+                                "period": {
+                                    "start": "2026-12-01",
+                                    "end": "2027-01-01"
+                                }
+                            }
+                        ],
+                        "total_rows": 6,
+                        "truncated": false,
+                        "warnings": [
+                            "Synthetic data; not calibrated to client."
+                        ]
+                    },
+                    "scope": "AccessScope(organizations=None, sources=None)"
+                },
+                "ev_886f97ed9a414d30": {
+                    "result": {
+                        "status": "ok",
+                        "evidence_id": "ev_886f97ed9a414d30",
+                        "run_id": "57b4b87111034f62a921743f80264676",
+                        "dataset_version": "synthetic-v1-seed42-n500",
+                        "formula_version": "v1",
+                        "metrics": [
+                            "approval_time_days"
+                        ],
+                        "period": {
+                            "start": "2026-01-01",
+                            "end": "2026-07-01"
+                        },
+                        "group_by": [],
+                        "filters": {},
+                        "rows": [
+                            {
+                                "row_key": "approval_time_days",
+                                "metric": "approval_time_days",
+                                "value": 3.581703910614525,
+                                "unit": "days",
+                                "sample_size": 179,
+                                "period": {
+                                    "start": "2026-01-01",
+                                    "end": "2026-07-01"
+                                }
+                            }
+                        ],
+                        "total_rows": 1,
+                        "truncated": false,
+                        "warnings": [
+                            "Synthetic data; not calibrated to client."
+                        ]
+                    },
+                    "scope": "AccessScope(organizations=None, sources=None)"
+                },
+                "ev_cccd4cde6fa94689": {
+                    "result": {
+                        "status": "ok",
+                        "evidence_id": "ev_cccd4cde6fa94689",
+                        "run_id": "57b4b87111034f62a921743f80264676",
+                        "dataset_version": "synthetic-v1-seed42-n500",
+                        "formula_version": "v1",
+                        "metrics": [
+                            "approval_time_days"
+                        ],
+                        "period": {
+                            "start": "2026-07-01",
+                            "end": "2027-01-01"
+                        },
+                        "group_by": [],
+                        "filters": {},
+                        "rows": [
+                            {
+                                "row_key": "approval_time_days",
+                                "metric": "approval_time_days",
+                                "value": 5.578256302521009,
+                                "unit": "days",
+                                "sample_size": 238,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            }
+                        ],
+                        "total_rows": 1,
+                        "truncated": false,
+                        "warnings": [
+                            "Synthetic data; not calibrated to client."
+                        ]
+                    },
+                    "scope": "AccessScope(organizations=None, sources=None)"
+                },
+                "ev_6c7d40875157437a": {
+                    "result": {
+                        "status": "ok",
+                        "tool": "analyze_trends",
+                        "evidence_id": "ev_6c7d40875157437a",
+                        "run_id": "57b4b87111034f62a921743f80264676",
+                        "dataset_version": "synthetic-v1-seed42-n500",
+                        "formula_version": "v1",
+                        "metrics": [
+                            "approval_time_days"
+                        ],
+                        "period": {
+                            "start": "2026-07-01",
+                            "end": "2027-01-01"
+                        },
+                        "filters": {},
+                        "parent_evidence_ids": [
+                            "ev_446ca91281aa4a7b",
+                            "ev_886f97ed9a414d30",
+                            "ev_cccd4cde6fa94689"
+                        ],
+                        "rows": [
+                            {
+                                "row_key": "approval_time_days|month=2026-07",
+                                "metric": "approval_time_days",
+                                "month": "2026-07",
+                                "value": 4.615,
+                                "unit": "days",
+                                "sample_size": 25,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2026-08-01"
+                                },
+                                "bucket": "2026-07"
+                            },
+                            {
+                                "row_key": "approval_time_days|month=2026-08",
+                                "metric": "approval_time_days",
+                                "month": "2026-08",
+                                "value": 5.239864864864865,
+                                "unit": "days",
+                                "sample_size": 37,
+                                "period": {
+                                    "start": "2026-08-01",
+                                    "end": "2026-09-01"
+                                },
+                                "bucket": "2026-08"
+                            },
+                            {
+                                "row_key": "approval_time_days|month=2026-09",
+                                "metric": "approval_time_days",
+                                "month": "2026-09",
+                                "value": 4.334280303030304,
+                                "unit": "days",
+                                "sample_size": 44,
+                                "period": {
+                                    "start": "2026-09-01",
+                                    "end": "2026-10-01"
+                                },
+                                "bucket": "2026-09"
+                            },
+                            {
+                                "row_key": "approval_time_days|month=2026-10",
+                                "metric": "approval_time_days",
+                                "month": "2026-10",
+                                "value": 6.100694444444445,
+                                "unit": "days",
+                                "sample_size": 36,
+                                "period": {
+                                    "start": "2026-10-01",
+                                    "end": "2026-11-01"
+                                },
+                                "bucket": "2026-10"
+                            },
+                            {
+                                "row_key": "approval_time_days|month=2026-11",
+                                "metric": "approval_time_days",
+                                "month": "2026-11",
+                                "value": 6.0650406504065035,
+                                "unit": "days",
+                                "sample_size": 41,
+                                "period": {
+                                    "start": "2026-11-01",
+                                    "end": "2026-12-01"
+                                },
+                                "bucket": "2026-11"
+                            },
+                            {
+                                "row_key": "approval_time_days|month=2026-12",
+                                "metric": "approval_time_days",
+                                "month": "2026-12",
+                                "value": 6.534090909090909,
+                                "unit": "days",
+                                "sample_size": 55,
+                                "period": {
+                                    "start": "2026-12-01",
+                                    "end": "2027-01-01"
+                                },
+                                "bucket": "2026-12"
+                            }
+                        ],
+                        "total_rows": 6,
+                        "truncated": false,
+                        "granularity": "month",
+                        "comparison_mode": "explicit_periods",
+                        "comparison_period": {
+                            "start": "2026-01-01",
+                            "end": "2026-07-01"
+                        },
+                        "comparison": {
+                            "baseline": {
+                                "row_key": "comparison:baseline",
+                                "metric": "approval_time_days",
+                                "value": 3.581703910614525,
+                                "unit": "days",
+                                "sample_size": 179,
+                                "period": {
+                                    "start": "2026-01-01",
+                                    "end": "2026-07-01"
+                                }
+                            },
+                            "current": {
+                                "row_key": "comparison:current",
+                                "metric": "approval_time_days",
+                                "value": 5.578256302521009,
+                                "unit": "days",
+                                "sample_size": 238,
+                                "period": {
+                                    "start": "2026-07-01",
+                                    "end": "2027-01-01"
+                                }
+                            },
+                            "absolute_change": 1.9965523919064836,
+                            "relative_change": 0.5574308881283065,
+                            "direction": "increase"
+                        },
+                        "derived_rows": [
+                            {
+                                "row_key": "change:absolute",
+                                "metric": "approval_time_days__absolute_change",
+                                "value": 1.9965523919064836,
+                                "unit": "days"
+                            },
+                            {
+                                "row_key": "change:relative",
+                                "metric": "approval_time_days__relative_change",
+                                "value": 0.5574308881283065,
+                                "unit": "ratio"
+                            }
+                        ],
+                        "sample_size": 6,
+                        "warnings": [
+                            "Synthetic data; not calibrated to client.",
+                            "Check sample sizes; averages and rates are recomputed from underlying events, not averaged across buckets.",
+                            "Comparison intervals have different durations; flow totals are not normalized.",
+                            "Endpoint change is descriptive, not a significance test, regression or causal explanation."
+                        ]
+                    },
+                    "scope": "AccessScope(organizations=None, sources=None)"
+                }
+            },
+            "usage": {
+                "model_calls": 3,
+                "input_tokens": 12812,
+                "output_tokens": 338,
+                "estimated_cost_usd": 0.0017705,
+                "uncertain_reserve_usd": 0.0,
+                "ledger_total_usd": 0.55144755,
+                "stop_reason": null
+            },
+            "latency_seconds": 5.909
+        }
+    ]
+}

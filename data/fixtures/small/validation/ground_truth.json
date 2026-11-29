@@ -1,0 +1,41 @@
+{
+  "semesters": [
+    {
+      "start": "2026-01-01",
+      "end": "2026-07-01",
+      "approval_time_days": 3.5,
+      "approved_count": 4,
+      "rejection_rate": 0.0,
+      "decisions": 4,
+      "org_b_rejection_rate": 0.0,
+      "org_b_decisions": 1,
+      "source_b_inflows_cop": 12792000
+    },
+    {
+      "start": "2026-07-01",
+      "end": "2027-01-01",
+      "approval_time_days": 8.552083333372138,
+      "approved_count": 4,
+      "rejection_rate": 0.42857142857142855,
+      "decisions": 7,
+      "org_b_rejection_rate": 0.0,
+      "org_b_decisions": 2,
+      "source_b_inflows_cop": 5477000
+    }
+  ],
+  "disbursed_by_org_cop": {
+    "ORG_A": 39046000,
+    "ORG_B": 13514000,
+    "ORG_C": 4152000
+  },
+  "disbursement_share": {
+    "ORG_A": 0.6884962618140782,
+    "ORG_B": 0.23829171956552406,
+    "ORG_C": 0.0732120186203978
+  },
+  "status_counts": {
+    "approved": 8,
+    "pending": 1,
+    "rejected": 3
+  }
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "case_id": "EXP-01",
+    "rows": 181,
+    "payload_bytes": 12679,
+    "prompt_bytes": 20603,
+    "payload_sha256": "3edd1500c413386322db72d4aa68be9f1c6e6a8fd10d3447aa21bba2f8ae9fd8"
+  },
+  {
+    "case_id": "EXP-02",
+    "rows": 380,
+    "payload_bytes": 27642,
+    "prompt_bytes": 37799,
+    "payload_sha256": "69c6b26d9a36a3353b28fe121508309172b8aadc27cc8c7b29dba59fdfdcd7ef"
+  },
+  {
+    "case_id": "EXP-03",
+    "rows": 152,
+    "payload_bytes": 9417,
+    "prompt_bytes": 17180,
+    "payload_sha256": "3496eee51ed4e8ad27e95ba9de6a0c84ae81da60c396cfd2f70d397c7be1a176"
+  },
+  {
+    "case_id": "EXP-04",
+    "rows": 123,
+    "payload_bytes": 8551,
+    "prompt_bytes": 16163,
+    "payload_sha256": "3332aef1735a16915ced506028b10ace77f2302b890f382d6239433e9b187dcc"
+  },
+  {
+    "case_id": "EXP-05",
+    "rows": 127,
+    "payload_bytes": 8856,
+    "prompt_bytes": 16374,
+    "payload_sha256": "1af670dce63b3432253c37de888f4fe5b883db858dadc8e1f25706274687ee7f"
+  },
+  {
+    "case_id": "EXP-06",
+    "rows": 238,
+    "payload_bytes": 19082,
+    "prompt_bytes": 27782,
+    "payload_sha256": "d0135acb1d9d22fe41023021e4111c772cf3707d0efc2995631176d1502d6a4e"
+  },
+  {
+    "case_id": "EXP-07",
+    "rows": 18,
+    "payload_bytes": 1316,
+    "prompt_bytes": 7849,
+    "payload_sha256": "30da5e28d4349a0f75f49de01b9b0d76c64cd13d6d337e33ef74ac98c2ba50e9"
+  },
+  {
+    "case_id": "EXP-08",
+    "rows": 324,
+    "payload_bytes": 25808,
+    "prompt_bytes": 35355,
+    "payload_sha256": "180b0c5f77737a1cbfc85538ea57b47ae6c9786e0aba42b55f12361cf4464ae8"
+  },
+  {
+    "case_id": "EXP-09",
+    "rows": 319,
+    "payload_bytes": 19270,
+    "prompt_bytes": 28770,
+    "payload_sha256": "a30a7599f3d4c3822f16983cc95355d96ac5145e7fb51aa65c888de6bd74f43b"
+  },
+  {
+    "case_id": "EXP-10",
+    "rows": 421,
+    "payload_bytes": 28290,
+    "prompt_bytes": 38844,
+    "payload_sha256": "e04b1defee3240b751e3830532ace0080c6a638d61c031a9cfb7ee6687cd9012"
+  },
+  {
+    "case_id": "EXP-11",
+    "rows": 421,
+    "payload_bytes": 28290,
+    "prompt_bytes": 38844,
+    "payload_sha256": "e04b1defee3240b751e3830532ace0080c6a638d61c031a9cfb7ee6687cd9012"
+  },
+  {
+    "case_id": "EXP-12",
+    "rows": 421,
+    "payload_bytes": 28290,
+    "prompt_bytes": 38844,
+    "payload_sha256": "e04b1defee3240b751e3830532ace0080c6a638d61c031a9cfb7ee6687cd9012"
+  },
+  {
+    "case_id": "EXP-13",
+    "rows": 324,
+    "payload_bytes": 21481,
+    "prompt_bytes": 30975,
+    "payload_sha256": "3514087c36f21e3094cb91fc2759ed0ea133209471987d56cf76a31fece730d7"
+  },
+  {
+    "case_id": "EXP-14",
+    "rows": 324,
+    "payload_bytes": 21481,
+    "prompt_bytes": 31099,
+    "payload_sha256": "3514087c36f21e3094cb91fc2759ed0ea133209471987d56cf76a31fece730d7"
+  },
+  {
+    "case_id": "EXP-15",
+    "rows": 191,
+    "payload_bytes": 13638,
+    "prompt_bytes": 21883,
+    "payload_sha256": "dd7a2b0344210063bdfc0bc94700a65e05dd3d2ffe345dfe4b4f482384c07e96"
+  },
+  {
+    "case_id": "EXP-16",
+    "rows": 191,
+    "payload_bytes": 13638,
+    "prompt_bytes": 21870,
+    "payload_sha256": "dd7a2b0344210063bdfc0bc94700a65e05dd3d2ffe345dfe4b4f482384c07e96"
+  },
+  {
+    "case_id": "EXP-17",
+    "rows": 0,
+    "payload_bytes": 478,
+    "prompt_bytes": 6779,
+    "payload_sha256": "08a5a2158dc85b2128e6f9b45ec290597612aff5bb2e4d2c063e5d4e9d999454"
+  },
+  {
+    "case_id": "EXP-18",
+    "rows": 18,
+    "payload_bytes": 1316,
+    "prompt_bytes": 7835,
+    "payload_sha256": "6ad439be4250e15adad2f0b7ecc30a68a9522b2d9901951b1a93b0125f98245c"
+  },
+  {
+    "case_id": "EXP-19",
+    "rows": 32,
+    "payload_bytes": 2962,
+    "prompt_bytes": 9548,
+    "payload_sha256": "850a19b70dd64dd7e5f43e0d18c5fa32bef50771cd8ac4b06d31b98e693fc9d3"
+  },
+  {
+    "case_id": "EXP-20",
+    "rows": 52,
+    "payload_bytes": 3892,
+    "prompt_bytes": 10820,
+    "payload_sha256": "01a4e3b43ddee48d4e920125bc24a9943f8465ba83fbc0383036d766b07e092b"
+  }
+]

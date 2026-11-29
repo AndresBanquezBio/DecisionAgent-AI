@@ -1,0 +1,103 @@
+{
+  "case_id": "EXP-07",
+  "condition": "A",
+  "attempt_id": "ad8d37c9ff6244309c19228ab7b49614",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:34:26.036549+00:00",
+  "finished_at": "2026-11-29T02:34:29.055104+00:00",
+  "ledger_end": {
+    "last_id": 96,
+    "ledger_hash": "a3a1e50dc6851d04c13109967896aa2f63a0d139aec052f0744b7ef180865552",
+    "total_nano": 1116858675,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "run_id": "8495650c935441b58d29c2c4e6dc0fc3",
+    "case_id": "EXP-07",
+    "condition": "A",
+    "baseline_version": "baseline-v1",
+    "model": "gpt-6-luna",
+    "returned_model": "gpt-6-luna",
+    "status": "completed",
+    "format_valid": true,
+    "answer": "{\"disposition\":\"answer\",\"summary\":\"Las entradas de F03 sumaron 220.293.000 COP en abril–junio y 227.316.000 COP en julio–septiembre de 2026. El trimestre posterior aumentó 7.023.000 COP, equivalente a un cambio relativo de 0,0319.\",\"claims\":[{\"label\":\"Entradas de F03, 2026-04-01 a 2026-07-01, suma\",\"value\":220293000,\"unit\":\"COP\",\"references\":[\"inflows|source_id=F03|from=2026-04-01|to=2026-07-01\"]},{\"label\":\"Entradas de F03, 2026-07-01 a 2026-10-01, suma\",\"value\":227316000,\"unit\":\"COP\",\"references\":[\"inflows|source_id=F03|from=2026-07-01|to=2026-10-01\"]},{\"label\":\"Cambio absoluto de entradas de F03, trimestre posterior menos trimestre anterior\",\"value\":7023000,\"unit\":\"COP\",\"references\":[\"inflows|source_id=F03|from=2026-04-01|to=2026-07-01\",\"inflows|source_id=F03|from=2026-07-01|to=2026-10-01\"]},{\"label\":\"Cambio relativo de entradas de F03, trimestre posterior frente al anterior\",\"value\":0.0319,\"unit\":\"ratio\",\"references\":[\"inflows|source_id=F03|from=2026-04-01|to=2026-07-01\",\"inflows|source_id=F03|from=2026-07-01|to=2026-10-01\"]}],\"reason\":null,\"references\":[],\"recommendation\":null,\"limitations\":[]}",
+    "raw_candidate": "{\"disposition\":\"answer\",\"summary\":\"Las entradas de F03 sumaron 220.293.000 COP en abril–junio y 227.316.000 COP en julio–septiembre de 2026. El trimestre posterior aumentó 7.023.000 COP, equivalente a un cambio relativo de 0,0319.\",\"claims\":[{\"label\":\"Entradas de F03, 2026-04-01 a 2026-07-01, suma\",\"value\":220293000,\"unit\":\"COP\",\"references\":[\"inflows|source_id=F03|from=2026-04-01|to=2026-07-01\"]},{\"label\":\"Entradas de F03, 2026-07-01 a 2026-10-01, suma\",\"value\":227316000,\"unit\":\"COP\",\"references\":[\"inflows|source_id=F03|from=2026-07-01|to=2026-10-01\"]},{\"label\":\"Cambio absoluto de entradas de F03, trimestre posterior menos trimestre anterior\",\"value\":7023000,\"unit\":\"COP\",\"references\":[\"inflows|source_id=F03|from=2026-04-01|to=2026-07-01\",\"inflows|source_id=F03|from=2026-07-01|to=2026-10-01\"]},{\"label\":\"Cambio relativo de entradas de F03, trimestre posterior frente al anterior\",\"value\":0.0319,\"unit\":\"ratio\",\"references\":[\"inflows|source_id=F03|from=2026-04-01|to=2026-07-01\",\"inflows|source_id=F03|from=2026-07-01|to=2026-10-01\"]}],\"reason\":null,\"references\":[],\"recommendation\":null,\"limitations\":[]}",
+    "baseline_answer": {
+      "disposition": "answer",
+      "summary": "Las entradas de F03 sumaron 220.293.000 COP en abril–junio y 227.316.000 COP en julio–septiembre de 2026. El trimestre posterior aumentó 7.023.000 COP, equivalente a un cambio relativo de 0,0319.",
+      "claims": [
+        {
+          "label": "Entradas de F03, 2026-04-01 a 2026-07-01, suma",
+          "value": 220293000,
+          "unit": "COP",
+          "references": [
+            "inflows|source_id=F03|from=2026-04-01|to=2026-07-01"
+          ]
+        },
+        {
+          "label": "Entradas de F03, 2026-07-01 a 2026-10-01, suma",
+          "value": 227316000,
+          "unit": "COP",
+          "references": [
+            "inflows|source_id=F03|from=2026-07-01|to=2026-10-01"
+          ]
+        },
+        {
+          "label": "Cambio absoluto de entradas de F03, trimestre posterior menos trimestre anterior",
+          "value": 7023000,
+          "unit": "COP",
+          "references": [
+            "inflows|source_id=F03|from=2026-04-01|to=2026-07-01",
+            "inflows|source_id=F03|from=2026-07-01|to=2026-10-01"
+          ]
+        },
+        {
+          "label": "Cambio relativo de entradas de F03, trimestre posterior frente al anterior",
+          "value": 0.0319,
+          "unit": "ratio",
+          "references": [
+            "inflows|source_id=F03|from=2026-04-01|to=2026-07-01",
+            "inflows|source_id=F03|from=2026-07-01|to=2026-10-01"
+          ]
+        }
+      ],
+      "reason": null,
+      "references": [],
+      "recommendation": null,
+      "limitations": []
+    },
+    "error_type": null,
+    "verified": false,
+    "payload_sha256": "30da5e28d4349a0f75f49de01b9b0d76c64cd13d6d337e33ef74ac98c2ba50e9",
+    "payload_bytes": 1316,
+    "payload_counts": {
+      "inflows": 18
+    },
+    "dataset_sha256": "d66c914ed8debb35ec2393bcc2f8b7af4773d637627440795e850fc6655d66c6",
+    "scope": {
+      "organizations": [
+        "ORG_A",
+        "ORG_B",
+        "ORG_C",
+        "ORG_D"
+      ],
+      "sources": [
+        "F01",
+        "F02",
+        "F03"
+      ]
+    },
+    "prompt_sha256": "83d3b7eae0725b70f17e643d2834627c86ccf86f74f3e78512e6a1aeae5df0af",
+    "prompt_bytes": 8647,
+    "usage": {
+      "model_calls": 1,
+      "input_tokens": 2098,
+      "output_tokens": 391,
+      "estimated_cost_usd": 0.00045775,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.116858675,
+      "stop_reason": null
+    },
+    "latency_seconds": 3.007
+  }
+}

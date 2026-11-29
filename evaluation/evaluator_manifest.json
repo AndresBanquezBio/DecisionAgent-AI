@@ -1,0 +1,10 @@
+{
+  "status": "phase8_snapshot_not_final_local_freeze",
+  "sha256": {
+    "evaluation/evaluator.py": "6d2323caaa5ec5d374d4ff7e096004920ca2885a9c093802bf82e0bbfa4034e5",
+    "evaluation/review_evidence.py": "5f32b49d6789e939b2802e1892a312b7aa5f3ab293f7838a622992fc88527267",
+    "evaluation/check_freeze.py": "b21b7970682c63299129897c0f439fd5c75d9694aebd4c13671e31d93712df87",
+    "evaluation/EVALUATION.md": "b10e576aaf20627f42b88a911c29d2f475cb2cdb8a6ff1fdd946caf9f7dbb1fb",
+    "tests/test_evaluator.py": "a6d5da322892c4d981b757291b88b119f27547d0410a99e6eb0c374d8c20d476"
+  }
+}

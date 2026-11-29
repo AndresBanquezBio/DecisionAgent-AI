@@ -1,0 +1,91 @@
+{
+  "case_id": "EXP-02",
+  "condition": "A",
+  "attempt_id": "c8fef4afc98943fea55b9f74f2baa26d",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:35:06.479435+00:00",
+  "finished_at": "2026-11-29T02:35:09.422128+00:00",
+  "ledger_end": {
+    "last_id": 111,
+    "ledger_hash": "91c296c80f16810efe07d570da32e3ee2612783db9598bb973a8d387c80e84b4",
+    "total_nano": 1131050300,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "run_id": "938acabb5a9c4e1d8fb49c6ecc984609",
+    "case_id": "EXP-02",
+    "condition": "A",
+    "baseline_version": "baseline-v1",
+    "model": "gpt-6-luna",
+    "returned_model": "gpt-6-luna",
+    "status": "completed",
+    "format_valid": true,
+    "answer": "{\"disposition\":\"answer\",\"summary\":\"Al corte exclusivo del 1 de julio de 2026, F03 tenía caja registrada de 105.000.000 COP y pendiente de desembolso de 0 COP. Son métricas distintas: la caja es saldo de apertura más entradas acumuladas menos pagos; el pendiente es aprobaciones acumuladas menos pagos asociados.\",\"claims\":[{\"label\":\"Caja registrada de F03 al corte 2026-07-01\",\"value\":105000000,\"unit\":\"COP\",\"references\":[\"opening|source_id=F03\",\"inflows|source_id=F03|from=2026-01-01|to=2026-07-01\",\"payments|source_id=F03|from=2026-01-01|to=2026-07-01\"]},{\"label\":\"Pendiente de desembolso de F03 al corte 2026-07-01\",\"value\":0,\"unit\":\"COP\",\"references\":[\"approvals|source_id=F03|from=2026-01-01|to=2026-07-01\",\"payments|source_id=F03|from=2026-01-01|to=2026-07-01\"]}],\"reason\":null,\"references\":[],\"recommendation\":null,\"limitations\":[]}",
+    "raw_candidate": "{\"disposition\":\"answer\",\"summary\":\"Al corte exclusivo del 1 de julio de 2026, F03 tenía caja registrada de 105.000.000 COP y pendiente de desembolso de 0 COP. Son métricas distintas: la caja es saldo de apertura más entradas acumuladas menos pagos; el pendiente es aprobaciones acumuladas menos pagos asociados.\",\"claims\":[{\"label\":\"Caja registrada de F03 al corte 2026-07-01\",\"value\":105000000,\"unit\":\"COP\",\"references\":[\"opening|source_id=F03\",\"inflows|source_id=F03|from=2026-01-01|to=2026-07-01\",\"payments|source_id=F03|from=2026-01-01|to=2026-07-01\"]},{\"label\":\"Pendiente de desembolso de F03 al corte 2026-07-01\",\"value\":0,\"unit\":\"COP\",\"references\":[\"approvals|source_id=F03|from=2026-01-01|to=2026-07-01\",\"payments|source_id=F03|from=2026-01-01|to=2026-07-01\"]}],\"reason\":null,\"references\":[],\"recommendation\":null,\"limitations\":[]}",
+    "baseline_answer": {
+      "disposition": "answer",
+      "summary": "Al corte exclusivo del 1 de julio de 2026, F03 tenía caja registrada de 105.000.000 COP y pendiente de desembolso de 0 COP. Son métricas distintas: la caja es saldo de apertura más entradas acumuladas menos pagos; el pendiente es aprobaciones acumuladas menos pagos asociados.",
+      "claims": [
+        {
+          "label": "Caja registrada de F03 al corte 2026-07-01",
+          "value": 105000000,
+          "unit": "COP",
+          "references": [
+            "opening|source_id=F03",
+            "inflows|source_id=F03|from=2026-01-01|to=2026-07-01",
+            "payments|source_id=F03|from=2026-01-01|to=2026-07-01"
+          ]
+        },
+        {
+          "label": "Pendiente de desembolso de F03 al corte 2026-07-01",
+          "value": 0,
+          "unit": "COP",
+          "references": [
+            "approvals|source_id=F03|from=2026-01-01|to=2026-07-01",
+            "payments|source_id=F03|from=2026-01-01|to=2026-07-01"
+          ]
+        }
+      ],
+      "reason": null,
+      "references": [],
+      "recommendation": null,
+      "limitations": []
+    },
+    "error_type": null,
+    "verified": false,
+    "payload_sha256": "69c6b26d9a36a3353b28fe121508309172b8aadc27cc8c7b29dba59fdfdcd7ef",
+    "payload_bytes": 27642,
+    "payload_counts": {
+      "approvals": 179,
+      "payments": 180,
+      "inflows": 18,
+      "opening": 3
+    },
+    "dataset_sha256": "d66c914ed8debb35ec2393bcc2f8b7af4773d637627440795e850fc6655d66c6",
+    "scope": {
+      "organizations": [
+        "ORG_A",
+        "ORG_B",
+        "ORG_C",
+        "ORG_D"
+      ],
+      "sources": [
+        "F01",
+        "F02",
+        "F03"
+      ]
+    },
+    "prompt_sha256": "7d9dd26cff38e66aa32e772d41a003aac49bdc9d91a842de866dfc144b7d9922",
+    "prompt_bytes": 38597,
+    "usage": {
+      "model_calls": 1,
+      "input_tokens": 15296,
+      "output_tokens": 272,
+      "estimated_cost_usd": 0.002048,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.1310503,
+      "stop_reason": null
+    },
+    "latency_seconds": 2.932
+  }
+}

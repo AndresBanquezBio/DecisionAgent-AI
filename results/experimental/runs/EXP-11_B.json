@@ -1,0 +1,797 @@
+{
+  "case_id": "EXP-11",
+  "condition": "B",
+  "attempt_id": "e24150c2a597460482ecf3043fc50187",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:34:57.581994+00:00",
+  "finished_at": "2026-11-29T02:35:02.860877+00:00",
+  "ledger_end": {
+    "last_id": 109,
+    "ledger_hash": "d7f78e503b2189c4d238a0c1fc6373f7c536cfca9e718a419d2f6546c90686f2",
+    "total_nano": 1127039925,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "stakeholder": "administration",
+    "profile_version": "v1",
+    "period_hint": {
+      "start": "2026-01-01",
+      "end": "2027-01-01"
+    },
+    "run_id": "28008648ed56485781a591e2be5b19f1",
+    "status": "claims_verified",
+    "answer": "ORG_D presenta un mes atípico alto en desembolsos mensuales; los límites de Tukey se informan a continuación.\n\nHallazgo: Octubre de 2026 es el único mes atípico, por encima del límite superior.\n- disbursed_amount: 61409000 COP [ev_7584dff947e9488a/disbursed_amount|month=2026-10]\n- disbursed_amount__lower: -23826000.0 COP [ev_7584dff947e9488a/iqr:lower]\n- disbursed_amount__upper: 58896000.0 COP [ev_7584dff947e9488a/iqr:upper]\n- is_anomaly: ev_7584dff947e9488a/disbursed_amount|month=2026-10\nInterpretación: El importe mensual supera el umbral superior calculado con cuartiles inclusivos y factor 1,5. La clasificación señala un valor inusual, no una causa ni fraude.\nAcción sugerida: Revisar el agregado de octubre y su contexto antes de extraer conclusiones operativas. (prioridad low)\nLimitación: El método detecta valores inusuales; no establece causas ni prueba fraude.\nLimitación: Datos sintéticos, no calibrados al cliente.\nLimitación: La detección IQR no establece causas ni prueba fraude.\nLimitación: Datos sintéticos, no calibrados al cliente.",
+    "model": "gpt-6-luna",
+    "smolagents_version": "1.26.0",
+    "error_type": null,
+    "verified": true,
+    "tool_trace": [
+      {
+        "tool": "detect_anomalies",
+        "arguments": {
+          "metric": "disbursed_amount",
+          "period": {
+            "start": "2026-01-01",
+            "end": "2027-01-01"
+          },
+          "group_by": [
+            "month"
+          ],
+          "filters": {
+            "organization": "ORG_D"
+          }
+        },
+        "status": "ok",
+        "evidence_id": "ev_7584dff947e9488a"
+      },
+      {
+        "tool": "final_answer"
+      }
+    ],
+    "evidence": {
+      "ev_33ea3e8871884339": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_33ea3e8871884339",
+          "run_id": "28008648ed56485781a591e2be5b19f1",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "disbursed_amount"
+          ],
+          "period": {
+            "start": "2026-01-01",
+            "end": "2027-01-01"
+          },
+          "group_by": [
+            "month"
+          ],
+          "filters": {
+            "organization": "ORG_D"
+          },
+          "rows": [
+            {
+              "row_key": "disbursed_amount|month=2026-01",
+              "metric": "disbursed_amount",
+              "month": "2026-01",
+              "value": 9951000,
+              "unit": "COP",
+              "sample_size": 3,
+              "period": {
+                "start": "2026-01-01",
+                "end": "2026-02-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-02",
+              "metric": "disbursed_amount",
+              "month": "2026-02",
+              "value": 5938000,
+              "unit": "COP",
+              "sample_size": 2,
+              "period": {
+                "start": "2026-02-01",
+                "end": "2026-03-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-03",
+              "metric": "disbursed_amount",
+              "month": "2026-03",
+              "value": 26249000,
+              "unit": "COP",
+              "sample_size": 9,
+              "period": {
+                "start": "2026-03-01",
+                "end": "2026-04-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-04",
+              "metric": "disbursed_amount",
+              "month": "2026-04",
+              "value": 12425000,
+              "unit": "COP",
+              "sample_size": 4,
+              "period": {
+                "start": "2026-04-01",
+                "end": "2026-05-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-05",
+              "metric": "disbursed_amount",
+              "month": "2026-05",
+              "value": 4222000,
+              "unit": "COP",
+              "sample_size": 3,
+              "period": {
+                "start": "2026-05-01",
+                "end": "2026-06-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-06",
+              "metric": "disbursed_amount",
+              "month": "2026-06",
+              "value": 7522000,
+              "unit": "COP",
+              "sample_size": 4,
+              "period": {
+                "start": "2026-06-01",
+                "end": "2026-07-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-07",
+              "metric": "disbursed_amount",
+              "month": "2026-07",
+              "value": 6213000,
+              "unit": "COP",
+              "sample_size": 4,
+              "period": {
+                "start": "2026-07-01",
+                "end": "2026-08-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-08",
+              "metric": "disbursed_amount",
+              "month": "2026-08",
+              "value": 8962000,
+              "unit": "COP",
+              "sample_size": 3,
+              "period": {
+                "start": "2026-08-01",
+                "end": "2026-09-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-09",
+              "metric": "disbursed_amount",
+              "month": "2026-09",
+              "value": 24342000,
+              "unit": "COP",
+              "sample_size": 9,
+              "period": {
+                "start": "2026-09-01",
+                "end": "2026-10-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-10",
+              "metric": "disbursed_amount",
+              "month": "2026-10",
+              "value": 61409000,
+              "unit": "COP",
+              "sample_size": 7,
+              "period": {
+                "start": "2026-10-01",
+                "end": "2026-11-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-11",
+              "metric": "disbursed_amount",
+              "month": "2026-11",
+              "value": 32754000,
+              "unit": "COP",
+              "sample_size": 8,
+              "period": {
+                "start": "2026-11-01",
+                "end": "2026-12-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-12",
+              "metric": "disbursed_amount",
+              "month": "2026-12",
+              "value": 36588000,
+              "unit": "COP",
+              "sample_size": 12,
+              "period": {
+                "start": "2026-12-01",
+                "end": "2027-01-01"
+              }
+            }
+          ],
+          "total_rows": 12,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      },
+      "ev_7584dff947e9488a": {
+        "result": {
+          "status": "ok",
+          "tool": "detect_anomalies",
+          "evidence_id": "ev_7584dff947e9488a",
+          "run_id": "28008648ed56485781a591e2be5b19f1",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "disbursed_amount"
+          ],
+          "period": {
+            "start": "2026-01-01",
+            "end": "2027-01-01"
+          },
+          "filters": {
+            "organization": "ORG_D"
+          },
+          "parent_evidence_ids": [
+            "ev_33ea3e8871884339"
+          ],
+          "rows": [
+            {
+              "row_key": "disbursed_amount|month=2026-01",
+              "metric": "disbursed_amount",
+              "month": "2026-01",
+              "value": 9951000,
+              "unit": "COP",
+              "sample_size": 3,
+              "period": {
+                "start": "2026-01-01",
+                "end": "2026-02-01"
+              },
+              "is_anomaly": false,
+              "anomaly_direction": null
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-02",
+              "metric": "disbursed_amount",
+              "month": "2026-02",
+              "value": 5938000,
+              "unit": "COP",
+              "sample_size": 2,
+              "period": {
+                "start": "2026-02-01",
+                "end": "2026-03-01"
+              },
+              "is_anomaly": false,
+              "anomaly_direction": null
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-03",
+              "metric": "disbursed_amount",
+              "month": "2026-03",
+              "value": 26249000,
+              "unit": "COP",
+              "sample_size": 9,
+              "period": {
+                "start": "2026-03-01",
+                "end": "2026-04-01"
+              },
+              "is_anomaly": false,
+              "anomaly_direction": null
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-04",
+              "metric": "disbursed_amount",
+              "month": "2026-04",
+              "value": 12425000,
+              "unit": "COP",
+              "sample_size": 4,
+              "period": {
+                "start": "2026-04-01",
+                "end": "2026-05-01"
+              },
+              "is_anomaly": false,
+              "anomaly_direction": null
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-05",
+              "metric": "disbursed_amount",
+              "month": "2026-05",
+              "value": 4222000,
+              "unit": "COP",
+              "sample_size": 3,
+              "period": {
+                "start": "2026-05-01",
+                "end": "2026-06-01"
+              },
+              "is_anomaly": false,
+              "anomaly_direction": null
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-06",
+              "metric": "disbursed_amount",
+              "month": "2026-06",
+              "value": 7522000,
+              "unit": "COP",
+              "sample_size": 4,
+              "period": {
+                "start": "2026-06-01",
+                "end": "2026-07-01"
+              },
+              "is_anomaly": false,
+              "anomaly_direction": null
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-07",
+              "metric": "disbursed_amount",
+              "month": "2026-07",
+              "value": 6213000,
+              "unit": "COP",
+              "sample_size": 4,
+              "period": {
+                "start": "2026-07-01",
+                "end": "2026-08-01"
+              },
+              "is_anomaly": false,
+              "anomaly_direction": null
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-08",
+              "metric": "disbursed_amount",
+              "month": "2026-08",
+              "value": 8962000,
+              "unit": "COP",
+              "sample_size": 3,
+              "period": {
+                "start": "2026-08-01",
+                "end": "2026-09-01"
+              },
+              "is_anomaly": false,
+              "anomaly_direction": null
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-09",
+              "metric": "disbursed_amount",
+              "month": "2026-09",
+              "value": 24342000,
+              "unit": "COP",
+              "sample_size": 9,
+              "period": {
+                "start": "2026-09-01",
+                "end": "2026-10-01"
+              },
+              "is_anomaly": false,
+              "anomaly_direction": null
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-10",
+              "metric": "disbursed_amount",
+              "month": "2026-10",
+              "value": 61409000,
+              "unit": "COP",
+              "sample_size": 7,
+              "period": {
+                "start": "2026-10-01",
+                "end": "2026-11-01"
+              },
+              "is_anomaly": true,
+              "anomaly_direction": "high"
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-11",
+              "metric": "disbursed_amount",
+              "month": "2026-11",
+              "value": 32754000,
+              "unit": "COP",
+              "sample_size": 8,
+              "period": {
+                "start": "2026-11-01",
+                "end": "2026-12-01"
+              },
+              "is_anomaly": false,
+              "anomaly_direction": null
+            },
+            {
+              "row_key": "disbursed_amount|month=2026-12",
+              "metric": "disbursed_amount",
+              "month": "2026-12",
+              "value": 36588000,
+              "unit": "COP",
+              "sample_size": 12,
+              "period": {
+                "start": "2026-12-01",
+                "end": "2027-01-01"
+              },
+              "is_anomaly": false,
+              "anomaly_direction": null
+            }
+          ],
+          "total_rows": 12,
+          "truncated": false,
+          "group_by": [
+            "month"
+          ],
+          "method": "tukey_iqr_inclusive",
+          "min_observations": 8,
+          "sample_size": 12,
+          "thresholds": {
+            "q1": 7194750.0,
+            "q3": 27875250.0,
+            "iqr": 20680500.0,
+            "lower": -23826000.0,
+            "upper": 58896000.0,
+            "multiplier": 1.5
+          },
+          "derived_rows": [
+            {
+              "row_key": "iqr:q1",
+              "metric": "disbursed_amount__q1",
+              "value": 7194750.0,
+              "unit": "COP"
+            },
+            {
+              "row_key": "iqr:q3",
+              "metric": "disbursed_amount__q3",
+              "value": 27875250.0,
+              "unit": "COP"
+            },
+            {
+              "row_key": "iqr:iqr",
+              "metric": "disbursed_amount__iqr",
+              "value": 20680500.0,
+              "unit": "COP"
+            },
+            {
+              "row_key": "iqr:lower",
+              "metric": "disbursed_amount__lower",
+              "value": -23826000.0,
+              "unit": "COP"
+            },
+            {
+              "row_key": "iqr:upper",
+              "metric": "disbursed_amount__upper",
+              "value": 58896000.0,
+              "unit": "COP"
+            }
+          ],
+          "anomaly_count": 1,
+          "anomaly_row_keys": [
+            "disbursed_amount|month=2026-10"
+          ],
+          "reason": null,
+          "warnings": [
+            "Synthetic data; not calibrated to client.",
+            "IQR flags unusual aggregate values, not fraud, cause or proof of operational failure. Seasonality and group size may explain differences."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      }
+    },
+    "usage": {
+      "model_calls": 2,
+      "input_tokens": 10379,
+      "output_tokens": 518,
+      "estimated_cost_usd": 0.001556375,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.127039925,
+      "stop_reason": null
+    },
+    "decision_brief": {
+      "status": "complete",
+      "summary": "ORG_D presenta un mes atípico alto en desembolsos mensuales; los límites de Tukey se informan a continuación.",
+      "insights": [
+        {
+          "finding": "Octubre de 2026 es el único mes atípico, por encima del límite superior.",
+          "claims": [
+            {
+              "kind": "direct",
+              "metric": "disbursed_amount",
+              "value": 61409000,
+              "unit": "COP",
+              "ref": {
+                "evidence_id": "ev_7584dff947e9488a",
+                "row_key": "disbursed_amount|month=2026-10",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-10-01",
+                "end": "2026-11-01"
+              }
+            },
+            {
+              "kind": "direct",
+              "metric": "disbursed_amount__lower",
+              "value": -23826000.0,
+              "unit": "COP",
+              "ref": {
+                "evidence_id": "ev_7584dff947e9488a",
+                "row_key": "iqr:lower",
+                "field": "value"
+              },
+              "period": null
+            },
+            {
+              "kind": "direct",
+              "metric": "disbursed_amount__upper",
+              "value": 58896000.0,
+              "unit": "COP",
+              "ref": {
+                "evidence_id": "ev_7584dff947e9488a",
+                "row_key": "iqr:upper",
+                "field": "value"
+              },
+              "period": null
+            }
+          ],
+          "observations": [
+            {
+              "evidence_id": "ev_7584dff947e9488a",
+              "assertion": "is_anomaly",
+              "row_key": "disbursed_amount|month=2026-10"
+            }
+          ],
+          "interpretation": "El importe mensual supera el umbral superior calculado con cuartiles inclusivos y factor 1,5. La clasificación señala un valor inusual, no una causa ni fraude.",
+          "recommendation": {
+            "action": "Revisar el agregado de octubre y su contexto antes de extraer conclusiones operativas.",
+            "priority": "low"
+          },
+          "limitations": [
+            "El método detecta valores inusuales; no establece causas ni prueba fraude.",
+            "Datos sintéticos, no calibrados al cliente."
+          ]
+        }
+      ],
+      "limitations": [
+        "La detección IQR no establece causas ni prueba fraude.",
+        "Datos sintéticos, no calibrados al cliente."
+      ],
+      "follow_up_questions": [],
+      "run_id": "28008648ed56485781a591e2be5b19f1",
+      "stakeholder": "administration",
+      "schema_version": "v1",
+      "verification_status": "unverified"
+    },
+    "format_valid": true,
+    "schema_errors": [],
+    "verification_status": "claims_verified",
+    "verification_report": {
+      "verifier_version": "v1",
+      "status": "claims_verified",
+      "checks": [
+        {
+          "path": "insights.0.claims.0",
+          "code": "ok",
+          "passed": true,
+          "expected": 61409000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-10-01",
+            "end": "2026-11-01"
+          }
+        },
+        {
+          "path": "insights.0.claims.1",
+          "code": "ok",
+          "passed": true,
+          "expected": -23826000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-01-01",
+            "end": "2027-01-01"
+          }
+        },
+        {
+          "path": "insights.0.claims.2",
+          "code": "ok",
+          "passed": true,
+          "expected": 58896000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-01-01",
+            "end": "2027-01-01"
+          }
+        },
+        {
+          "path": "insights.0.observations.0",
+          "code": "ok",
+          "passed": true,
+          "assertion": "is_anomaly"
+        },
+        {
+          "path": "task_requirements",
+          "code": "ok",
+          "passed": true,
+          "rules_applied": [
+            "iqr_classification"
+          ],
+          "coverage": "limited_lexical_rules"
+        }
+      ],
+      "checks_passed": 5,
+      "checks_failed": 0,
+      "prose_verified": false,
+      "task_success_verified": false,
+      "tolerances": {
+        "COP": 0.0,
+        "count": 0.0,
+        "ratio": 0.0005,
+        "days": 0.005,
+        "percentage_points": 0.05
+      }
+    },
+    "recovery": {
+      "version": "v1",
+      "attempted": false,
+      "outcome": "not_needed",
+      "reason": null,
+      "model_calls": 0,
+      "cost_usd": 0.0
+    },
+    "audit_attempts": [
+      {
+        "status": "unverified",
+        "format_valid": true,
+        "schema_errors": [],
+        "raw_candidate": "{\"status\":\"complete\",\"summary\":\"ORG_D presenta un mes atípico alto en desembolsos mensuales; los límites de Tukey se informan a continuación.\",\"insights\":[{\"finding\":\"Octubre de 2026 es el único mes atípico, por encima del límite superior.\",\"interpretation\":\"El importe mensual supera el umbral superior calculado con cuartiles inclusivos y factor 1,5. La clasificación señala un valor inusual, no una causa ni fraude.\",\"claims\":[{\"kind\":\"direct\",\"metric\":\"disbursed_amount\",\"value\":61409000,\"unit\":\"COP\",\"period\":{\"start\":\"2026-10-01\",\"end\":\"2026-11-01\"},\"ref\":{\"evidence_id\":\"ev_7584dff947e9488a\",\"row_key\":\"disbursed_amount|month=2026-10\"}},{\"kind\":\"direct\",\"metric\":\"disbursed_amount__lower\",\"value\":-23826000.0,\"unit\":\"COP\",\"ref\":{\"evidence_id\":\"ev_7584dff947e9488a\",\"row_key\":\"iqr:lower\"}},{\"kind\":\"direct\",\"metric\":\"disbursed_amount__upper\",\"value\":58896000.0,\"unit\":\"COP\",\"ref\":{\"evidence_id\":\"ev_7584dff947e9488a\",\"row_key\":\"iqr:upper\"}}],\"observations\":[{\"evidence_id\":\"ev_7584dff947e9488a\",\"assertion\":\"is_anomaly\",\"row_key\":\"disbursed_amount|month=2026-10\"}],\"recommendation\":{\"action\":\"Revisar el agregado de octubre y su contexto antes de extraer conclusiones operativas.\",\"priority\":\"low\"},\"limitations\":[\"El método detecta valores inusuales; no establece causas ni prueba fraude.\",\"Datos sintéticos, no calibrados al cliente.\"]}],\"limitations\":[\"La detección IQR no establece causas ni prueba fraude.\",\"Datos sintéticos, no calibrados al cliente.\"],\"follow_up_questions\":[]}",
+        "decision_brief": {
+          "status": "complete",
+          "summary": "ORG_D presenta un mes atípico alto en desembolsos mensuales; los límites de Tukey se informan a continuación.",
+          "insights": [
+            {
+              "finding": "Octubre de 2026 es el único mes atípico, por encima del límite superior.",
+              "claims": [
+                {
+                  "kind": "direct",
+                  "metric": "disbursed_amount",
+                  "value": 61409000,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_7584dff947e9488a",
+                    "row_key": "disbursed_amount|month=2026-10",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-10-01",
+                    "end": "2026-11-01"
+                  }
+                },
+                {
+                  "kind": "direct",
+                  "metric": "disbursed_amount__lower",
+                  "value": -23826000.0,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_7584dff947e9488a",
+                    "row_key": "iqr:lower",
+                    "field": "value"
+                  },
+                  "period": null
+                },
+                {
+                  "kind": "direct",
+                  "metric": "disbursed_amount__upper",
+                  "value": 58896000.0,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_7584dff947e9488a",
+                    "row_key": "iqr:upper",
+                    "field": "value"
+                  },
+                  "period": null
+                }
+              ],
+              "observations": [
+                {
+                  "evidence_id": "ev_7584dff947e9488a",
+                  "assertion": "is_anomaly",
+                  "row_key": "disbursed_amount|month=2026-10"
+                }
+              ],
+              "interpretation": "El importe mensual supera el umbral superior calculado con cuartiles inclusivos y factor 1,5. La clasificación señala un valor inusual, no una causa ni fraude.",
+              "recommendation": {
+                "action": "Revisar el agregado de octubre y su contexto antes de extraer conclusiones operativas.",
+                "priority": "low"
+              },
+              "limitations": [
+                "El método detecta valores inusuales; no establece causas ni prueba fraude.",
+                "Datos sintéticos, no calibrados al cliente."
+              ]
+            }
+          ],
+          "limitations": [
+            "La detección IQR no establece causas ni prueba fraude.",
+            "Datos sintéticos, no calibrados al cliente."
+          ],
+          "follow_up_questions": [],
+          "run_id": "28008648ed56485781a591e2be5b19f1",
+          "stakeholder": "administration",
+          "schema_version": "v1",
+          "verification_status": "unverified"
+        },
+        "verification_report": {
+          "verifier_version": "v1",
+          "status": "claims_verified",
+          "checks": [
+            {
+              "path": "insights.0.claims.0",
+              "code": "ok",
+              "passed": true,
+              "expected": 61409000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-10-01",
+                "end": "2026-11-01"
+              }
+            },
+            {
+              "path": "insights.0.claims.1",
+              "code": "ok",
+              "passed": true,
+              "expected": -23826000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-01-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "path": "insights.0.claims.2",
+              "code": "ok",
+              "passed": true,
+              "expected": 58896000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-01-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "path": "insights.0.observations.0",
+              "code": "ok",
+              "passed": true,
+              "assertion": "is_anomaly"
+            },
+            {
+              "path": "task_requirements",
+              "code": "ok",
+              "passed": true,
+              "rules_applied": [
+                "iqr_classification"
+              ],
+              "coverage": "limited_lexical_rules"
+            }
+          ],
+          "checks_passed": 5,
+          "checks_failed": 0,
+          "prose_verified": false,
+          "task_success_verified": false,
+          "tolerances": {
+            "COP": 0.0,
+            "count": 0.0,
+            "ratio": 0.0005,
+            "days": 0.005,
+            "percentage_points": 0.05
+          }
+        }
+      }
+    ],
+    "verification_latency_ms": 0.3928,
+    "finalization_latency_ms": 1.9189,
+    "verification_scope": "structured_claims_and_limited_task_rules",
+    "latency_seconds": 5.266
+  }
+}

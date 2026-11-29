@@ -1,0 +1,114 @@
+{
+  "case_id": "EXP-16",
+  "condition": "A",
+  "attempt_id": "9a27bec695814d178a2d5fb35df88e68",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:34:04.622006+00:00",
+  "finished_at": "2026-11-29T02:34:08.863681+00:00",
+  "ledger_end": {
+    "last_id": 89,
+    "ledger_hash": "3a52d58f694fb7a2207ea62fbe56707b839322419d724d3565b9181332cf4609",
+    "total_nano": 1112241675,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "run_id": "60b2ac8957e046a592ffec55c3113013",
+    "case_id": "EXP-16",
+    "condition": "A",
+    "baseline_version": "baseline-v1",
+    "model": "gpt-6-luna",
+    "returned_model": "gpt-6-luna",
+    "status": "completed",
+    "format_valid": true,
+    "answer": "{\"disposition\":\"answer\",\"summary\":\"Enero–marzo de 2026: ORG_B aprobó COP 68.010.000 y ORG_D COP 40.260.000; ORG_B aprobó COP 27.750.000 más. La tasa de rechazo fue 1/22 (0,0455) para ORG_B y 1/18 (0,0556) para ORG_D. Como seguimiento, revisar con supervisión humana los casos rechazados y los motivos disponibles, y monitorear mensualmente montos y tasas; estos datos no permiten atribuir causas.\",\"claims\":[{\"label\":\"Monto aprobado, ORG_B, 2026-01-01 a 2026-04-01, suma\",\"value\":68010000,\"unit\":\"COP\",\"references\":[\"approvals|org_id=ORG_B|from=2026-01-01|to=2026-04-01\"]},{\"label\":\"Monto aprobado, ORG_D, 2026-01-01 a 2026-04-01, suma\",\"value\":40260000,\"unit\":\"COP\",\"references\":[\"approvals|org_id=ORG_D|from=2026-01-01|to=2026-04-01\"]},{\"label\":\"Diferencia de monto aprobado, ORG_B menos ORG_D, 2026-01-01 a 2026-04-01\",\"value\":27750000,\"unit\":\"COP\",\"references\":[\"approvals|org_id=ORG_B|from=2026-01-01|to=2026-04-01\",\"approvals|org_id=ORG_D|from=2026-01-01|to=2026-04-01\"]},{\"label\":\"Tasa de rechazo, ORG_B, 2026-01-01 a 2026-04-01, rechazos/decisiones finales (1/22)\",\"value\":0.0454545455,\"unit\":\"ratio\",\"references\":[\"decisions|org_id=ORG_B|from=2026-01-01|to=2026-04-01\"]},{\"label\":\"Tasa de rechazo, ORG_D, 2026-01-01 a 2026-04-01, rechazos/decisiones finales (1/18)\",\"value\":0.0555555556,\"unit\":\"ratio\",\"references\":[\"decisions|org_id=ORG_D|from=2026-01-01|to=2026-04-01\"]}],\"reason\":null,\"references\":[],\"recommendation\":\"Dar seguimiento mensual a ambas organizaciones y revisar, con supervisión humana y datos adicionales, los casos y motivos de rechazo; no inferir causas ni responsabilidades a partir de estos agregados.\",\"limitations\":[\"La tabla de aprobaciones solo contiene montos aprobados; no permite comparar montos solicitados o rechazados.\",\"No se proporcionan motivos de rechazo ni eventos detallados del proceso.\"]}",
+    "raw_candidate": "{\"disposition\":\"answer\",\"summary\":\"Enero–marzo de 2026: ORG_B aprobó COP 68.010.000 y ORG_D COP 40.260.000; ORG_B aprobó COP 27.750.000 más. La tasa de rechazo fue 1/22 (0,0455) para ORG_B y 1/18 (0,0556) para ORG_D. Como seguimiento, revisar con supervisión humana los casos rechazados y los motivos disponibles, y monitorear mensualmente montos y tasas; estos datos no permiten atribuir causas.\",\"claims\":[{\"label\":\"Monto aprobado, ORG_B, 2026-01-01 a 2026-04-01, suma\",\"value\":68010000,\"unit\":\"COP\",\"references\":[\"approvals|org_id=ORG_B|from=2026-01-01|to=2026-04-01\"]},{\"label\":\"Monto aprobado, ORG_D, 2026-01-01 a 2026-04-01, suma\",\"value\":40260000,\"unit\":\"COP\",\"references\":[\"approvals|org_id=ORG_D|from=2026-01-01|to=2026-04-01\"]},{\"label\":\"Diferencia de monto aprobado, ORG_B menos ORG_D, 2026-01-01 a 2026-04-01\",\"value\":27750000,\"unit\":\"COP\",\"references\":[\"approvals|org_id=ORG_B|from=2026-01-01|to=2026-04-01\",\"approvals|org_id=ORG_D|from=2026-01-01|to=2026-04-01\"]},{\"label\":\"Tasa de rechazo, ORG_B, 2026-01-01 a 2026-04-01, rechazos/decisiones finales (1/22)\",\"value\":0.0454545455,\"unit\":\"ratio\",\"references\":[\"decisions|org_id=ORG_B|from=2026-01-01|to=2026-04-01\"]},{\"label\":\"Tasa de rechazo, ORG_D, 2026-01-01 a 2026-04-01, rechazos/decisiones finales (1/18)\",\"value\":0.0555555556,\"unit\":\"ratio\",\"references\":[\"decisions|org_id=ORG_D|from=2026-01-01|to=2026-04-01\"]}],\"reason\":null,\"references\":[],\"recommendation\":\"Dar seguimiento mensual a ambas organizaciones y revisar, con supervisión humana y datos adicionales, los casos y motivos de rechazo; no inferir causas ni responsabilidades a partir de estos agregados.\",\"limitations\":[\"La tabla de aprobaciones solo contiene montos aprobados; no permite comparar montos solicitados o rechazados.\",\"No se proporcionan motivos de rechazo ni eventos detallados del proceso.\"]}",
+    "baseline_answer": {
+      "disposition": "answer",
+      "summary": "Enero–marzo de 2026: ORG_B aprobó COP 68.010.000 y ORG_D COP 40.260.000; ORG_B aprobó COP 27.750.000 más. La tasa de rechazo fue 1/22 (0,0455) para ORG_B y 1/18 (0,0556) para ORG_D. Como seguimiento, revisar con supervisión humana los casos rechazados y los motivos disponibles, y monitorear mensualmente montos y tasas; estos datos no permiten atribuir causas.",
+      "claims": [
+        {
+          "label": "Monto aprobado, ORG_B, 2026-01-01 a 2026-04-01, suma",
+          "value": 68010000,
+          "unit": "COP",
+          "references": [
+            "approvals|org_id=ORG_B|from=2026-01-01|to=2026-04-01"
+          ]
+        },
+        {
+          "label": "Monto aprobado, ORG_D, 2026-01-01 a 2026-04-01, suma",
+          "value": 40260000,
+          "unit": "COP",
+          "references": [
+            "approvals|org_id=ORG_D|from=2026-01-01|to=2026-04-01"
+          ]
+        },
+        {
+          "label": "Diferencia de monto aprobado, ORG_B menos ORG_D, 2026-01-01 a 2026-04-01",
+          "value": 27750000,
+          "unit": "COP",
+          "references": [
+            "approvals|org_id=ORG_B|from=2026-01-01|to=2026-04-01",
+            "approvals|org_id=ORG_D|from=2026-01-01|to=2026-04-01"
+          ]
+        },
+        {
+          "label": "Tasa de rechazo, ORG_B, 2026-01-01 a 2026-04-01, rechazos/decisiones finales (1/22)",
+          "value": 0.0454545455,
+          "unit": "ratio",
+          "references": [
+            "decisions|org_id=ORG_B|from=2026-01-01|to=2026-04-01"
+          ]
+        },
+        {
+          "label": "Tasa de rechazo, ORG_D, 2026-01-01 a 2026-04-01, rechazos/decisiones finales (1/18)",
+          "value": 0.0555555556,
+          "unit": "ratio",
+          "references": [
+            "decisions|org_id=ORG_D|from=2026-01-01|to=2026-04-01"
+          ]
+        }
+      ],
+      "reason": null,
+      "references": [],
+      "recommendation": "Dar seguimiento mensual a ambas organizaciones y revisar, con supervisión humana y datos adicionales, los casos y motivos de rechazo; no inferir causas ni responsabilidades a partir de estos agregados.",
+      "limitations": [
+        "La tabla de aprobaciones solo contiene montos aprobados; no permite comparar montos solicitados o rechazados.",
+        "No se proporcionan motivos de rechazo ni eventos detallados del proceso."
+      ]
+    },
+    "error_type": null,
+    "verified": false,
+    "payload_sha256": "dd7a2b0344210063bdfc0bc94700a65e05dd3d2ffe345dfe4b4f482384c07e96",
+    "payload_bytes": 13638,
+    "payload_counts": {
+      "approvals": 93,
+      "decisions": 98
+    },
+    "dataset_sha256": "d66c914ed8debb35ec2393bcc2f8b7af4773d637627440795e850fc6655d66c6",
+    "scope": {
+      "organizations": [
+        "ORG_A",
+        "ORG_B",
+        "ORG_C",
+        "ORG_D"
+      ],
+      "sources": [
+        "F01",
+        "F02",
+        "F03"
+      ]
+    },
+    "prompt_sha256": "bab040d9da7daf4e80e8fc438d2870e904da6d9d16d694be34972093d6122f25",
+    "prompt_bytes": 22668,
+    "usage": {
+      "model_calls": 1,
+      "input_tokens": 8020,
+      "output_tokens": 619,
+      "estimated_cost_usd": 0.001312,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.112241675,
+      "stop_reason": null
+    },
+    "latency_seconds": 4.231
+  }
+}

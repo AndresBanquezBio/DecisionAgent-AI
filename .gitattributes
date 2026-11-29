@@ -1,0 +1,37 @@
+# Conservar los bytes exactos del experimento congelado en cualquier SO.
+# No convertir LF/CRLF en estos archivos: los SHA-256 dependen de sus bytes.
+/src/decision_agent/__init__.py -text
+/src/decision_agent/agent.py -text
+/src/decision_agent/analytics.py -text
+/src/decision_agent/budget.py -text
+/src/decision_agent/catalog.py -text
+/src/decision_agent/config.py -text
+/src/decision_agent/context.py -text
+/src/decision_agent/metrics.py -text
+/src/decision_agent/recovery.py -text
+/src/decision_agent/schemas.py -text
+/src/decision_agent/semantics.py -text
+/src/decision_agent/smoke_openai.py -text
+/src/decision_agent/tools.py -text
+/src/decision_agent/verifier.py -text
+/data/generate_synthetic.py -text
+/requirements.txt -text
+/evaluation/cases.json -text
+/evaluation/references.json -text
+/evaluation/run_plan.json -text
+/evaluation/prepare_cases.py -text
+/evaluation/PROTOCOL.md -text
+/evaluation/baseline.py -text
+/evaluation/evaluator.py -text
+/evaluation/review_evidence.py -text
+/evaluation/check_freeze.py -text
+/evaluation/EVALUATION.md -text
+/tests/test_evaluator.py -text
+/evaluation/freeze_manifest.json -text
+/evaluation/evaluator_manifest.json -text
+/evaluation/run_experiment.py -text
+/evaluation/EXECUTION.md -text
+/tests/test_run_experiment.py -text
+/data/synthetic/** -text
+/results/experimental/** -text
+/data/fixtures/**/*.sqlite -text

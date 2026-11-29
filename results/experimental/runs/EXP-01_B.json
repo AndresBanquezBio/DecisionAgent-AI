@@ -1,0 +1,352 @@
+{
+  "case_id": "EXP-01",
+  "condition": "B",
+  "attempt_id": "3d4d5e39d72d40269e816ec953b4648d",
+  "freeze_sha256": "1c5a0fee9f23276d58764dec7e5aacd2e61d5ea31bb6ea8b4630be036f387eba",
+  "started_at": "2026-11-29T02:36:04.364788+00:00",
+  "finished_at": "2026-11-29T02:36:09.210839+00:00",
+  "ledger_end": {
+    "last_id": 136,
+    "ledger_hash": "9de062a833d2e985e5cd906fe657313f1bc983450c5cd434cbe4c71ac72bc0e8",
+    "total_nano": 1152497050,
+    "reserved_nano": 1052700000
+  },
+  "result": {
+    "stakeholder": "direction",
+    "profile_version": "v1",
+    "period_hint": {
+      "start": "2026-04-01",
+      "end": "2026-07-01"
+    },
+    "run_id": "82e44b8c109a4572b8c5f72e4611ac4d",
+    "status": "claims_verified",
+    "answer": "Para ORG_C en abril–junio de 2026, el monto solicitado y el aprobado se contabilizan con eventos distintos.\n\nHallazgo: Solicitudes presentadas en el trimestre sumaron 115771000 COP; aprobaciones decididas en el mismo trimestre sumaron 116354000 COP.\n- requested_amount: 115771000 COP [ev_3f811d8ee5c942dd/requested_amount]\n- approved_amount: 116354000 COP [ev_3f811d8ee5c942dd/approved_amount]\nInterpretación: El solicitado se atribuye a la fecha de presentación de solicitudes; el aprobado, a la fecha de decisión. Por ello, son conjuntos de eventos distintos y no necesariamente corresponden a las mismas solicitudes.\nLimitación: Los indicadores usan bases temporales diferentes: submitted_at para solicitado y decided_at para aprobado.\nLimitación: Datos sintéticos; los agregados no permiten establecer si las aprobaciones corresponden a las solicitudes presentadas en ese trimestre.",
+    "model": "gpt-6-luna",
+    "smolagents_version": "1.26.0",
+    "error_type": null,
+    "verified": true,
+    "tool_trace": [
+      {
+        "tool": "get_catalog",
+        "arguments": {
+          "topic": "finance"
+        },
+        "status": "ok",
+        "evidence_id": null
+      },
+      {
+        "tool": "query_metrics",
+        "arguments": {
+          "metrics": [
+            "requested_amount",
+            "approved_amount"
+          ],
+          "period": {
+            "start": "2026-04-01",
+            "end": "2026-07-01"
+          },
+          "group_by": [],
+          "filters": {
+            "organization": "ORG_C"
+          },
+          "limit": 20
+        },
+        "status": "ok",
+        "evidence_id": "ev_3f811d8ee5c942dd"
+      },
+      {
+        "tool": "final_answer"
+      }
+    ],
+    "evidence": {
+      "ev_3f811d8ee5c942dd": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_3f811d8ee5c942dd",
+          "run_id": "82e44b8c109a4572b8c5f72e4611ac4d",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "requested_amount",
+            "approved_amount"
+          ],
+          "period": {
+            "start": "2026-04-01",
+            "end": "2026-07-01"
+          },
+          "group_by": [],
+          "filters": {
+            "organization": "ORG_C"
+          },
+          "rows": [
+            {
+              "row_key": "requested_amount",
+              "metric": "requested_amount",
+              "value": 115771000,
+              "unit": "COP",
+              "sample_size": 19,
+              "period": {
+                "start": "2026-04-01",
+                "end": "2026-07-01"
+              }
+            },
+            {
+              "row_key": "approved_amount",
+              "metric": "approved_amount",
+              "value": 116354000,
+              "unit": "COP",
+              "sample_size": 18,
+              "period": {
+                "start": "2026-04-01",
+                "end": "2026-07-01"
+              }
+            }
+          ],
+          "total_rows": 2,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client."
+          ]
+        },
+        "scope": {
+          "organizations": null,
+          "sources": null
+        }
+      }
+    },
+    "usage": {
+      "model_calls": 3,
+      "input_tokens": 14950,
+      "output_tokens": 421,
+      "estimated_cost_usd": 0.00207925,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 1.15249705,
+      "stop_reason": null
+    },
+    "decision_brief": {
+      "status": "complete",
+      "summary": "Para ORG_C en abril–junio de 2026, el monto solicitado y el aprobado se contabilizan con eventos distintos.",
+      "insights": [
+        {
+          "finding": "Solicitudes presentadas en el trimestre sumaron 115771000 COP; aprobaciones decididas en el mismo trimestre sumaron 116354000 COP.",
+          "claims": [
+            {
+              "kind": "direct",
+              "metric": "requested_amount",
+              "value": 115771000,
+              "unit": "COP",
+              "ref": {
+                "evidence_id": "ev_3f811d8ee5c942dd",
+                "row_key": "requested_amount",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-04-01",
+                "end": "2026-07-01"
+              }
+            },
+            {
+              "kind": "direct",
+              "metric": "approved_amount",
+              "value": 116354000,
+              "unit": "COP",
+              "ref": {
+                "evidence_id": "ev_3f811d8ee5c942dd",
+                "row_key": "approved_amount",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-04-01",
+                "end": "2026-07-01"
+              }
+            }
+          ],
+          "observations": [],
+          "interpretation": "El solicitado se atribuye a la fecha de presentación de solicitudes; el aprobado, a la fecha de decisión. Por ello, son conjuntos de eventos distintos y no necesariamente corresponden a las mismas solicitudes.",
+          "recommendation": null,
+          "limitations": [
+            "Los indicadores usan bases temporales diferentes: submitted_at para solicitado y decided_at para aprobado."
+          ]
+        }
+      ],
+      "limitations": [
+        "Datos sintéticos; los agregados no permiten establecer si las aprobaciones corresponden a las solicitudes presentadas en ese trimestre."
+      ],
+      "follow_up_questions": [],
+      "run_id": "82e44b8c109a4572b8c5f72e4611ac4d",
+      "stakeholder": "direction",
+      "schema_version": "v1",
+      "verification_status": "unverified"
+    },
+    "format_valid": true,
+    "schema_errors": [],
+    "verification_status": "claims_verified",
+    "verification_report": {
+      "verifier_version": "v1",
+      "status": "claims_verified",
+      "checks": [
+        {
+          "path": "insights.0.claims.0",
+          "code": "ok",
+          "passed": true,
+          "expected": 115771000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-04-01",
+            "end": "2026-07-01"
+          }
+        },
+        {
+          "path": "insights.0.claims.1",
+          "code": "ok",
+          "passed": true,
+          "expected": 116354000,
+          "unit": "COP",
+          "resolved_period": {
+            "start": "2026-04-01",
+            "end": "2026-07-01"
+          }
+        },
+        {
+          "path": "task_requirements",
+          "code": "ok",
+          "passed": true,
+          "rules_applied": [],
+          "coverage": "limited_lexical_rules"
+        }
+      ],
+      "checks_passed": 3,
+      "checks_failed": 0,
+      "prose_verified": false,
+      "task_success_verified": false,
+      "tolerances": {
+        "COP": 0.0,
+        "count": 0.0,
+        "ratio": 0.0005,
+        "days": 0.005,
+        "percentage_points": 0.05
+      }
+    },
+    "recovery": {
+      "version": "v1",
+      "attempted": false,
+      "outcome": "not_needed",
+      "reason": null,
+      "model_calls": 0,
+      "cost_usd": 0.0
+    },
+    "audit_attempts": [
+      {
+        "status": "unverified",
+        "format_valid": true,
+        "schema_errors": [],
+        "raw_candidate": "{\"status\":\"complete\",\"summary\":\"Para ORG_C en abril–junio de 2026, el monto solicitado y el aprobado se contabilizan con eventos distintos.\",\"insights\":[{\"finding\":\"Solicitudes presentadas en el trimestre sumaron 115771000 COP; aprobaciones decididas en el mismo trimestre sumaron 116354000 COP.\",\"interpretation\":\"El solicitado se atribuye a la fecha de presentación de solicitudes; el aprobado, a la fecha de decisión. Por ello, son conjuntos de eventos distintos y no necesariamente corresponden a las mismas solicitudes.\",\"claims\":[{\"kind\":\"direct\",\"metric\":\"requested_amount\",\"value\":115771000,\"unit\":\"COP\",\"ref\":{\"evidence_id\":\"ev_3f811d8ee5c942dd\",\"row_key\":\"requested_amount\"},\"period\":{\"start\":\"2026-04-01\",\"end\":\"2026-07-01\"}},{\"kind\":\"direct\",\"metric\":\"approved_amount\",\"value\":116354000,\"unit\":\"COP\",\"ref\":{\"evidence_id\":\"ev_3f811d8ee5c942dd\",\"row_key\":\"approved_amount\"},\"period\":{\"start\":\"2026-04-01\",\"end\":\"2026-07-01\"}}],\"observations\":[],\"recommendation\":null,\"limitations\":[\"Los indicadores usan bases temporales diferentes: submitted_at para solicitado y decided_at para aprobado.\"]}],\"limitations\":[\"Datos sintéticos; los agregados no permiten establecer si las aprobaciones corresponden a las solicitudes presentadas en ese trimestre.\"]}",
+        "decision_brief": {
+          "status": "complete",
+          "summary": "Para ORG_C en abril–junio de 2026, el monto solicitado y el aprobado se contabilizan con eventos distintos.",
+          "insights": [
+            {
+              "finding": "Solicitudes presentadas en el trimestre sumaron 115771000 COP; aprobaciones decididas en el mismo trimestre sumaron 116354000 COP.",
+              "claims": [
+                {
+                  "kind": "direct",
+                  "metric": "requested_amount",
+                  "value": 115771000,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_3f811d8ee5c942dd",
+                    "row_key": "requested_amount",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-04-01",
+                    "end": "2026-07-01"
+                  }
+                },
+                {
+                  "kind": "direct",
+                  "metric": "approved_amount",
+                  "value": 116354000,
+                  "unit": "COP",
+                  "ref": {
+                    "evidence_id": "ev_3f811d8ee5c942dd",
+                    "row_key": "approved_amount",
+                    "field": "value"
+                  },
+                  "period": {
+                    "start": "2026-04-01",
+                    "end": "2026-07-01"
+                  }
+                }
+              ],
+              "observations": [],
+              "interpretation": "El solicitado se atribuye a la fecha de presentación de solicitudes; el aprobado, a la fecha de decisión. Por ello, son conjuntos de eventos distintos y no necesariamente corresponden a las mismas solicitudes.",
+              "recommendation": null,
+              "limitations": [
+                "Los indicadores usan bases temporales diferentes: submitted_at para solicitado y decided_at para aprobado."
+              ]
+            }
+          ],
+          "limitations": [
+            "Datos sintéticos; los agregados no permiten establecer si las aprobaciones corresponden a las solicitudes presentadas en ese trimestre."
+          ],
+          "follow_up_questions": [],
+          "run_id": "82e44b8c109a4572b8c5f72e4611ac4d",
+          "stakeholder": "direction",
+          "schema_version": "v1",
+          "verification_status": "unverified"
+        },
+        "verification_report": {
+          "verifier_version": "v1",
+          "status": "claims_verified",
+          "checks": [
+            {
+              "path": "insights.0.claims.0",
+              "code": "ok",
+              "passed": true,
+              "expected": 115771000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-04-01",
+                "end": "2026-07-01"
+              }
+            },
+            {
+              "path": "insights.0.claims.1",
+              "code": "ok",
+              "passed": true,
+              "expected": 116354000,
+              "unit": "COP",
+              "resolved_period": {
+                "start": "2026-04-01",
+                "end": "2026-07-01"
+              }
+            },
+            {
+              "path": "task_requirements",
+              "code": "ok",
+              "passed": true,
+              "rules_applied": [],
+              "coverage": "limited_lexical_rules"
+            }
+          ],
+          "checks_passed": 3,
+          "checks_failed": 0,
+          "prose_verified": false,
+          "task_success_verified": false,
+          "tolerances": {
+            "COP": 0.0,
+            "count": 0.0,
+            "ratio": 0.0005,
+            "days": 0.005,
+            "percentage_points": 0.05
+          }
+        }
+      }
+    ],
+    "verification_latency_ms": 0.2328,
+    "finalization_latency_ms": 1.571,
+    "verification_scope": "structured_claims_and_limited_task_rules",
+    "latency_seconds": 4.835
+  }
+}

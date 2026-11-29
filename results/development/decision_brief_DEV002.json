@@ -1,0 +1,233 @@
+{
+  "case_id": "DEV-002",
+  "question": "¿Qué organización concentra la mayor proporción de desembolsos durante 2026?",
+  "result": {
+    "stakeholder": "direction",
+    "profile_version": "v1",
+    "period_hint": {
+      "start": "2026-01-01",
+      "end": "2027-01-01"
+    },
+    "run_id": "844ba98dfee1494eb8cfecc82466a38b",
+    "status": "unverified",
+    "answer": "ORG_A concentra la mayor proporción de los desembolsos de 2026.\n\nHallazgo: ORG_A registra el mayor monto desembolsado entre las organizaciones.\n- participación de desembolsos de ORG_A: 0.585 ratio [ev_855b9a21877c4e3f/disbursed_amount|organization=ORG_A; ev_855b9a21877c4e3f/disbursed_amount|organization=ORG_B; ev_855b9a21877c4e3f/disbursed_amount|organization=ORG_C; ev_855b9a21877c4e3f/disbursed_amount|organization=ORG_D]\n- disbursed_amount: 1523219000 COP [ev_855b9a21877c4e3f/disbursed_amount|organization=ORG_A]\nInterpretación: Su participación se calcula sobre el total de desembolsos de las cuatro organizaciones en el mismo periodo; los datos agrupados están completos y no truncados.\nAcción sugerida: Revisar la distribución y los criterios de asignación junto con las necesidades y objetivos de cada organización antes de tomar decisiones. (prioridad low)\nLimitación: Los datos son sintéticos y no están calibrados al cliente; la concentración por sí sola no demuestra inequidad, eficiencia ni favoritismo.\nLimitación: La comparación cubre desembolsos registrados en 2026; no informa sobre necesidades, metas estratégicas ni resultados de las organizaciones.\nLimitación: Datos sintéticos, no calibrados al cliente.",
+    "model": "gpt-6-luna",
+    "smolagents_version": "1.26.0",
+    "error_type": null,
+    "verified": false,
+    "tool_trace": [
+      {
+        "tool": "query_metrics",
+        "arguments": {
+          "metrics": [
+            "disbursed_amount"
+          ],
+          "period": {
+            "start": "2026-01-01",
+            "end": "2027-01-01"
+          },
+          "group_by": [
+            "organization"
+          ],
+          "filters": {},
+          "limit": 20
+        },
+        "status": "ok",
+        "evidence_id": "ev_855b9a21877c4e3f"
+      },
+      {
+        "tool": "final_answer"
+      }
+    ],
+    "evidence": {
+      "ev_855b9a21877c4e3f": {
+        "result": {
+          "status": "ok",
+          "evidence_id": "ev_855b9a21877c4e3f",
+          "run_id": "844ba98dfee1494eb8cfecc82466a38b",
+          "dataset_version": "synthetic-v1-seed42-n500",
+          "formula_version": "v1",
+          "metrics": [
+            "disbursed_amount"
+          ],
+          "period": {
+            "start": "2026-01-01",
+            "end": "2027-01-01"
+          },
+          "group_by": [
+            "organization"
+          ],
+          "filters": {},
+          "rows": [
+            {
+              "row_key": "disbursed_amount|organization=ORG_A",
+              "metric": "disbursed_amount",
+              "organization": "ORG_A",
+              "value": 1523219000,
+              "unit": "COP",
+              "sample_size": 189,
+              "period": {
+                "start": "2026-01-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|organization=ORG_B",
+              "metric": "disbursed_amount",
+              "organization": "ORG_B",
+              "value": 471724000,
+              "unit": "COP",
+              "sample_size": 83,
+              "period": {
+                "start": "2026-01-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|organization=ORG_C",
+              "metric": "disbursed_amount",
+              "organization": "ORG_C",
+              "value": 371651000,
+              "unit": "COP",
+              "sample_size": 81,
+              "period": {
+                "start": "2026-01-01",
+                "end": "2027-01-01"
+              }
+            },
+            {
+              "row_key": "disbursed_amount|organization=ORG_D",
+              "metric": "disbursed_amount",
+              "organization": "ORG_D",
+              "value": 236575000,
+              "unit": "COP",
+              "sample_size": 68,
+              "period": {
+                "start": "2026-01-01",
+                "end": "2027-01-01"
+              }
+            }
+          ],
+          "total_rows": 4,
+          "truncated": false,
+          "warnings": [
+            "Synthetic data; not calibrated to client."
+          ]
+        },
+        "scope": "AccessScope(organizations=None, sources=None)"
+      }
+    },
+    "usage": {
+      "model_calls": 2,
+      "input_tokens": 9279,
+      "output_tokens": 527,
+      "estimated_cost_usd": 0.001423375,
+      "uncertain_reserve_usd": 0.0,
+      "ledger_total_usd": 0.818582675,
+      "stop_reason": null
+    },
+    "latency_seconds": 8.555,
+    "decision_brief": {
+      "status": "complete",
+      "summary": "ORG_A concentra la mayor proporción de los desembolsos de 2026.",
+      "insights": [
+        {
+          "finding": "ORG_A registra el mayor monto desembolsado entre las organizaciones.",
+          "claims": [
+            {
+              "kind": "derived",
+              "metric": "participación de desembolsos de ORG_A",
+              "value": 0.585,
+              "unit": "ratio",
+              "operation": "share",
+              "operands": [
+                {
+                  "evidence_id": "ev_855b9a21877c4e3f",
+                  "row_key": "disbursed_amount|organization=ORG_A",
+                  "field": "value"
+                },
+                {
+                  "evidence_id": "ev_855b9a21877c4e3f",
+                  "row_key": "disbursed_amount|organization=ORG_B",
+                  "field": "value"
+                },
+                {
+                  "evidence_id": "ev_855b9a21877c4e3f",
+                  "row_key": "disbursed_amount|organization=ORG_C",
+                  "field": "value"
+                },
+                {
+                  "evidence_id": "ev_855b9a21877c4e3f",
+                  "row_key": "disbursed_amount|organization=ORG_D",
+                  "field": "value"
+                }
+              ],
+              "period": null
+            },
+            {
+              "kind": "direct",
+              "metric": "disbursed_amount",
+              "value": 1523219000,
+              "unit": "COP",
+              "ref": {
+                "evidence_id": "ev_855b9a21877c4e3f",
+                "row_key": "disbursed_amount|organization=ORG_A",
+                "field": "value"
+              },
+              "period": {
+                "start": "2026-01-01",
+                "end": "2027-01-01"
+              }
+            }
+          ],
+          "observations": [],
+          "interpretation": "Su participación se calcula sobre el total de desembolsos de las cuatro organizaciones en el mismo periodo; los datos agrupados están completos y no truncados.",
+          "recommendation": {
+            "action": "Revisar la distribución y los criterios de asignación junto con las necesidades y objetivos de cada organización antes de tomar decisiones.",
+            "priority": "low"
+          },
+          "limitations": [
+            "Los datos son sintéticos y no están calibrados al cliente; la concentración por sí sola no demuestra inequidad, eficiencia ni favoritismo."
+          ]
+        }
+      ],
+      "limitations": [
+        "La comparación cubre desembolsos registrados en 2026; no informa sobre necesidades, metas estratégicas ni resultados de las organizaciones.",
+        "Datos sintéticos, no calibrados al cliente."
+      ],
+      "follow_up_questions": [],
+      "run_id": "844ba98dfee1494eb8cfecc82466a38b",
+      "stakeholder": "direction",
+      "schema_version": "v1",
+      "verification_status": "unverified"
+    },
+    "format_valid": true,
+    "schema_errors": [],
+    "raw_candidate": "{\"status\":\"complete\",\"summary\":\"ORG_A concentra la mayor proporción de los desembolsos de 2026.\",\"insights\":[{\"finding\":\"ORG_A registra el mayor monto desembolsado entre las organizaciones.\",\"interpretation\":\"Su participación se calcula sobre el total de desembolsos de las cuatro organizaciones en el mismo periodo; los datos agrupados están completos y no truncados.\",\"claims\":[{\"kind\":\"derived\",\"metric\":\"participación de desembolsos de ORG_A\",\"value\":0.585,\"unit\":\"ratio\",\"operation\":\"share\",\"operands\":[{\"evidence_id\":\"ev_855b9a21877c4e3f\",\"row_key\":\"disbursed_amount|organization=ORG_A\"},{\"evidence_id\":\"ev_855b9a21877c4e3f\",\"row_key\":\"disbursed_amount|organization=ORG_B\"},{\"evidence_id\":\"ev_855b9a21877c4e3f\",\"row_key\":\"disbursed_amount|organization=ORG_C\"},{\"evidence_id\":\"ev_855b9a21877c4e3f\",\"row_key\":\"disbursed_amount|organization=ORG_D\"}]},{\"kind\":\"direct\",\"metric\":\"disbursed_amount\",\"value\":1523219000,\"unit\":\"COP\",\"period\":{\"start\":\"2026-01-01\",\"end\":\"2027-01-01\"},\"ref\":{\"evidence_id\":\"ev_855b9a21877c4e3f\",\"row_key\":\"disbursed_amount|organization=ORG_A\"}}],\"recommendation\":{\"action\":\"Revisar la distribución y los criterios de asignación junto con las necesidades y objetivos de cada organización antes de tomar decisiones.\",\"priority\":\"low\"},\"limitations\":[\"Los datos son sintéticos y no están calibrados al cliente; la concentración por sí sola no demuestra inequidad, eficiencia ni favoritismo.\"]}],\"limitations\":[\"La comparación cubre desembolsos registrados en 2026; no informa sobre necesidades, metas estratégicas ni resultados de las organizaciones.\",\"Datos sintéticos, no calibrados al cliente.\"]}"
+  },
+  "ground_truth": {
+    "total_cop": 2603169000,
+    "organizations": [
+      {
+        "organization": "ORG_A",
+        "value": 1523219000,
+        "share_pct": 58.51402655763034
+      },
+      {
+        "organization": "ORG_B",
+        "value": 471724000,
+        "share_pct": 18.12114388270604
+      },
+      {
+        "organization": "ORG_C",
+        "value": 371651000,
+        "share_pct": 14.276867925209618
+      },
+      {
+        "organization": "ORG_D",
+        "value": 236575000,
+        "share_pct": 9.087961634454006
+      }
+    ]
+  }
+}
